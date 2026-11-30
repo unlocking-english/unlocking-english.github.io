@@ -402,6 +402,34 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--coffee);bo
   .picq .pq{padding:var(--space-3)}
 }
 </style>
+<style id="ue-seasonal-pilot-css">
+
+/* UE seasonal pilot v1 — decorative variables only */
+:root[data-ue-theme="spring"]{--ue-t-bg:#F7F4F4;--ue-t-tint:#E7F0E8;--ue-t-line:#DED8E1;--ue-t-accent:#576E62;--ue-t-ink:#354B43;--ue-t-muted:#5E6E66;--ue-t-swatch:#C6D6CB;--ue-t-mist:#F0DCE6;--ue-t-symbol:"🌷";--besh:var(--ue-t-bg);--sand:var(--ue-t-tint);--hazelnut:var(--ue-t-swatch);--coffee:var(--ue-t-accent);--espresso:var(--ue-t-ink);--ink:var(--ue-t-ink);--muted:var(--ue-t-muted);--line:var(--ue-t-line);--columbia-blue:var(--ue-t-swatch);--mist:var(--ue-t-mist);--denim:var(--ue-t-accent);--shadow-card:0 2px 10px rgba(46,55,66,.08);--shadow-lift:0 8px 24px rgba(46,55,66,.13);}
+:root[data-ue-theme="summer"]{--ue-t-bg:#FFF8F1;--ue-t-tint:#F8E5CB;--ue-t-line:#EBDCCF;--ue-t-accent:#86614D;--ue-t-ink:#59473C;--ue-t-muted:#756657;--ue-t-swatch:#E6BE9F;--ue-t-mist:#DCEEF0;--ue-t-symbol:"☀️";--besh:var(--ue-t-bg);--sand:var(--ue-t-tint);--hazelnut:var(--ue-t-swatch);--coffee:var(--ue-t-accent);--espresso:var(--ue-t-ink);--ink:var(--ue-t-ink);--muted:var(--ue-t-muted);--line:var(--ue-t-line);--columbia-blue:var(--ue-t-swatch);--mist:var(--ue-t-mist);--denim:var(--ue-t-accent);--shadow-card:0 2px 10px rgba(46,55,66,.08);--shadow-lift:0 8px 24px rgba(46,55,66,.13);}
+:root[data-ue-theme="autumn"]{--ue-t-bg:#F8EEE8;--ue-t-tint:#EAD8C9;--ue-t-line:#E4D1C3;--ue-t-accent:#895946;--ue-t-ink:#563C34;--ue-t-muted:#765F58;--ue-t-swatch:#D8AD95;--ue-t-mist:#E6DEEC;--ue-t-symbol:"🍂";--besh:var(--ue-t-bg);--sand:var(--ue-t-tint);--hazelnut:var(--ue-t-swatch);--coffee:var(--ue-t-accent);--espresso:var(--ue-t-ink);--ink:var(--ue-t-ink);--muted:var(--ue-t-muted);--line:var(--ue-t-line);--columbia-blue:var(--ue-t-swatch);--mist:var(--ue-t-mist);--denim:var(--ue-t-accent);--shadow-card:0 2px 10px rgba(46,55,66,.08);--shadow-lift:0 8px 24px rgba(46,55,66,.13);}
+:root[data-ue-theme="winter"]{--ue-t-bg:#F3F1FA;--ue-t-tint:#E9E4F5;--ue-t-line:#D7D5E7;--ue-t-accent:#56547D;--ue-t-ink:#3A3957;--ue-t-muted:#66647D;--ue-t-swatch:#B9B5DB;--ue-t-mist:#DDEAF7;--ue-t-symbol:"❄️";--besh:var(--ue-t-bg);--sand:var(--ue-t-tint);--hazelnut:var(--ue-t-swatch);--coffee:var(--ue-t-accent);--espresso:var(--ue-t-ink);--ink:var(--ue-t-ink);--muted:var(--ue-t-muted);--line:var(--ue-t-line);--columbia-blue:var(--ue-t-swatch);--mist:var(--ue-t-mist);--denim:var(--ue-t-accent);--shadow-card:0 2px 10px rgba(46,55,66,.08);--shadow-lift:0 8px 24px rgba(46,55,66,.13);}
+:root[data-ue-theme]:not([data-ue-theme="classic"]) body{background-color:var(--ue-t-bg);background-image:radial-gradient(ellipse at 2% 1%,var(--ue-t-tint),transparent 34%),radial-gradient(ellipse at 98% 32%,var(--ue-t-mist),transparent 42%);background-attachment:scroll}
+:root[data-ue-theme="winter"] body{background-image:radial-gradient(circle at 12px 12px,rgba(255,255,255,.82) 1.5px,transparent 2px),radial-gradient(ellipse at 4% 0%,var(--ue-t-tint),transparent 38%),radial-gradient(ellipse at 98% 30%,var(--ue-t-mist),transparent 42%);background-size:42px 42px,100% 100%,100% 100%}
+.ue-theme-picker{position:relative;flex:none;font:600 13px/1.3 var(--f-sans,system-ui,sans-serif);z-index:2;color:var(--ue-t-ink,var(--ink,#3B2A1F))}
+.ue-theme-picker>summary{display:flex;align-items:center;justify-content:center;gap:5px;cursor:pointer;min-width:40px;min-height:40px;padding:6px 9px;border:1px solid var(--ue-t-line,var(--line,var(--cloud,#E6DCD0)));border-radius:999px;background:var(--paper,#fff);color:var(--ue-t-accent,var(--coffee,var(--ink,#3B2A1F)));list-style:none;white-space:nowrap}
+.ue-theme-picker>summary::-webkit-details-marker{display:none}
+.ue-theme-picker>summary:focus-visible,.ue-theme-option:focus-visible{outline:2px solid var(--ue-t-accent,#44678B);outline-offset:2px}
+.ue-theme-menu{position:absolute;right:0;top:calc(100% + 7px);width:184px;max-width:calc(100vw - 20px);padding:8px;border-radius:14px;background:var(--paper,#fff);border:1px solid var(--ue-t-line,var(--line,var(--cloud,#E6DCD0)));box-shadow:0 8px 26px rgba(32,40,56,.18);z-index:99;text-align:left}
+.ue-theme-option{display:flex;align-items:center;gap:9px;width:100%;min-height:40px;padding:7px 8px;border:0;background:transparent;border-radius:8px;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.ue-theme-option[aria-pressed="true"]{background:var(--ue-t-tint,var(--sand,#EFE6DC));font-weight:800}
+.ue-theme-option:hover{background:var(--ue-t-tint,var(--sand,#EFE6DC))}
+.ue-theme-mark{margin-left:auto;font-weight:800}
+@media(max-width:600px){.ue-theme-current{display:none}.ue-theme-picker>summary{padding:6px}}
+
+.ribbon{display:flex;align-items:center;gap:6px;padding-right:clamp(8px,2vw,22px)}
+.ribbon>.wrap{min-width:0;flex:1}
+:root[data-ue-theme]:not([data-ue-theme="classic"]) .ribbon{background:var(--ue-t-bg)}
+:root[data-ue-theme]:not([data-ue-theme="classic"]) .hero{border-top:3px solid var(--ue-t-swatch)}
+:root[data-ue-theme]:not([data-ue-theme="classic"]) .final .sprig{stroke:var(--ue-t-swatch)}
+:root[data-ue-theme]:not([data-ue-theme="classic"]) .ue-theme-picker>summary{background:var(--paper);color:var(--ue-t-accent)}
+
+</style>
 </head>
 <body>
 <div class="topbar" aria-hidden="true"><div id="topbar"></div></div>
@@ -2116,6 +2144,43 @@ useReportCard();
 useReview();
 useAutosave();
 
+</script>
+<script id="ue-seasonal-pilot-script">
+(function(){
+  "use strict";
+  const group="teens", storageKey="ue-appearance:v1:"+group;
+  const choices=[["classic","✨","Classic"],["spring","🌷","Spring"],["summer","☀️","Summer"],["autumn","🍂","Autumn"],["winter","❄️","Winter"]];
+  const host=document.querySelector(group==="kids"?".bar-in":"nav.ribbon");
+  if(!host||document.getElementById("ue-theme-picker"))return;
+  const root=document.documentElement, picker=document.createElement("details");
+  picker.id="ue-theme-picker";picker.className="ue-theme-picker";picker.dataset.ue="skip";
+  const summary=document.createElement("summary");
+  summary.setAttribute("aria-label","Change design / Изменить оформление");summary.title="Change design / Изменить оформление";
+  const symbol=document.createElement("span");symbol.textContent="🎨";symbol.setAttribute("aria-hidden","true");
+  const current=document.createElement("span");current.className="ue-theme-current";summary.append(symbol,current);picker.append(summary);
+  const menu=document.createElement("div");menu.className="ue-theme-menu";picker.append(menu);
+  const options=[];
+  function apply(id,persist){
+    const selected=choices.find(x=>x[0]===id)||choices[0];
+    root.dataset.ueTheme=selected[0];current.textContent=selected[2];
+    summary.title="Design: "+selected[2]+" · Изменить оформление";
+    options.forEach(([b,m,key])=>{const active=key===selected[0];b.setAttribute("aria-pressed",String(active));m.textContent=active?"✓":"";});
+    if(persist)try{localStorage.setItem(storageKey,selected[0]);}catch(e){}
+  }
+  choices.forEach(([id,emoji,label])=>{
+    const b=document.createElement("button");b.type="button";b.className="ue-theme-option";b.dataset.ue="skip";
+    const e=document.createElement("span");e.textContent=emoji;e.setAttribute("aria-hidden","true");
+    const t=document.createElement("span");t.textContent=label;
+    const m=document.createElement("span");m.className="ue-theme-mark";m.setAttribute("aria-hidden","true");
+    b.append(e,t,m);options.push([b,m,id]);menu.append(b);
+    b.addEventListener("click",()=>{apply(id,true);picker.open=false;summary.focus();});
+  });
+  host.append(picker);
+  document.addEventListener("click",e=>{if(picker.open&&!picker.contains(e.target))picker.open=false;});
+  picker.addEventListener("keydown",e=>{if(e.key==="Escape"&&picker.open){e.preventDefault();picker.open=false;summary.focus();}});
+  let saved="classic";try{saved=localStorage.getItem(storageKey)||"classic";}catch(e){}
+  apply(saved,false);
+})();
 </script>
 </body>
 </html>
