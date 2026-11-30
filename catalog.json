@@ -2,8 +2,9 @@
  "fix": {
   "Speakout-A2_Unit2C_eating-out_ordering-a-meal_unlocking-english.html": {
    "dir": "Speakout",
-   "level": "A2+",
-   "type": "lessons"
+   "level": "A2",
+   "type": "lessons",
+   "title": "Unit 2C · Eating out · Original version"
   },
   "Speakout_2A_to-the-rescue_past-simple-continuous-homework_unlocking-english.html": {
    "level": "A2+"
@@ -32,13 +33,21 @@
    "dir": "Speakout",
    "level": "A2+",
    "type": "lessons",
-   "title": "Unit 5 Review · What makes a good gift?"
+   "title": "Unit 5 Review · What makes a good gift?",
+   "unit": {
+    "k": 5.95,
+    "label": "Unit 5 Review"
+   }
   },
   "Speakout-A2-Plus_Unit5-Review_what-makes-a-good-gift-homework_unlocking-english.html": {
    "dir": "Speakout",
    "level": "A2+",
    "type": "homework",
-   "title": "Unit 5 Review · Can money buy time?"
+   "title": "Unit 5 Review · Can money buy time?",
+   "unit": {
+    "k": 5.95,
+    "label": "Unit 5 Review"
+   }
   },
   "Topics-Teens_A1-A2_Travel_Module2-2_finding-your-way-at-the-airport_unlocking-english.html": {
    "dir": "English for Travel",
@@ -87,10 +96,226 @@
    "type": "homework",
    "courseLesson": "1.2",
    "title": "English for Travel · 1.2 School day vs dream day · Homework"
+  },
+  "Best-Friends-Forever-3_CLIL3_music-instruments.html": {
+   "dir": "Best Friends Forever",
+   "level": "Best Friends Forever 3",
+   "type": "lessons",
+   "unit": {
+    "k": 3,
+    "label": "CLIL 3 · Music"
+   },
+   "title": "Music is magic! · Musical instruments"
+  },
+  "Best-Friends-Forever-3_CLIL3_music-instruments-homework.html": {
+   "dir": "Best Friends Forever",
+   "level": "Best Friends Forever 3",
+   "type": "homework",
+   "unit": {
+    "k": 3,
+    "label": "CLIL 3 · Music"
+   },
+   "title": "Music is magic! · Homework"
+  },
+  "Grammar-A2_do-you-have-any-plans-watch.html": {
+   "dir": "Grammar Teens",
+   "level": "A2",
+   "unit": {
+    "k": 500,
+    "label": "Plans: going to"
+   },
+   "title": "Do you have any plans? · Watch"
+  },
+  "Grammar-A2_happy-sentences-word-order-homework.html": {
+   "dir": "Grammar Teens",
+   "level": "A1+–A2",
+   "type": "homework",
+   "topic": "Present Simple & Word Order",
+   "unit": {
+    "k": 500,
+    "label": "Present Simple & Word Order"
+   },
+   "title": "Happy sentences · Homework"
+  },
+  "Grammar-A2_secrets-of-happiness-present-simple.html": {
+   "dir": "Grammar Teens",
+   "level": "A1+–A2",
+   "type": "lessons",
+   "topic": "Present Simple & Word Order",
+   "unit": {
+    "k": 500,
+    "label": "Present Simple & Word Order"
+   },
+   "title": "Secrets of happiness · Present Simple"
+  },
+  "Spotlight-4_Unit2C_my-collection-homework.html": {
+   "dir": "Spotlight",
+   "level": "Spotlight 5",
+   "type": "homework",
+   "title": "Spotlight 5 · 2C My collection · Homework"
+  },
+  "Speakout-A2plus_SpeakoutA2+Unit2C_speakout-a2plus-unit2c-eating-out-ordering-a-meal-revised-local.html": {
+   "dir": "Speakout",
+   "level": "A2",
+   "type": "lessons",
+   "title": "Unit 2C · Eating out · Revised version"
+  },
+  "Speakout-SpeakoutA2plusplus_Unit1D_speakout-a2-unit1d-i-love-cooking-verb-ing-homework-unlocking-english-homework.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "homework",
+   "title": "Unit 1D · I love cooking! · Homework"
+  },
+  "Speakout-SpeakoutA2plusplus_Unit1D_speakout-a2plusplusunit1d-i-love-cooking-verb-ing-unlocking-english-1.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "lessons",
+   "title": "Unit 1D · I love cooking!"
+  },
+  "Speakout-A2_Unit5D_can-you-lend-me-your_verbs-with-two-objects_unlocking-english.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "lessons",
+   "title": "Unit 5D · Can you lend me your …?"
+  },
+  "Topics-Teens-B1-B2_Halloween_things-that-go-bump-3-paths.html": {
+   "level": "B1–B2"
+  },
+  "Topics-Teens_Halloween_spooky-stories-legends.html": {
+   "level": "A2"
+  },
+  "Family-and-Friends-2_Starter_friends-toys-colours-numbers.html": {
+   "unit": {
+    "k": 0,
+    "label": "Starter · Welcome back!"
+   }
+  },
+  "Family-and-Friends-2_Starter_welcome-back-family-hair-homework.html": {
+   "unit": {
+    "k": 0,
+    "label": "Starter · Welcome back!"
+   }
+  },
+  "Family-and-Friends-2_Starter_welcome-back-family-hair.html": {
+   "unit": {
+    "k": 0,
+    "label": "Starter · Welcome back!"
+   }
+  },
+  "Metro-2_A2_Review-A_plans-trips-places-homework-1_unlocking-english.html": {
+   "unit": {
+    "k": 2.95,
+    "label": "Review A · Plans, trips & places"
+   }
+  },
+  "Metro-2_A2_Review-A_plans-trips-places-homework-2_unlocking-english.html": {
+   "unit": {
+    "k": 2.95,
+    "label": "Review A · Plans, trips & places"
+   }
+  },
+  "Metro-2_A2_Review-A_plans-trips-places_unlocking-english.html": {
+   "unit": {
+    "k": 2.95,
+    "label": "Review A · Plans, trips & places"
+   }
+  },
+  "Metro-3_B1_Culture-5-6_weddings-homework-1_unlocking-english.html": {
+   "unit": {
+    "k": 6.91,
+    "label": "Culture 5–6 · Weddings"
+   }
+  },
+  "Metro-3_B1_Culture-5-6_weddings-homework-2_unlocking-english.html": {
+   "unit": {
+    "k": 6.91,
+    "label": "Culture 5–6 · Weddings"
+   }
+  },
+  "Metro-3_B1_Culture-5-6_weddings.html": {
+   "unit": {
+    "k": 6.91,
+    "label": "Culture 5–6 · Weddings"
+   }
+  },
+  "Metro-3_B1_Culture-5-6_weddings_unlocking-english.html": {
+   "unit": {
+    "k": 6.91,
+    "label": "Culture 5–6 · Weddings"
+   }
+  },
+  "Metro-3_B1_Review-C_units-5-6_unlocking-english.html": {
+   "unit": {
+    "k": 6.95,
+    "label": "Review C · Units 5–6"
+   }
+  },
+  "Metro-3_B1_CLIL-Psychology_memory-homework.html": {
+   "unit": {
+    "k": 900,
+    "label": "CLIL · Psychology"
+   }
+  },
+  "Metro-3_B1_Writing-6_for-and-against-essay.html": {
+   "unit": {
+    "k": 6,
+    "label": "Unit 6"
+   }
+  },
+  "Speakout-A2plus_Grammar-review_past-simple-homework_unlocking-english(1).html": {
+   "unit": {
+    "k": 900,
+    "label": "Grammar review · Past Simple"
+   }
+  },
+  "Speakout-A2plus_Grammar-review_past-simple_unlocking-english.html": {
+   "unit": {
+    "k": 900,
+    "label": "Grammar review · Past Simple"
+   }
+  },
+  "Topics-Adults_A2_thanksgiving-traditions-homework_unlocking-english.html": {
+   "topic": "Thanksgiving",
+   "title": "Thanksgiving · History & traditions · Homework"
+  },
+  "Topics-Adults_A2_thanksgiving-traditions_unlocking-english.html": {
+   "topic": "Thanksgiving",
+   "title": "Thanksgiving · History & traditions"
+  },
+  "Topics-Kids_Thanksgiving_thankful-day-homework.html": {
+   "topic": "Thanksgiving"
+  },
+  "Topics-Kids_Thanksgiving_thankful-day.html": {
+   "topic": "Thanksgiving"
+  },
+  "Topics-Kids_sound-detective-letters-and-sounds-1.html": {
+   "topic": "Phonics"
+  },
+  "Get-Involved-B1_Unit1_look-what-you-know-review-adult-homework.html": {
+   "title": "Unit 1 · Look what you know! · Homework (adult version)"
+  },
+  "Get-Involved-B1_Unit1_look-what-you-know-review-homework.html": {
+   "title": "Unit 1 · Look what you know! · Homework (teens version)"
+  },
+  "Spotlight-4_Unit4A-4B_work-and-play-2-parts.html": {
+   "title": "Unit 4A–4B · Work and play! · New version (2 parts)"
+  },
+  "Spotlight-4_Unit4A-4B_work-and-play-how-often-time-have-to.html": {
+   "title": "Unit 4A–4B · Work and play! · Previous version"
+  },
+  "Grammar-A2_ask-me-anything-questions-homework.html": {
+   "dir": "Grammar",
+   "level": "A2",
+   "type": "homework",
+   "title": "Ask me anything · Questions · Homework"
   }
  },
  "hide": [
-  "Go-Getter-3_Unit2-4_can-i-try-it-on-shopping-for-clothes(1).html"
+  "Go-Getter-3_Unit2-4_can-i-try-it-on-shopping-for-clothes(1).html",
+  "A2. How English questions work in the present, past and future - homework.html",
+  "Speakout_A2+_ Review 1. questions-homework.html",
+  "thanksgiving.html",
+  "thanksgiving-homework.html"
  ],
  "shelves": [
   {
@@ -386,6 +611,22 @@
      ]
     }
    ]
+  },
+  {
+   "dir": "Best Friends Forever",
+   "name": "Best Friends Forever",
+   "sub": "Kids · учебник",
+   "grp": "kids",
+   "color": "#5E7F5A",
+   "num": true,
+   "defLevel": "Best Friends Forever 3"
+  },
+  {
+   "dir": "Grammar Teens",
+   "name": "Grammar",
+   "sub": "Teens · грамматика и практика",
+   "grp": "teens",
+   "color": "#6F4E37"
   }
  ]
 }

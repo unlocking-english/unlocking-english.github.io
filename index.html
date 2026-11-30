@@ -212,7 +212,7 @@ function parse(paths) {
     var dir = fx.dir || parts[0] || guessBook(file), bk = BOOKS.filter(function (x) { return x.dir === dir; })[0];
     var level = fx.level || (bk && bk.modules && bk.defLevel) || parts[1] || (parts.length ? "" : (bk && (bk.kids || bk.num) ? guessKidsLevel(file, bk) : guessLevel(file))) || (bk && bk.defLevel) || "", tf = (parts[2] || "").toLowerCase();
     var type = fx.type || TYPES[tf] || (parts[2] ? parts[2] : (/homework|\bhw\b/i.test(file) ? "homework" : "lessons"));
-    var unit = unitOf(file), tags = topicsOf(file, fx);
+    var unit = fx.unit && typeof fx.unit.k === "number" && typeof fx.unit.label === "string" ? {k:fx.unit.k,label:fx.unit.label} : unitOf(file), tags = topicsOf(file, fx);
     if (unit.k === 999 && tags.length) { var main = tags.filter(function (t) { return t[0] !== "g"; })[0] || tags[0]; unit = { k: 500, label: main[1] }; }
     return { path: p, file: file, dir: dir, level: level, type: type, unit: unit, tags: tags, title: fx.title || pretty(file) };
   }).filter(Boolean);
