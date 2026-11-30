@@ -41,21 +41,335 @@
    "title": "Unit 5 Review · Can money buy time?"
   },
   "Topics-Teens_A1-A2_Travel_Module2-2_finding-your-way-at-the-airport_unlocking-english.html": {
-   "dir": "Topics Teens",
+   "dir": "English for Travel",
    "level": "A1–A2",
    "topic": "Travel",
    "type": "lessons",
-   "title": "English for Travel · 2.2 Finding your way at the airport"
+   "title": "English for Travel · 2.2 Finding your way at the airport",
+   "courseLesson": "2.2"
   },
   "Topics-Teens_A1-A2_Travel_Module2-2_finding-your-way-at-the-airport-homework_unlocking-english.html": {
-   "dir": "Topics Teens",
+   "dir": "English for Travel",
    "level": "A1–A2",
    "topic": "Travel",
    "type": "homework",
-   "title": "English for Travel · 2.2 Airport practice · Homework"
+   "title": "English for Travel · 2.2 Airport practice · Homework",
+   "courseLesson": "2.2"
+  },
+  "Topics-Teens_A2_Travel_whats-in-my-carry-on_unlocking-english.html": {
+   "dir": "English for Travel",
+   "level": "A1–A2",
+   "topic": "Travel",
+   "type": "lessons",
+   "courseLesson": "2.1",
+   "title": "English for Travel · 2.1 What's in my carry-on?"
+  },
+  "Topics-Teens_A2_Travel_whats-in-my-carry-on-homework_unlocking-english.html": {
+   "dir": "English for Travel",
+   "level": "A1–A2",
+   "topic": "Travel",
+   "type": "homework",
+   "courseLesson": "2.1",
+   "title": "English for Travel · 2.1 Carry-on practice · Homework"
   }
  },
  "hide": [
   "Go-Getter-3_Unit2-4_can-i-try-it-on-shopping-for-clothes(1).html"
+ ],
+ "shelves": [
+  {
+   "id": "authors-courses",
+   "name": "Author's Courses",
+   "sub": "Авторские программы Unlocking English with Val",
+   "color": "#6F4E37"
+  }
+ ],
+ "books": [
+  {
+   "dir": "English for Travel",
+   "name": "English for Travel",
+   "sub": "A1–A2 · Teens",
+   "grp": "authors-courses",
+   "color": "#6F4E37",
+   "defLevel": "A1–A2",
+   "modules": [
+    {
+     "id": "0",
+     "title": "Module 0 · Start",
+     "canDo": "I can show what I already know.",
+     "lessons": [
+      {
+       "code": "0",
+       "title": "Diagnostic"
+      }
+     ]
+    },
+    {
+     "id": "1",
+     "title": "Module 1 · Me & my day",
+     "canDo": "I can talk about me and my day and ask a new friend the same questions.",
+     "lessons": [
+      {
+       "code": "1.1",
+       "title": "Words & grammar in context · Daily routine"
+      },
+      {
+       "code": "1.2",
+       "title": "Grammar in speaking · School day vs dream day"
+      },
+      {
+       "code": "1.3",
+       "title": "How to… Meeting a new friend"
+      },
+      {
+       "code": "1.4",
+       "title": "Video · a teen's day / vlog"
+      },
+      {
+       "code": "1.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "title": "Module 2 · Airport",
+     "canDo": "I can find my flight and gate, ask for help on board and understand simple arrival information.",
+     "lessons": [
+      {
+       "code": "2.1",
+       "title": "What's in my carry-on?"
+      },
+      {
+       "code": "2.2",
+       "title": "Finding your way at the airport"
+      },
+      {
+       "code": "2.3",
+       "title": "How to… On board"
+      },
+      {
+       "code": "2.4",
+       "title": "Real-world Listening & Communication · Welcome back!"
+      },
+      {
+       "code": "2.R",
+       "title": "Airport Challenge · Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "title": "Module 3 · Hotel",
+     "canDo": "I can check in at a hotel, ask about my room and say when something doesn't work.",
+     "lessons": [
+      {
+       "code": "3.1",
+       "title": "Words & grammar in context · My hotel room"
+      },
+      {
+       "code": "3.2",
+       "title": "Grammar in speaking · Room tour"
+      },
+      {
+       "code": "3.3",
+       "title": "How to… Checking in & making a complaint"
+      },
+      {
+       "code": "3.4",
+       "title": "Video · checking in at a hotel"
+      },
+      {
+       "code": "3.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "R1",
+     "title": "Review 1 · Modules 1–3",
+     "canDo": "I can use everything from modules 1–3.",
+     "lessons": [
+      {
+       "code": "R1",
+       "title": "Review 1 · Modules 1–3"
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "title": "Module 4 · Café & food",
+     "canDo": "I can order food, ask what is in a dish and ask for the bill.",
+     "lessons": [
+      {
+       "code": "4.1",
+       "title": "Words & grammar in context · What's on the menu?"
+      },
+      {
+       "code": "4.2",
+       "title": "Grammar in speaking · I'd like…"
+      },
+      {
+       "code": "4.3",
+       "title": "How to… Ordering in a café"
+      },
+      {
+       "code": "4.4",
+       "title": "Video · ordering food"
+      },
+      {
+       "code": "4.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "title": "Module 5 · In the city",
+     "canDo": "I can ask the way, understand the answer and buy a ticket.",
+     "lessons": [
+      {
+       "code": "5.1",
+       "title": "Words & grammar in context · Around town"
+      },
+      {
+       "code": "5.2",
+       "title": "Grammar in speaking · I'm looking for…"
+      },
+      {
+       "code": "5.3",
+       "title": "How to… Asking the way & buying a ticket"
+      },
+      {
+       "code": "5.4",
+       "title": "Video · asking for directions"
+      },
+      {
+       "code": "5.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "title": "Module 6 · Shopping & money",
+     "canDo": "I can ask about the price and size, try things on and buy something.",
+     "lessons": [
+      {
+       "code": "6.1",
+       "title": "Words & grammar in context · Souvenirs & clothes"
+      },
+      {
+       "code": "6.2",
+       "title": "Grammar in speaking · Which one is better?"
+      },
+      {
+       "code": "6.3",
+       "title": "How to… In a shop"
+      },
+      {
+       "code": "6.4",
+       "title": "Video · shopping"
+      },
+      {
+       "code": "6.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "R2",
+     "title": "Review 2 · Modules 4–6",
+     "canDo": "I can use everything from modules 4–6.",
+     "lessons": [
+      {
+       "code": "R2",
+       "title": "Review 2 · Modules 4–6"
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "title": "Module 7 · Help!",
+     "canDo": "I can explain a problem: I feel ill, I'm lost or I've lost something.",
+     "lessons": [
+      {
+       "code": "7.1",
+       "title": "Words & grammar in context · What's the matter?"
+      },
+      {
+       "code": "7.2",
+       "title": "Grammar in speaking · Problems on a trip"
+      },
+      {
+       "code": "7.3",
+       "title": "How to… Asking for help"
+      },
+      {
+       "code": "7.4",
+       "title": "Video · at the pharmacy"
+      },
+      {
+       "code": "7.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "title": "Module 8 · My trip",
+     "canDo": "I can tell a friend about my trip and ask about their trip.",
+     "lessons": [
+      {
+       "code": "8.1",
+       "title": "Words & grammar in context · Holiday stories"
+      },
+      {
+       "code": "8.2",
+       "title": "Grammar in speaking · Did you…?"
+      },
+      {
+       "code": "8.3",
+       "title": "How to… Talking about a trip"
+      },
+      {
+       "code": "8.4",
+       "title": "Video · a travel story"
+      },
+      {
+       "code": "8.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "title": "Module 9 · Final trip",
+     "canDo": "I can go through a whole trip in English, from the airport to the story about it.",
+     "lessons": [
+      {
+       "code": "9.1",
+       "title": "Words & grammar in context · Planning a trip"
+      },
+      {
+       "code": "9.2",
+       "title": "Grammar in speaking · Our plan"
+      },
+      {
+       "code": "9.3",
+       "title": "How to… Making plans with a friend"
+      },
+      {
+       "code": "9.4",
+       "title": "Video · planning a holiday"
+      },
+      {
+       "code": "9.R",
+       "title": "Review + mission"
+      }
+     ]
+    }
+   ]
+  }
  ]
 }

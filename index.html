@@ -102,6 +102,13 @@ footer{border-top:1px solid var(--line);padding-block:22px 34px;color:var(--mute
 @media (max-width:860px){.hero{grid-template-columns:1fr;gap:22px;padding-block:32px 24px}.hero .logo{max-width:300px}.shelf{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}}
 @media (max-width:620px){.how{grid-template-columns:1fr}.shelf{grid-template-columns:1fr}.bar img{height:32px}.search{width:100%}.bar .sp{display:none}}
 @media (prefers-reduced-motion:reduce){.book{transition:none}html{scroll-behavior:auto}}
+.course-module>summary{cursor:pointer;color:var(--coffee);font:700 26px/1.2 var(--f-display);overflow-wrap:anywhere}
+.course-module>summary:focus-visible{outline:2px solid var(--denim);outline-offset:4px;border-radius:4px}
+.course-module>summary .cnt{font:600 13px var(--f-sans);margin-left:10px;display:inline-block}
+.course-module .course-cando{font-size:14px;color:var(--muted);margin:10px 0 16px}
+.course-module .planned{font-size:15px;font-weight:600;background:var(--paper);border:1px dashed var(--line);border-radius:14px;padding:9px 14px;color:var(--muted);overflow-wrap:anywhere}
+.course-module .planned .soon{display:block;margin-top:4px}
+@media (max-width:640px){.course-module .pair .side .item.hw a::before{content:"Homework · ";font-size:12px;color:var(--denim)}}
 </style>
 </head>
 <body>
@@ -203,7 +210,7 @@ function parse(paths) {
     if (HIDE.indexOf(p) > -1) return null;
     var fx = FIX[p] || {};
     var dir = fx.dir || parts[0] || guessBook(file), bk = BOOKS.filter(function (x) { return x.dir === dir; })[0];
-    var level = fx.level || parts[1] || (parts.length ? "" : (bk && (bk.kids || bk.num) ? guessKidsLevel(file, bk) : guessLevel(file))) || (bk && bk.defLevel) || "", tf = (parts[2] || "").toLowerCase();
+    var level = fx.level || (bk && bk.modules && bk.defLevel) || parts[1] || (parts.length ? "" : (bk && (bk.kids || bk.num) ? guessKidsLevel(file, bk) : guessLevel(file))) || (bk && bk.defLevel) || "", tf = (parts[2] || "").toLowerCase();
     var type = fx.type || TYPES[tf] || (parts[2] ? parts[2] : (/homework|\bhw\b/i.test(file) ? "homework" : "lessons"));
     var unit = unitOf(file), tags = topicsOf(file, fx);
     if (unit.k === 999 && tags.length) { var main = tags.filter(function (t) { return t[0] !== "g"; })[0] || tags[0]; unit = { k: 500, label: main[1] }; }
@@ -293,6 +300,11 @@ function viewHome(only) {
     right.append(el("p", null, "Lessons and homework for teenagers: school coursebooks, real-life topics and projects."));
     right.append(el("p", null, "Уроки и домашние задания для подростков: школьные учебники, живые темы и проекты. Всё работает в браузере — на телефоне, планшете и компьютере."));
     right.append(el("div", "script", "Unlock your English!"));
+  } else if (only === "authors-courses") {
+    h.innerHTML = "Author\u2019s <em>Courses</em>"; right.append(h);
+    right.append(el("p", null, "Original courses from Unlocking English with Val: follow the modules, practise real-life English and unlock every key."));
+    right.append(el("p", null, "Авторские программы: двигайтесь по модулям, открывайте уроки и домашние задания."));
+    right.append(el("div", "script", "Every lesson is a key."));
   } else if (only === "kids") {
     h.innerHTML = "English for <em>kids</em>"; right.append(h);
     right.append(el("p", null, "Lessons and homework for young learners: open a task, play, learn and unlock every key."));
@@ -328,11 +340,53 @@ function viewHome(only) {
   });
   app.append(w); window.scrollTo(0, 0);
 }
+/* Configured course routes: modules and lesson codes live on the catalog book entry.
+   Legacy paths use fix.courseLesson; future course files may use Module2-3, Module2-R,
+   Module0 or Review1 in their filename. No placeholders are treated as HTML files. */
+function courseCode(d) {
+  var fx = FIX[d.path] || {};
+  if (fx.courseLesson) return String(fx.courseLesson);
+  var m = d.file.match(/(?:^|[^a-z0-9])module[-_ ]?(\d+)[._-]([1-9]\d*|r)(?=[^a-z0-9]|$)/i);
+  if (m) return m[1] + "." + m[2].toUpperCase();
+  if (/(?:^|[^a-z0-9])module[-_ ]?0(?=[^a-z0-9]|$)/i.test(d.file)) return "0";
+  m = d.file.match(/(?:^|[^a-z0-9])review[-_ ]?(\d+)(?=[^a-z0-9]|$)/i);
+  return m ? "R" + m[1] : "";
+}
+function courseRoute(b, items, w) {
+  var used = [], total = b.modules.reduce(function(n,m){return n + m.lessons.length;},0);
+  var ready = b.modules.reduce(function(n,m){return n + m.lessons.filter(function(l){return items.some(function(d){return courseCode(d) === l.code && d.type === "lessons";});}).length;},0);
+  w.append(el("p","secsub", ready + " / " + total + " lessons available · Уроки по маршруту"));
+  b.modules.forEach(function(m){
+    var details = el("details","level course-module"), summary = el("summary",null,m.title);
+    var count = m.lessons.filter(function(l){return items.some(function(d){return courseCode(d) === l.code && d.type === "lessons";});}).length;
+    summary.append(el("span","cnt",count + " / " + m.lessons.length));
+    details.append(summary);
+    if (count || items.some(function(d){return m.lessons.some(function(l){return courseCode(d) === l.code;});})) details.open = true;
+    if (m.canDo) details.append(el("p","course-cando",m.canDo));
+    var pairs = el("div","pairs"), hd = el("div","phead");
+    hd.append(el("span","l","Lesson · Урок"),el("span","x",""),el("span","h","Homework · Домашка")); pairs.append(hd);
+    m.lessons.forEach(function(l){
+      var found = items.filter(function(d){return courseCode(d) === l.code && (d.type === "lessons" || d.type === "homework");});
+      var lessons = found.filter(function(d){return d.type === "lessons";}), homework = found.filter(function(d){return d.type === "homework";});
+      found.forEach(function(d){used.push(d.path);});
+      var row = el("div","pair" + (lessons.length && homework.length ? "" : " solo")), left = el("div","side"), right = el("div","side");
+      if(lessons.length) lessons.forEach(function(d){left.append(item(d));});
+      else { var planned = el("div","planned",l.code + " " + l.title); planned.append(el("span","soon",LOADED ? "Coming soon · Скоро" : FAILED ? "Not loaded · Не загружено" : "Loading…")); left.append(planned); }
+      if(homework.length) homework.forEach(function(d){right.append(item(d));});
+      else right.append(el("div","none","—"));
+      row.append(left,el("div","link"),right); pairs.append(row);
+    });
+    details.append(pairs); w.append(details);
+  });
+  var rest = items.filter(function(d){return used.indexOf(d.path) === -1;});
+  if(rest.length){var box=el("section","level");box.append(el("h2",null,"Other materials · Дополнительные материалы"),listByUnit(rest,false));w.append(box);}
+}
 function viewBook(b, onlyLevel) {
   var app = document.getElementById("app"); app.innerHTML = "";
   var bg = groupOf(grpOf(b)), w = el("div", "wrap"), back = el("button", "back", bg.id === "adults" ? "← All books · Все учебники" : "← " + bg.name + " · " + (bg.sub || "").split("·")[0].trim()); back.type = "button"; back.addEventListener("click", function () { location.hash = bg.id === "adults" ? "" : bg.id; });
   var head = el("div", "chead"); head.append(el("h1", null, b.name), el("span", "sub", b.sub || "")); w.append(back, head);
   var items = DATA.filter(function (d) { return d.dir === b.dir; });
+  if (Array.isArray(b.modules) && b.modules.length) { courseRoute(b, items, w); app.append(w); window.scrollTo(0, 0); return; }
   if (!items.length) { w.append(el("div", "empty", LOADED ? "Coming soon · Скоро здесь появятся уроки и домашние задания." : "Loading… · Загружаю…")); app.append(w); return; }
   var levels = uniq(items.map(function (d) { return d.level; })).sort(function (a, c) { return lvRank(a) - lvRank(c) || a.localeCompare(c); });
   if (levels.length > 1) {
