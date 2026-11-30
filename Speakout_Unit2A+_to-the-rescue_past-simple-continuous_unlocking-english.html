@@ -1585,19 +1585,29 @@ function builderC(key, items, name) {
   return g;
 }
 function talkCards(key, items, section) {
-  const st = items.map(() => ({ pick: null, said: false }));
+  const st = items.map(() => ({ said: false }));
   const g = h("div", { class: "list" });
+  const kind = section.includes("Headlines") ? "headlines" : section.includes("My story") ? "story" : section.includes("What were you doing") ? "alibi" : "warm";
+  const support = {
+    warm: [["My favourite animal is … because …", "Why do you like …?", "What about you?"], ["Yes, I've got … / No, I haven't.", "I'd like … because …", "Have you got …? / Would you like …?"]],
+    alibi: [["At … I was …-ing.", "What were you doing at …?", "Were you …-ing? / What happened next?"]],
+    headlines: [["I think … was/were …-ing when …", "While … was/were …-ing, …", "Suddenly, … / In the end, …", "What was/were … doing when …?", "Why did … + verb? / What happened next? / How did … + verb?"]],
+    story: [["One day, … / It was …", "I was …-ing when …", "Where were you? / What were you doing?"], ["Suddenly, … / While …, …", "Then …", "What happened next? / Why did … + verb?"], ["I decided to … / In the end, …", "Luckily, …", "How did it end? / How did you feel?"]]
+  };
+  const ideas = {
+    warm: [["dog · loyal", "cat · independent", "dolphin · clever", "fox · beautiful"], ["pet cat", "a dog", "allergy", "childhood hamster"]],
+    alibi: [["sleep", "breakfast", "get dressed", "walk the dog"], ["work", "study", "café", "drive home"], ["series", "book", "friends", "homework"], ["wish", "family", "fireworks", "sleep"]],
+    headlines: [["a sleeping family", "a kitchen fire", "neighbours passing by"], ["a garden", "a pool party", "firefighters"], ["delivery parcels", "a cardboard box", "a strange noise"], ["a school lesson", "a ladder", "a teacher at the window"]],
+    story: [["a cold evening", "the seaside", "a café"], ["a dog in a river", "an open door", "a stolen sandwich"], ["fire service", "the owner", "a safe ending"]]
+  };
   items.forEach(([q, ru, start, chunks], i) => {
-    const out = h("div", { class: "answer-line" }, h("span", { class: "muted" }, "Tap an answer below · Выбери ответ"));
-    const sayBtn = h("button", { class: "btn", type: "button", disabled: true, html: ICON.check + "I said it aloud!" });
-    const cbox = h("div", { class: "chips2" }, ...chunks.map(c => { const b = h("button", { class: "chip2", type: "button" }, c); b.addEventListener("click", () => {
-      st[i].pick = c; cbox.querySelectorAll(".chip2").forEach(x => x.classList.toggle("sel", x === b));
-      const sentence = (start ? start + " " : "") + c + (/[.!?]$/.test(c) ? "" : ".");
-      out.innerHTML = ""; out.append(h("b", null, sentence), " ", listenBtn(sentence)); sayBtn.disabled = st[i].said;
-    }); return b; }));
+    const lines = support[kind][support[kind].length === 1 ? 0 : i];
+    const panel = h("div", { class: "answer-line" }, h("b", null, "Language support"), ...lines.map(x => h("p", { class: "small" }, x)));
+    const hint = h("details", { class: "small" }, h("summary", { class: "btn ghost small" }, "💡 Need an idea?"), h("div", { class: "chips2" }, ...ideas[kind][i].map(x => h("span", { class: "chip2" }, x))));
+    const sayBtn = h("button", { class: "btn", type: "button", html: ICON.check + "I said it aloud!" });
     sayBtn.addEventListener("click", () => { if (st[i].said) return; st[i].said = true; sayBtn.disabled = true; sayBtn.innerHTML = ICON.check + "Well done!"; sayBtn.classList.add("got"); soundOk(); award(1, sayBtn); upd(); });
-    TEXT_FIELDS.push({ section, label: q, el: { get value() { return st[i].pick ? (start ? start + " " : "") + st[i].pick : ""; } } });
-    g.append(h("div", { class: "card q" }, h("span", { class: "qnum" }, String(i + 1)), h("div", { class: "body" }, h("div", { class: "qtext" }, q, " ", listenBtn(q), " ", ruHide(ru)), cbox, out, h("div", { class: "row-actions" }, sayBtn))));
+    TEXT_FIELDS.push({ section, label: q, el: { get value() { return st[i].said ? "Spoken aloud (self-confirmed)" : ""; } } });
+    g.append(h("div", { class: "card q" }, h("span", { class: "qnum" }, String(i + 1)), h("div", { class: "body" }, h("div", { class: "qtext" }, q, " ", listenBtn(q), " ", ruHide(ru)), panel, hint, h("div", { class: "row-actions" }, sayBtn))));
   });
   task(key, items.length, () => st.filter(x => x.said).length);
   return g;
@@ -2211,12 +2221,15 @@ function build() {
       h("div", null, h("span", { class: "eyebrow" }, "💡 Why?"), h("p", null, MISSION.why, " ", ruHide(MISSION.whyRu)))));
     s.append(wordBank(BANK_WORDS, BANK_RULES));
     s.append(h("figure", { class: "hero2" }, h("img", { src: IMG.guide, alt: "A guide dog on the stairs" }), h("figcaption", null, "Vlogs: What's your favourite animal? · This dog is a guide dog — it helps a person who can't see.", " ", ruHide("guide dog — собака‑поводырь"))));
-    s.append(...subT("A", "Let's talk", "Answer the questions. Choose an answer or say your own.", "Ответь на вопросы. Выбери ответ или скажи свой.", [["favourite", "любимый"], ["pet", "домашний питомец"]]));
+    s.append(...subT("A", "Let's talk", "Answer the questions in your own words. Ask your teacher a follow-up question.", "Ответь своими словами и задай учителю дополнительный вопрос.", [["favourite", "любимый"], ["pet", "домашний питомец"]]));
     s.append(talkCards("k1", DISCUSS, "Key 01 · Warm-up"));
-    s.append(...subT("Ex 1A", "Animals in danger?", "Look at the photos. Which animals are in danger? Why? Choose or say your own idea.", "Посмотри на фото. Какие животные в опасности? Почему? Выбери или скажи своё.", [["in danger", "в опасности"], ["can't fly yet", "ещё не умеет летать"]]));
-    s.append(h("div", { class: "photogrid" }, ...PHOTOS.map(([k, cap, ch], i) => { const out = h("div", { class: "answer-line" }, h("span", { class: "muted" }, "Is it in danger?"));
-      const b = h("div", { class: "chips2 small" }, ...ch.map(c => h("button", { class: "chip2", type: "button", onclick: e => { b.querySelectorAll(".chip2").forEach(x => x.classList.toggle("sel", x === e.currentTarget)); out.innerHTML = ""; out.append(h("b", null, c), " ", listenBtn(c)); PH[i] = c; refresh(); } }, c)));
-      return h("div", { class: "card pcard" }, h("img", { src: IMG[k], alt: cap }), h("b", null, cap), b, out); })));
+    s.append(...subT("Ex 1A", "Animals in danger?", "Look at the photos. Which animals are in danger? Why? Explain your own ideas.", "Посмотри на фото. Какие животные в опасности? Почему? Объясни своими словами.", [["in danger", "в опасности"], ["can't fly yet", "ещё не умеет летать"]]));
+    s.append(h("div", { class: "photogrid" }, ...PHOTOS.map(([k, cap, ch], i) => {
+      const ideaWords = [["lost", "walking", "owner"], ["frog", "catch", "play"], ["can't fly yet", "cat", "safe"], ["road", "cars", "slow"]];
+      const hint = h("details", { class: "small" }, h("summary", { class: "btn ghost small" }, "💡 Need an idea?"), h("div", { class: "chips2" }, ...ideaWords[i].map(x => h("span", { class: "chip2" }, x))));
+      const said = h("button", { class: "btn", type: "button", html: ICON.check + "I said it aloud!" });
+      said.addEventListener("click", () => { if (PH[i]) return; PH[i] = "Spoken aloud (self-confirmed)"; said.disabled = true; said.classList.add("got"); said.innerHTML = ICON.check + "Well done!"; soundOk(); refresh(); });
+      return h("div", { class: "card pcard" }, h("img", { src: IMG[k], alt: cap }), h("b", null, cap), h("div", { class: "answer-line" }, h("b", null, "Language support"), h("p", { class: "small" }, "I think … is / isn't in danger because …"), h("p", { class: "small" }, "It might … / It can't … / Why do you think …?")), hint, said); })));
     const PH = PHOTOS.map(() => null); task("k1", PHOTOS.length, () => PH.filter(Boolean).length);
     REPORT.push(() => ["== KEY 01 · EX 1A · IN DANGER? ==", ...PHOTOS.map(([, c], i) => c + ": " + (PH[i] || "—"))]);
   }
@@ -2292,7 +2305,7 @@ function build() {
 
   /* KEY 06 */
   { const s = section(KEYS[5], 5);
-    s.append(...subT("Ex 6A", "Headlines", "Read the headlines. What do you think happened? Choose an idea or invent your own.", "Прочитай заголовки. Как ты думаешь, что случилось? Выбери идею или придумай свою.", [["headline", "заголовок"], ["happened", "случилось"]]));
+    s.append(...subT("Ex 6A", "Headlines", "Read the headlines. Imagine what happened. Tell your teacher the story and ask follow-up questions.", "Прочитай заголовки. Придумай, что случилось, расскажи историю учителю и задай дополнительные вопросы.", [["headline", "заголовок"], ["happened", "случилось"]]));
     s.append(talkCards("k6", HEADLINES, "Key 06 · Ex 6A · Headlines"));
     s.append(...subT("Ex 6B", "Tell a story", "Tell your teacher an animal story — true or invented — in 3 steps.", "Расскажи историю о животном — настоящую или выдуманную — в 3 шага.", [["invented", "выдуманный"], ["set the scene", "описать обстановку"]]));
     s.append(talkCards("k6", TELL, "Key 06 · Ex 6B · My story"));
