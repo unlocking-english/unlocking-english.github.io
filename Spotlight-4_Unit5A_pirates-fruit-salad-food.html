@@ -987,21 +987,6 @@ const BOWLS = [
   {pic:["juice","juice","juice","juice"], no:"", options:["There's a lot of olive oil.","There's a lot of lemon juice.","There isn't any lemon juice."], answer:1}
 ];
 const EX4 = {q:"What's wrong with Larry's salad? There's a lot of ___ in it.", options:["sugar","lemon","salt"], answer:2};
-/* ---- 5 Practice Generator ---- */
-(function(){ const B=PANEL.g.body; goal(B,"g");
-  task(B,"🎲 Practise the food words and phrases.","Тренажёр: повтори продукты, правописание и грамматику. Один раунд — 8 заданий.");
-  practiceGen(B,{id:"gen",size:8,words:FOOD.map(f=>({w:f.w,ru:f.ru,pic:P3(f.k)})),sentences:[
-    {q:"There's a lot … sugar.",options:["of","any","in"],answer:0},
-    {q:"There isn't … salt.",options:["of","any","a lot"],answer:1},
-    {q:"Can you … me the lemon, please?",options:["put","make","pass"],answer:2},
-    {q:"Sure. Here you …!",options:["are","is","am"],answer:0},
-    {q:"There … any pepper in it.",options:["is","isn't","are"],answer:1},
-    {order:"Can you pass me the mango, please?"},
-    {order:"There isn't any salt in it."},
-    {order:"There's a lot of sugar in it."}
-  ]});
-})();
-
 /* ---- 6 my fruit salad (evidence) ---- */
 const MY = {
   pass:["mango","pineapple","lemon","coconut","banana"],
@@ -1121,7 +1106,22 @@ function BUILD(){
   const grammarBank=el("div","card bank",`<h3>📐 Grammar bank</h3><p><b>Can you pass me the …, please?</b> — Sure. Here you are!</p><p><b>There's a lot of …</b> — много.</p><p><b>There isn't any …</b> — совсем нет.</p>`); B.appendChild(grammarBank);
 })();
 
-/* ---- 5 my fruit salad (evidence) ---- */
+/* ---- 5 Practice Generator ---- */
+(function(){ const B=PANEL.g.body; goal(B,"g");
+  task(B,"🎲 Practise the food words and phrases.","Тренажёр: повтори продукты, правописание и грамматику. Один раунд — 8 заданий.");
+  practiceGen(B,{id:"gen",size:8,words:FOOD.map(f=>({w:f.w,ru:f.ru,pic:P3(f.k)})),sentences:[
+    {q:"There's a lot … sugar.",options:["of","any","in"],answer:0},
+    {q:"There isn't … salt.",options:["of","any","a lot"],answer:1},
+    {q:"Can you … me the lemon, please?",options:["put","make","pass"],answer:2},
+    {q:"Sure. Here you …!",options:["are","is","am"],answer:0},
+    {q:"There … any pepper in it.",options:["is","isn't","are"],answer:1},
+    {order:"Can you pass me the mango, please?"},
+    {order:"There isn't any salt in it."},
+    {order:"There's a lot of sugar in it."}
+  ]});
+})();
+
+/* ---- 6 my fruit salad (evidence) ---- */
 (function(){ const B=PANEL.m.body; goal(B,"m");
   task(B,"🥗 Make YOUR Pirate's fruit salad!","Сделай СВОЙ пиратский салат! Выбери слово в каждой строке. Осторожно: соль и перец — не для фруктового салата! 😉");
   const c=el("div","card"); B.appendChild(c); const S={};
