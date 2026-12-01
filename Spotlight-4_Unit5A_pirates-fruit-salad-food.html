@@ -1002,7 +1002,7 @@ const BB = {
     steps:["🍋 Lemon! → Jump! Fruit!","🧂 Salt! → Sit down! Not fruit!","🥭 Mango! → Jump!","🧈 Butter! → Sit down!","🍍 Pineapple! → Jump!","🫘 Beans! → Sit down!","🥥 Coconut! → Jump!","Great! Sit down, please. 😊"]}
 };
 const T_GOALS = ["Spotlight 4 · 5a (SB pp. 42–43): lemon, beans, mango, butter, coconut, flour, pineapple, olive oil, sugar, salt, pepper, tomato.","Chit-Chat: Can you pass me the …, please? — Sure. Here you are!","There's a lot of … / There isn't any … (сахар, соль, мёд — не считаем).","Ошибки: sugar [шу́гэ], flour [фла́уэ]; a lot без of; There is no any; Give me! вместо Can you pass me…, please?","Финал: «My fruit salad» — 4 предложения + запись. Критерий: 8 из 10 с первой попытки. Урок 1 из 2 (дальше 5b How much / How many)."];
-const T_PLAN = [["0–4","0 · Hello + favourite fruit"],["4–13","1 · 12 слов (упр. 1) + память"],["13–19","2 · Chit-Chat: Pass it! (упр. 2)"],["19–22","🍍 Fruit or not?"],["22–32","3 · История (упр. 3): чтение, порядок, вопросы"],["32–37","4 · What's wrong? (упр. 4) + a lot of / isn't any; 5 · Practice Generator — при наличии времени или после урока"],["37–42","6 · My fruit salad + запись"],["42–45","🎁 Отзыв, отчёт, сундук"]];
+const T_PLAN = [["0–4","0 · Hello + favourite fruit"],["4–13","1 · 12 слов (упр. 1) + память + Practice Generator"],["13–19","2 · Chit-Chat: Pass it! (упр. 2)"],["19–22","🍍 Fruit or not?"],["22–32","3 · История (упр. 3): чтение, порядок, вопросы"],["32–37","4 · What's wrong? (упр. 4) + a lot of / isn't any; 5 · Practice Generator — при наличии времени или после урока"],["37–42","6 · My fruit salad + запись"],["42–45","🎁 Отзыв, отчёт, сундук"]];
 const LESSON_MIN = 45;
 
 const MISSIONS = [
@@ -1018,7 +1018,7 @@ const MISSIONS = [
 const TASKS = {}, MAIN=[], BONUS=[];
 function reg(m,id){ (TASKS[m]=TASKS[m]||[]).push(id); (m==="bonus"?BONUS:MAIN).push(id); }
 reg("w","nm"); reg("w","fav");
-reg("f","food"); FPIC.forEach((_,i)=>reg("f","fp"+i)); reg("f","mem");
+reg("f","food"); FPIC.forEach((_,i)=>reg("f","fp"+i)); reg("f","mem"); reg("f","genFood");
 PASS.forEach((_,i)=>reg("c","ps"+i)); BUILD2.forEach((_,i)=>reg("c","b2_"+i)); reg("c","ask"); reg("c","bb-fruit");
 reg("s","read"); reg("s","order"); SQ.forEach((_,i)=>reg("s","sq"+i));
 reg("r","ex4"); BOWLS.forEach((_,i)=>reg("r","bw"+i)); reg("g","gen");
@@ -1056,6 +1056,8 @@ function BUILD(){
   task(B,"🙈 Hide the words! How many can you remember?","Спрячь слова и назови учителю все продукты, которые помнишь. Сколько получилось?",true);
   const mc=el("div","card"); const hb=el("button","btn small","🙈 Hide the words"); hb.type="button"; hb.dataset.ue="skip"; hb.onclick=()=>{ grid.classList.toggle("blurred"); hb.textContent=grid.classList.contains("blurred")?"👀 Show the words":"🙈 Hide the words"; if(grid.classList.contains("blurred")) grid.scrollIntoView({behavior:"smooth",block:"center"}); }; mc.appendChild(hb);
   const g=el("div","verbs"); MEM.forEach(w=>{ const b=el("button","vchip",w); b.type="button"; b.onclick=()=>{ g.querySelectorAll(".vchip").forEach(x=>x.classList.toggle("on",x===b)); award("mem",b); }; g.appendChild(b); }); mc.appendChild(g); B.appendChild(mc);
+  task(B,"🎲 Practice Generator · Food words","Повтори все 12 слов: слушай, пиши и выбирай. Один раунд — 8 заданий.",true);
+  practiceGen(B,{id:"genFood",size:8,words:FOOD.map(f=>({w:f.w,ru:f.ru,pic:P3(f.k)}))});
 })();
 
 /* ---- 2 chit-chat: pass it! ---- */
