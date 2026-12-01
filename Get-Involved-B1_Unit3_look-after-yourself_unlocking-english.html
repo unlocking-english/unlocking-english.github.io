@@ -1487,6 +1487,61 @@ const MISSION = {
 };
 
 /* =========================================================    CONTENT    ========================================================= */
+
+/* Lesson-local open speaking support, TECHNICAL 2.8.
+   Ideas are optional native disclosures, not answers or assessed interactions. */
+function ueHealthSupport(language, questions, ideas) {
+  return [
+    h("div", { class: "answer-line", style: "display:block;padding:14px 16px;margin:12px 0 8px;line-height:1.6" },
+      h("b", { style: "font-size:1.08em" }, "Language support"), "  ", language.join("  ·  "),
+      h("p", { style: "margin:12px 0 0" }, questions.join("  ·  "))),
+    h("details", { style: "margin:8px 0 0" },
+      h("summary", { class: "btn ghost small", style: "display:inline-flex;cursor:pointer;list-style:none" }, "💡 Need an idea?"),
+      h("div", { class: "ex small", style: "margin-top:8px" }, ideas.join("  ·  ")))
+  ];
+}
+function ueHealthSpeaking(key, items, sectionName, earnsCoin = true) {
+  const done = items.map(() => false);
+  const group = h("div", { class: "list" });
+  items.forEach(([q, ru, language, questions, ideas], i) => {
+    const say = h("button", { class: "btn", type: "button", html: ICON.check + "I said it aloud!" });
+    say.addEventListener("click", () => {
+      if (done[i]) return;
+      done[i] = true; say.disabled = true; say.innerHTML = ICON.check + "Well done!";
+      say.classList.add("got"); soundOk(); if (earnsCoin) award(1, say); refresh();
+    });
+    group.append(h("div", { class: "card q" }, h("span", { class: "qnum" }, String(i + 1)),
+      h("div", { class: "body" }, h("div", { class: "qtext" }, q, " ", listenBtn(q), " ", ruHide(ru)),
+        ...ueHealthSupport(language, questions, ideas),
+        h("div", { class: "row-actions" }, say))));
+  });
+  task(key, items.length, () => done.filter(Boolean).length);
+  REPORT.push(() => ["== " + sectionName.toUpperCase() + " — " + done.filter(Boolean).length + " / " + items.length + " spoken =="]);
+  return group;
+}
+const UE_HEALTH_WDYT = [
+  ["How can you improve your health?", "Как ты можешь улучшить своё здоровье?", ["I can …", "I should … more often.", "I could … less.", "It helps me (to) …"], ["How often do you …?", "Why is … important?"], ["do exercise", "healthy diet", "play sports", "fruit and vegetables", "less TV", "less sugar"]],
+  ["Add two more ways to stay healthy.", "Добавь ещё два способа.", ["Another way is to …", "We should also …", "It is a good idea to …"], ["What else can we do?", "Which habit would you change?"], ["more water", "enough sleep", "time outdoors", "less fast food"]]
+];
+const UE_HEALTH_FREQ = [
+  ["I often play sports. How often do you?", "Я часто занимаюсь спортом. А ты?", ["I always / usually / often / sometimes …", "I hardly ever / never …", "I … twice a week."], ["How often do you …?", "Which sports do you play?", "Who do you … with?"], ["football", "swimming", "running", "gym", "home workouts"]],
+  ["I usually eat fruit for breakfast. What about you?", "Я обычно ем фрукты на завтрак. А ты?", ["I usually … for breakfast.", "I sometimes …", "I hardly ever / never …", "I … every morning."], ["What do you usually eat for breakfast?", "How often do you …?"], ["fruit", "vegetables", "porridge", "sugary snacks", "skip breakfast"]]
+];
+const UE_HEALTH_DISCUSS = [
+  ["Why is it important to spend time outdoors?", "Почему важно проводить время на улице?", ["It is important because …", "Spending time outdoors helps me …", "It can improve …"], ["How often do you go outside?", "What do you like doing outdoors?"], ["fresh air", "sunlight", "mood", "relaxation", "sleep"]],
+  ["What do you do when you feel stressed?", "Что ты делаешь, когда нервничаешь?", ["When I feel stressed, I usually …", "I try to …", "… helps me relax."], ["What makes you feel stressed?", "Does … help you relax?"], ["a walk", "music", "sport", "a friend", "a break"]],
+  ["How much sleep do you get?", "Сколько ты спишь?", ["I usually get about … hours of sleep.", "I go to bed at …", "I don't get enough sleep because …"], ["What time do you go to bed?", "Do you get enough sleep?"], ["school nights", "weekends", "late bedtime", "early mornings", "screen time"]],
+  ["What do you do to improve your mood?", "Что ты делаешь, чтобы поднять настроение?", ["To improve my mood, I …", "I feel better when I …", "… usually cheers me up."], ["What helps you feel better?", "How often do you …?"], ["a run", "best friend", "music", "a funny video", "fresh air"]],
+  ["How do you keep fit?", "Как ты поддерживаешь форму?", ["I keep fit by …-ing.", "I usually …", "I try to … times a week.", "I'd like to … more often."], ["Which sports do you enjoy?", "How often do you exercise?", "Who do you exercise with?"], ["football", "swimming", "walking", "cycling", "workout buddy"]]
+];
+const UE_HEALTH_ADVICE = [
+  ["Drink — How much water? When?", "Питьё — сколько воды? Когда?", ["You should drink …", "Try to …", "If you forget to …, you could …"], ["How much water do you drink?", "How often do you …?"], ["water bottle", "reminder", "after exercise", "stay hydrated"]],
+  ["Eat — What? What to avoid?", "Питание — что есть? Чего избегать?", ["You should eat …", "Try not to …", "Instead of …, you could …"], ["What do you usually eat?", "How often do you have …?"], ["fruit and vegetables", "healthy snacks", "sugary snacks", "skip breakfast", "fast food"]],
+  ["Sleep — How much? When to go to bed?", "Сон — сколько? Когда ложиться?", ["Try to get … hours of sleep.", "You could go to bed …", "If you feel tired, …"], ["What time do you go to bed?", "How much sleep do you get?"], ["enough sleep", "bedtime routine", "screens", "school nights"]],
+  ["Move — How often? With whom?", "Движение — как часто? С кем?", ["You should … regularly.", "Why don't you …?", "It's easier to … with …"], ["How often do you exercise?", "Who do you … with?", "Which sport would you try?"], ["workout buddy", "playlist", "sports kit", "walk", "keep fit"]],
+  ["Relax — What helps your mood?", "Отдых — что поднимает настроение?", ["When you feel stressed, try …-ing.", "You could … to improve your mood.", "… might help you relax."], ["What makes you feel stressed?", "What helps you relax?"], ["time outdoors", "music", "breathing", "friends", "relaxation app"]]
+];
+
 /* Small talk + WDYT (warm-up) */
 const SMALL = [
   ["How was your week? Did you do anything healthy?", "Как неделя? Делал(а) что-нибудь для здоровья?", "", ["It was OK — I played football twice.", "Busy! I hardly ever exercised.", "Great — I went for a run with my friend.", "Tiring — I didn't get enough sleep."]],
@@ -1668,11 +1723,11 @@ function build() {
   { const s = section(KEYS[0], 0);
     s.append(missionCard(MISSION));
     s.append(stageBadge("1", "Small talk + WDYT", "Разминка · 6 мин"));
-    s.append(...sT("WDYT?", "How can you improve your health?", "Look at the list of ways to stay healthy. Can you add any more?", "Посмотри на список. Можешь добавить ещё?", [["health", "здоровье"], ["habit", "привычка"]]));
-    s.append(talkCards("k1", WDYT, "Key 01 · WDYT"));
+    s.append(...sT("WDYT?", "How can you improve your health?", "Share your own ideas for staying healthy. Use the language support; open the ideas only if you need them.", "Предложи свои способы оставаться здоровым. Используй языковые опоры; открывай идеи только при необходимости.", [["health", "здоровье"], ["habit", "привычка"]]));
+    s.append(ueHealthSpeaking("k1", UE_HEALTH_WDYT, "Key 01 · WDYT"));
     s.append(stageBadge("2", "Adverbs of frequency", "Наречия · 5 мин"));
     s.append(...sT("Ex 2", "How often…?", "Use always, often, usually, sometimes, hardly ever, never to talk about your habits.", "Используй наречия частотности, говоря о привычках.", [["always", "всегда"], ["often", "часто"], ["usually", "обычно"], ["sometimes", "иногда"], ["hardly ever", "почти никогда"], ["never", "никогда"]]));
-    s.append(talkCards("k1", FREQ, "Key 01 · Ex 2 · Frequency"));
+    s.append(ueHealthSpeaking("k1", UE_HEALTH_FREQ, "Key 01 · Ex 2 · Frequency"));
   }
   /* Key 02 — Discover */
   { const s = section(KEYS[1], 1);
@@ -1688,11 +1743,11 @@ function build() {
   { const s = section(KEYS[2], 2);
     s.append(stageBadge("5", "Discussion", "Обсуждение · 10 мин"));
     s.append(...sT("Ex 5", "Answer the questions", "Use adverbs of frequency and the new vocabulary.", "Используй наречия частотности и новую лексику.", [["answer", "ответ"]]));
-    s.append(talkCards("k3", HEALTHY, "Key 03 · Ex 5 · Discuss"));
+    s.append(ueHealthSpeaking("k3", UE_HEALTH_DISCUSS, "Key 03 · Ex 5 · Discuss"));
     s.append(...sT("Ex 6", "3 · 2 · 1", "Write three things you often do, two you'd like to do more, one you'd like to do less.", "Напиши 3 вещи, которые делаешь часто, 2 — которые чаще, 1 — которые реже.", [["often", "часто"]]));
     s.append(h("div", { class: "card rule" }, h("p", null, "✓ Three things I often do are ", h("b", null, "…"), h("br"), "✓ Two things I would like to do more often are ", h("b", null, "…"), h("br"), "✓ One thing I'd like to do less often is ", h("b", null, "…")), ruHide("Используй фразы из урока: play sports, eat fruit, drink water, watch less TV…")));
     s.append(...sT("Ex 7", "Compare with a partner", "Find out more information — ask follow-up questions.", "Узнай больше — задавай уточняющие вопросы.", [["compare", "сравни"]]));
-    s.append(h("div", { class: "card rule" }, h("p", null, "— I often play sports, drink plenty of water and go to bed late.", h("br"), "— ", h("b", null, "Which sports do you play?")), ruHide("Уточняющий вопрос после утверждения партнёра.")));
+    s.append(h("div", { class: "card" }, ...ueHealthSupport(["I often …", "I would like to … more often.", "I would like to … less often."], ["Which … do you …?", "How often do you …?", "Why do you …?", "What about you?"], ["sports", "water", "bedtime", "healthy snacks", "time outdoors"])));
   }
   /* Key 04 — Video */
   { const s = section(KEYS[3], 3);
@@ -1715,7 +1770,7 @@ function build() {
     s.append(stageBadge("8", "Your top 5 tips", "Говорение · 5 мин"));
     s.append(...sT("🎯", "Give your own advice", "Give your partner 5 health tips — one for each topic + a follow-up question. Use the phrases from this lesson.", "Дай партнёру 5 советов — по одному на каждую тему + уточняющий вопрос. Используй фразы урока.", [["advice", "совет"], ["follow-up", "уточнение"]]));
     s.append(h("div", { class: "card rule" }, h("b", null, "✅ Checklist"), h("p", null, "□ Drink / Eat / Sleep / Move / Relax", h("br"), "□ adverbs of frequency (always, often, usually…)", h("br"), "□ target vocab: stressed, mood, fit, skip, snack, hydrated, sugary", h("br"), "□ follow-up question: How often…? / Why? / What about you?", h("br"), "🚫 no «I play sometimes sport» · no «I am feeling stress»"), ruHide("5 советов по темам: Drink, Eat, Sleep, Move, Relax. Каждый совет + уточняющий вопрос. Учитель ловит ошибки в порядке наречий и формах слов.")));
-    s.append(speakSteps("k6", ADVICE, "Key 06 · Your top 5 (evidence)"));
+    s.append(ueHealthSpeaking("k6", UE_HEALTH_ADVICE, "Key 06 · Your top 5 (evidence)", false));
   }
   glossAll(document.getElementById("lesson"));
   checkYourself(CAN_DO);
