@@ -1,5 +1,9 @@
 {
  "fix": {
+  "Spotlight-5_Unit3C-3D_my-bedroom-english-house.html": {"dir":"Spotlight","level":"Spotlight 5","type":"lessons","title":"My bedroom · Part 1"},
+  "Spotlight-5_Unit3C-3D_my-bedroom-english-house_part2.html": {"dir":"Spotlight","level":"Spotlight 5","type":"lessons","title":"An English house · Part 2"},
+  "Spotlight-5_Unit3C-3D_my-bedroom-english-house-homework-1.html": {"dir":"Spotlight","level":"Spotlight 5","type":"homework","title":"My bedroom · Homework 1"},
+  "Spotlight-5_Unit3C-3D_my-bedroom-english-house-homework-2.html": {"dir":"Spotlight","level":"Spotlight 5","type":"homework","title":"An English house · Homework 2"},
   "English-File-A2_Unit5_PE3-the-real-london-homework_unlocking-english.html": {
    "dir": "English File",
    "level": "A2",
@@ -4857,7 +4861,11 @@
       "Spotlight-5_Unit2A_im-from-countries-nationalities-have-got.html": "2|2a",
       "Spotlight-5_Unit2A_have-got-grammar-trainer.html": "2|2a",
       "Spotlight-5_Unit2C-2D_my-collection-uk-souvenirs-english-in-use.html": "2|2·CC",
-      "Spotlight-5_Unit3A_at-home-rooms-ordinal-numbers.html": "3|3a"
+      "Spotlight-5_Unit3A_at-home-rooms-ordinal-numbers.html": "3|3a",
+      "Spotlight-5_Unit3C-3D_my-bedroom-english-house.html": "3|3c",
+      "Spotlight-5_Unit3C-3D_my-bedroom-english-house_part2.html": "3|3·CC",
+      "Spotlight-5_Unit3C-3D_my-bedroom-english-house-homework-1.html": "3|3c",
+      "Spotlight-5_Unit3C-3D_my-bedroom-english-house-homework-2.html": "3|3·CC"
      }
     }
    ]
