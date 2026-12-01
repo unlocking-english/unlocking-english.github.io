@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spotlight 4 · Module 3 · 5a · Pirate's fruit salad! · Food, Can you pass me…? · Unlocking English with Val · Unlocking English with Val</title>
+<title>Spotlight 4 · Module 3 · 5a · Pirate's fruit salad! · Food, Can you pass me…? · Unlocking English with Val</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Comfortaa:wght@700&family=Nunito:wght@600;700;800&family=Playfair+Display:wght@900&display=swap&subset=cyrillic" rel="stylesheet" media="print" onload="this.media='all'">
@@ -987,7 +987,22 @@ const BOWLS = [
   {pic:["juice","juice","juice","juice"], no:"", options:["There's a lot of olive oil.","There's a lot of lemon juice.","There isn't any lemon juice."], answer:1}
 ];
 const EX4 = {q:"What's wrong with Larry's salad? There's a lot of ___ in it.", options:["sugar","lemon","salt"], answer:2};
-/* ---- 5 my fruit salad (evidence) ---- */
+/* ---- 5 Practice Generator ---- */
+(function(){ const B=PANEL.g.body; goal(B,"g");
+  task(B,"🎲 Practise the food words and phrases.","Тренажёр: повтори продукты, правописание и грамматику. Один раунд — 8 заданий.");
+  practiceGen(B,{id:"gen",size:8,words:FOOD.map(f=>({w:f.w,ru:f.ru,pic:P3(f.k)})),sentences:[
+    {q:"There's a lot … sugar.",options:["of","any","in"],answer:0},
+    {q:"There isn't … salt.",options:["of","any","a lot"],answer:1},
+    {q:"Can you … me the lemon, please?",options:["put","make","pass"],answer:2},
+    {q:"Sure. Here you …!",options:["are","is","am"],answer:0},
+    {q:"There … any pepper in it.",options:["is","isn't","are"],answer:1},
+    {order:"Can you pass me the mango, please?"},
+    {order:"There isn't any salt in it."},
+    {order:"There's a lot of sugar in it."}
+  ]});
+})();
+
+/* ---- 6 my fruit salad (evidence) ---- */
 const MY = {
   pass:["mango","pineapple","lemon","coconut","banana"],
   lot:["sugar","lemon juice","honey","salt"],
@@ -1002,7 +1017,7 @@ const BB = {
     steps:["🍋 Lemon! → Jump! Fruit!","🧂 Salt! → Sit down! Not fruit!","🥭 Mango! → Jump!","🧈 Butter! → Sit down!","🍍 Pineapple! → Jump!","🫘 Beans! → Sit down!","🥥 Coconut! → Jump!","Great! Sit down, please. 😊"]}
 };
 const T_GOALS = ["Spotlight 4 · 5a (SB pp. 42–43): lemon, beans, mango, butter, coconut, flour, pineapple, olive oil, sugar, salt, pepper, tomato.","Chit-Chat: Can you pass me the …, please? — Sure. Here you are!","There's a lot of … / There isn't any … (сахар, соль, мёд — не считаем).","Ошибки: sugar [шу́гэ], flour [фла́уэ]; a lot без of; There is no any; Give me! вместо Can you pass me…, please?","Финал: «My fruit salad» — 4 предложения + запись. Критерий: 8 из 10 с первой попытки. Урок 1 из 2 (дальше 5b How much / How many)."];
-const T_PLAN = [["0–4","0 · Hello + favourite fruit"],["4–13","1 · 12 слов (упр. 1) + память"],["13–19","2 · Chit-Chat: Pass it! (упр. 2)"],["19–22","🍍 Fruit or not?"],["22–32","3 · История (упр. 3): чтение, порядок, вопросы"],["32–37","4 · What's wrong? (упр. 4) + a lot of / isn't any; тренажёр — при наличии времени или после урока"],["37–42","5 · My fruit salad + запись"],["42–45","🎁 Отзыв, отчёт, сундук"]];
+const T_PLAN = [["0–4","0 · Hello + favourite fruit"],["4–13","1 · 12 слов (упр. 1) + память"],["13–19","2 · Chit-Chat: Pass it! (упр. 2)"],["19–22","🍍 Fruit or not?"],["22–32","3 · История (упр. 3): чтение, порядок, вопросы"],["32–37","4 · What's wrong? (упр. 4) + a lot of / isn't any; 5 · Practice Generator — при наличии времени или после урока"],["37–42","6 · My fruit salad + запись"],["42–45","🎁 Отзыв, отчёт, сундук"]];
 const LESSON_MIN = 45;
 
 const MISSIONS = [
@@ -1011,7 +1026,8 @@ const MISSIONS = [
   {k:"c", n:"2", icon:"🤲", title:"Pass it!",          brief:"Can you pass me…?",             ru:"Передай, пожалуйста (упр. 2)."},
   {k:"s", n:"3", icon:"🏴‍☠️", title:"The story",        brief:"Pirate's fruit salad",          ru:"История про салат (упр. 3)."},
   {k:"r", n:"4", icon:"🧂", title:"What's wrong?",     brief:"a lot of · isn't any",          ru:"Что не так с салатом? (упр. 4)"},
-  {k:"m", n:"5", icon:"🥗", title:"My fruit salad",    brief:"4 sentences · record",          ru:"Мой фруктовый салат."},
+  {k:"g", n:"5", icon:"🎲", title:"Practice Generator", brief:"Mix · Spelling · Words · Grammar", ru:"Тренажёр: один раунд или больше."},
+  {k:"m", n:"6", icon:"🥗", title:"My fruit salad",    brief:"4 sentences · record",          ru:"Мой фруктовый салат."},
   {k:"key",n:"🎁", icon:"🗝️", title:"The prize",        brief:"Review · report · chest",       ru:"Отзыв, отчёт и сундук!"}
 ];
 const TASKS = {}, MAIN=[], BONUS=[];
@@ -1020,7 +1036,7 @@ reg("w","nm"); reg("w","fav");
 reg("f","food"); FPIC.forEach((_,i)=>reg("f","fp"+i)); reg("f","mem");
 PASS.forEach((_,i)=>reg("c","ps"+i)); BUILD2.forEach((_,i)=>reg("c","b2_"+i)); reg("c","ask"); reg("c","bb-fruit");
 reg("s","read"); reg("s","order"); SQ.forEach((_,i)=>reg("s","sq"+i));
-reg("r","ex4"); BOWLS.forEach((_,i)=>reg("r","bw"+i)); reg("r","gen");
+reg("r","ex4"); BOWLS.forEach((_,i)=>reg("r","bw"+i)); reg("g","gen");
 reg("m","my"); reg("m","rec");
 
 const FW = k => FOOD.find(f=>f.k===k||f.w===k);
@@ -1101,17 +1117,6 @@ function BUILD(){
   task(B,"🥣 Look in the bowl. What can you say?","Посмотри в миску. Что можно сказать? Выбери и скажи вслух.",true);
   BOWLS.forEach((t,i)=>{ const pic=t.pic.length?`<div class="bowlpic">${t.pic.map(P3).join("")}</div>`:`<div class="bowlpic none">${P3(t.no)}<span class="nope">✕</span></div>`;
     choiceCard(B,t,"bw"+i,{pre:el("div","artbox bowlbox",P3("bowl")+pic),audio:false,onOk:()=>speak(t.options[t.answer])}); });
-  task(B,"🎲 Practise the food words and phrases.","Тренажёр: повтори продукты, правописание и грамматику. Один раунд — 8 заданий.");
-  practiceGen(B,{id:"gen",size:8,words:FOOD.map(f=>({w:f.w,ru:f.ru,pic:P3(f.k)})),sentences:[
-    {q:"There's a lot … sugar.",options:["of","any","in"],answer:0},
-    {q:"There isn't … salt.",options:["of","any","a lot"],answer:1},
-    {q:"Can you … me the lemon, please?",options:["put","make","pass"],answer:2},
-    {q:"Sure. Here you …!",options:["are","is","am"],answer:0},
-    {q:"There … any pepper in it.",options:["is","isn't","are"],answer:1},
-    {order:"Can you pass me the mango, please?"},
-    {order:"There isn't any salt in it."},
-    {order:"There's a lot of sugar in it."}
-  ]});
   const wordBank=el("div","card bank",`<h3>📚 Word bank</h3>${FOOD.map(f=>`<p><b>${f.w}</b> — ${f.ru}</p>`).join("")}`); B.appendChild(wordBank);
   const grammarBank=el("div","card bank",`<h3>📐 Grammar bank</h3><p><b>Can you pass me the …, please?</b> — Sure. Here you are!</p><p><b>There's a lot of …</b> — много.</p><p><b>There isn't any …</b> — совсем нет.</p>`); B.appendChild(grammarBank);
 })();
