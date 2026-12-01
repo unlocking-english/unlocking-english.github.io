@@ -1,5 +1,15 @@
 {
  "fix": {
+  "English-File-A2_Unit5_PE3-the-real-london-homework_unlocking-english.html": {
+   "dir": "English File",
+   "level": "A2",
+   "type": "homework",
+   "title": "Practical English · Episode 3 · The real London · Homework",
+   "unit": {
+    "k": 5.9,
+    "label": "Practical English · Episode 3"
+   }
+  },
   "Speakout-A2_Unit2C_eating-out_ordering-a-meal_unlocking-english.html": {
    "dir": "Speakout",
    "level": "A2",
@@ -341,6 +351,13 @@
   }
  ],
  "books": [
+  {
+   "dir": "English File",
+   "name": "English File",
+   "sub": "Adults · Practical English",
+   "grp": "adults",
+   "color": "#6F4E37"
+  },
   {
    "dir": "English for Travel",
    "name": "English for Travel",
