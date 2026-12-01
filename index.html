@@ -363,6 +363,8 @@ function textbookCode(d, r) {
   // Unambiguous filenames only; other material remains visible below the route.
   m = n.match(/(?:^|[_-])Route[-_]([0-9A-Za-z.]+)(?=[_-]|\.html)/i); if(m) return unique(m[1]);
   if(r.kind==="speakout"){
+    m=n.match(/(?:^|[^a-z0-9])unit[-_ ]?(\d{1,2})[-_ ]+review(?=[^a-z]|$)/i) || n.match(/(?:^|[^a-z0-9])review[-_ ]?(\d{1,2})(?=[^a-z0-9]|$)/i) || n.match(/(?:^|[^a-z0-9])(?:unit[-_ ]?)?(\d{1,2})r(?=[^a-z0-9]|$)/i);
+    if(m) return unique(m[1]+"R");
     m=n.match(/(?:^|[^a-z0-9])(?:unit[-_ ]?|lesson[-_ ]?)?(\d{1,2}[a-d])(?=[^a-z0-9]|$)/i);
     return m?unique(m[1]):"";
   }

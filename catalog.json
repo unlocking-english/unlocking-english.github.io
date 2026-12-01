@@ -666,6 +666,11 @@
          "code": "1|1D",
          "label": "1D",
          "title": "Family and friends"
+        },
+        {
+         "code": "1|1R",
+         "label": "1R",
+         "title": "Unit 1 Review"
         }
        ],
        "canDo": "I can introduce myself and talk about the people in my life"
@@ -693,6 +698,11 @@
          "code": "2|2D",
          "label": "2D",
          "title": "The Indian Relay"
+        },
+        {
+         "code": "2|2R",
+         "label": "2R",
+         "title": "Unit 2 Review"
         }
        ],
        "canDo": "I can talk about food, my habits and order a meal"
@@ -720,6 +730,11 @@
          "code": "3|3D",
          "label": "3D",
          "title": "Your neighbourhood"
+        },
+        {
+         "code": "3|3R",
+         "label": "3R",
+         "title": "Unit 3 Review"
         }
        ],
        "canDo": "I can describe my home and my area and invite people"
@@ -747,6 +762,11 @@
          "code": "4|4D",
          "label": "4D",
          "title": "Sakura time"
+        },
+        {
+         "code": "4|4R",
+         "label": "4R",
+         "title": "Unit 4 Review"
         }
        ],
        "canDo": "I can talk about the past, numbers and shopping"
@@ -774,6 +794,11 @@
          "code": "5|5D",
          "label": "5D",
          "title": "My weekend was …"
+        },
+        {
+         "code": "5|5R",
+         "label": "5R",
+         "title": "Unit 5 Review"
         }
        ],
        "canDo": "I can tell stories about my past and apologise"
@@ -801,6 +826,11 @@
          "code": "6|6D",
          "label": "6D",
          "title": "Cities: nature's new wild"
+        },
+        {
+         "code": "6|6R",
+         "label": "6R",
+         "title": "Unit 6 Review"
         }
        ],
        "canDo": "I can describe people and places and find my way in a city"
@@ -828,6 +858,11 @@
          "code": "7|7D",
          "label": "7D",
          "title": "Would you like to …?"
+        },
+        {
+         "code": "7|7R",
+         "label": "7R",
+         "title": "Unit 7 Review"
         }
        ],
        "canDo": "I can talk about jobs and skills and make phone calls"
@@ -855,6 +890,11 @@
          "code": "8|8D",
          "label": "8D",
          "title": "Arctic Academy"
+        },
+        {
+         "code": "8|8R",
+         "label": "8R",
+         "title": "Unit 8 Review"
         }
        ],
        "canDo": "I can plan a trip, ask for things in a hotel and talk about a trip"
@@ -870,7 +910,8 @@
       "Speakout-A2_Unit2A_cant-live-without-it_a-an-some-any_unlocking-english.html": "2|2A",
       "Speakout-A2_Unit2A_cant-live-without-it-workbook-homework_unlocking-english.html": "2|2A",
       "Speakout-A2_Unit5B_life-events-workbook-homework_unlocking-english.html": "5|5B",
-      "Speakout-A2_Unit6A_meet-me-in-town_present-continuous_unlocking-english.html": "6|6A"
+      "Speakout-A2_Unit6A_meet-me-in-town_present-continuous_unlocking-english.html": "6|6A",
+      "Speakout-A2_Unit1_review-1_unlocking-english.html": "1|1R"
      }
     },
     {
@@ -900,6 +941,11 @@
          "code": "1|1D",
          "label": "1D",
          "title": "I love cooking!"
+        },
+        {
+         "code": "1|1R",
+         "label": "1R",
+         "title": "Unit 1 Review"
         }
        ],
        "canDo": "I can talk about my life, work and likes and ask people about theirs"
@@ -927,6 +973,11 @@
          "code": "2|2D",
          "label": "2D",
          "title": "Difficult situations"
+        },
+        {
+         "code": "2|2R",
+         "label": "2R",
+         "title": "Unit 2 Review"
         }
        ],
        "canDo": "I can tell stories, talk about travel problems and offer help"
@@ -954,6 +1005,11 @@
          "code": "3|3D",
          "label": "3D",
          "title": "School rules"
+        },
+        {
+         "code": "3|3R",
+         "label": "3R",
+         "title": "Unit 3 Review"
         }
        ],
        "canDo": "I can talk about education, rules and TV and give clear instructions"
@@ -981,6 +1037,11 @@
          "code": "4|4D",
          "label": "4D",
          "title": "A taste of the Bayous"
+        },
+        {
+         "code": "4|4R",
+         "label": "4R",
+         "title": "Unit 4 Review"
         }
        ],
        "canDo": "I can talk about my experiences, compare journeys and recommend things"
@@ -1008,6 +1069,11 @@
          "code": "5|5D",
          "label": "5D",
          "title": "Can you lend me your …?"
+        },
+        {
+         "code": "5|5R",
+         "label": "5R",
+         "title": "Unit 5 Review"
         }
        ],
        "canDo": "I can talk about objects, quantities and products"
@@ -1035,6 +1101,11 @@
          "code": "6|6D",
          "label": "6D",
          "title": "Driven: The Billy Monger Story"
+        },
+        {
+         "code": "6|6R",
+         "label": "6R",
+         "title": "Unit 6 Review"
         }
        ],
        "canDo": "I can talk about sport, stress and health"
@@ -1062,6 +1133,11 @@
          "code": "7|7D",
          "label": "7D",
          "title": "Nice picture!"
+        },
+        {
+         "code": "7|7R",
+         "label": "7R",
+         "title": "Unit 7 Review"
         }
        ],
        "canDo": "I can make plans, talk about food and ask for permission"
@@ -1089,6 +1165,11 @@
          "code": "8|8D",
          "label": "8D",
          "title": "Tomorrow's Food"
+        },
+        {
+         "code": "8|8R",
+         "label": "8R",
+         "title": "Unit 8 Review"
         }
        ],
        "canDo": "I can make predictions, talk about decisions and check information"
@@ -1098,7 +1179,9 @@
       "Speakout-A2plus_Unit1A_something-in-common_questions_unlocking-english.html": "1|1A",
       "Speakout_Unit2A+_to-the-rescue_past-simple-continuous_unlocking-english.html": "2|2A",
       "Speakout_2A_to-the-rescue_past-simple-continuous-homework_unlocking-english.html": "2|2A",
-      "Speakout-A2plus_Unit2A_listening-2-01-animal-rescues_unlocking-english.html": "2|2A"
+      "Speakout-A2plus_Unit2A_listening-2-01-animal-rescues_unlocking-english.html": "2|2A",
+      "Speakout-A2-Plus_Unit5-Review_what-makes-a-good-gift_unlocking-english.html": "5|5R",
+      "Speakout-A2-Plus_Unit5-Review_what-makes-a-good-gift-homework_unlocking-english.html": "5|5R"
      }
     },
     {
@@ -1128,6 +1211,11 @@
          "code": "1|1D",
          "label": "1D",
          "title": "Comfort food"
+        },
+        {
+         "code": "1|1R",
+         "label": "1R",
+         "title": "Unit 1 Review"
         }
        ],
        "canDo": "I can talk about the people, places and things that are important to me"
@@ -1155,6 +1243,11 @@
          "code": "2|2D",
          "label": "2D",
          "title": "Challenge"
+        },
+        {
+         "code": "2|2R",
+         "label": "2R",
+         "title": "Unit 2 Review"
         }
        ],
        "canDo": "I can discuss competition, cheating and rivalry and evaluate ideas"
@@ -1182,6 +1275,11 @@
          "code": "3|3D",
          "label": "3D",
          "title": "Role models"
+        },
+        {
+         "code": "3|3R",
+         "label": "3R",
+         "title": "Unit 3 Review"
         }
        ],
        "canDo": "I can talk about creativity, emotions and inspiring people"
@@ -1209,6 +1307,11 @@
          "code": "4|4D",
          "label": "4D",
          "title": "Branding and behaviour"
+        },
+        {
+         "code": "4|4R",
+         "label": "4R",
+         "title": "Unit 4 Review"
         }
        ],
        "canDo": "I can present proposals, brands and myself professionally"
@@ -1236,6 +1339,11 @@
          "code": "5|5D",
          "label": "5D",
          "title": "Habits"
+        },
+        {
+         "code": "5|5R",
+         "label": "5R",
+         "title": "Unit 5 Review"
         }
        ],
        "canDo": "I can talk about life-changing decisions and campaigns for change"
@@ -1263,6 +1371,11 @@
          "code": "6|6D",
          "label": "6D",
          "title": "Tech fail"
+        },
+        {
+         "code": "6|6R",
+         "label": "6R",
+         "title": "Unit 6 Review"
         }
        ],
        "canDo": "I can talk about mistakes, complain and negotiate in a dispute"
@@ -1290,6 +1403,11 @@
          "code": "7|7D",
          "label": "7D",
          "title": "Past and present"
+        },
+        {
+         "code": "7|7R",
+         "label": "7R",
+         "title": "Unit 7 Review"
         }
        ],
        "canDo": "I can explain words and trends and persuade people"
@@ -1317,12 +1435,19 @@
          "code": "8|8D",
          "label": "8D",
          "title": "Science fiction"
+        },
+        {
+         "code": "8|8R",
+         "label": "8R",
+         "title": "Unit 8 Review"
         }
        ],
        "canDo": "I can debate the future, technology and money"
       }
      ],
-     "links": {}
+     "links": {
+      "Speakout-B2plus_Review2_cleft-ellipsis-competition_unlocking-english.html": "2|2R"
+     }
     }
    ]
   },
