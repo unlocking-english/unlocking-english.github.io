@@ -1758,6 +1758,440 @@
       "Metro-3_B1_Culture-5-6_weddings-homework-1_unlocking-english.html": "RC|CU2",
       "Metro-3_B1_Culture-5-6_weddings-homework-2_unlocking-english.html": "RC|CU2"
      }
+    },
+    {
+     "level": "Metro 2",
+     "kind": "numbered",
+     "modules": [
+      {
+       "id": "W",
+       "title": "Welcome to Metro",
+       "lessons": [
+        {
+         "code": "W|W",
+         "label": "W",
+         "title": "Welcome to Metro"
+        }
+       ],
+       "canDo": "I can get ready for the course"
+      },
+      {
+       "id": "1",
+       "title": "Unit 1 · What's the plan?",
+       "lessons": [
+        {
+         "code": "1|1.1",
+         "label": "1.1",
+         "title": "Vocabulary & Listening · Weekend plans"
+        },
+        {
+         "code": "1|1.2",
+         "label": "1.2",
+         "title": "Reading & Grammar · Weekend ideas / Present progressive for the future"
+        },
+        {
+         "code": "1|1.3",
+         "label": "1.3",
+         "title": "Vocabulary, Listening & Grammar · Phrasal verbs: movement / Indefinite pronouns: some, any, no, every"
+        },
+        {
+         "code": "1|1.4",
+         "label": "1.4",
+         "title": "Speaking · Making arrangements"
+        },
+        {
+         "code": "1|1.5",
+         "label": "1.5",
+         "title": "Reading & Watch · Do you have FOMO? / Do you have any plans?"
+        },
+        {
+         "code": "1|1.6",
+         "label": "1.6",
+         "title": "Writing · An e-mail invitation"
+        }
+       ],
+       "canDo": "I can talk about weekend plans and make arrangements with a friend"
+      },
+      {
+       "id": "2",
+       "title": "Unit 2 · On the road",
+       "lessons": [
+        {
+         "code": "2|2.1",
+         "label": "2.1",
+         "title": "Vocabulary & Listening · Transportation"
+        },
+        {
+         "code": "2|2.2",
+         "label": "2.2",
+         "title": "Reading & Grammar · VR: travel anywhere in the world – without leaving your home! / Short comparative adjectives"
+        },
+        {
+         "code": "2|2.3",
+         "label": "2.3",
+         "title": "Vocabulary, Listening & Grammar · Travel: adjectives / Long and irregular comparative adjectives"
+        },
+        {
+         "code": "2|2.4",
+         "label": "2.4",
+         "title": "Speaking · Describing pictures"
+        },
+        {
+         "code": "2|2.5",
+         "label": "2.5",
+         "title": "Reading & Watch · Clone cities / Transportation in Beijing"
+        },
+        {
+         "code": "2|2.6",
+         "label": "2.6",
+         "title": "Writing · A report"
+        }
+       ],
+       "canDo": "I can compare ways of travelling and describe travel pictures"
+      },
+      {
+       "id": "RA",
+       "title": "Review A (Units 1–2)",
+       "lessons": [
+        {
+         "code": "RA|RA",
+         "label": "RA",
+         "title": "Review A"
+        },
+        {
+         "code": "RA|CU1",
+         "label": "CU1",
+         "title": "Culture 1–2 · Communication"
+        },
+        {
+         "code": "RA|ME1",
+         "label": "ME1",
+         "title": "Metro Express 1"
+        },
+        {
+         "code": "RA|ME2",
+         "label": "ME2",
+         "title": "Metro Express 2"
+        }
+       ],
+       "canDo": "I can review and use language from Units 1 and 2"
+      },
+      {
+       "id": "3",
+       "title": "Unit 3 · Good job!",
+       "lessons": [
+        {
+         "code": "3|3.1",
+         "label": "3.1",
+         "title": "Vocabulary & Listening · Jobs"
+        },
+        {
+         "code": "3|3.2",
+         "label": "3.2",
+         "title": "Reading & Grammar · Is that REALLY a job? / have to / don't have to"
+        },
+        {
+         "code": "3|3.3",
+         "label": "3.3",
+         "title": "Vocabulary, Listening & Grammar · Personality adjectives / (not) as … as; too or not … enough"
+        },
+        {
+         "code": "3|3.4",
+         "label": "3.4",
+         "title": "Speaking · Apologies and reasons"
+        },
+        {
+         "code": "3|3.5",
+         "label": "3.5",
+         "title": "Reading & Watch · Too young to work: Child Labor / I'm a journalist"
+        },
+        {
+         "code": "3|3.6",
+         "label": "3.6",
+         "title": "Writing · A profile of a friend"
+        }
+       ],
+       "canDo": "I can describe jobs and personalities, explain obligations and give reasons"
+      },
+      {
+       "id": "4",
+       "title": "Unit 4 · Winners",
+       "lessons": [
+        {
+         "code": "4|4.1",
+         "label": "4.1",
+         "title": "Vocabulary & Listening · Sports"
+        },
+        {
+         "code": "4|4.2",
+         "label": "4.2",
+         "title": "Reading & Grammar · My trip to the Olympic Training Center / Superlative adjectives"
+        },
+        {
+         "code": "4|4.3",
+         "label": "4.3",
+         "title": "Vocabulary, Listening & Grammar · Sports verbs / can / can't for rules"
+        },
+        {
+         "code": "4|4.4",
+         "label": "4.4",
+         "title": "Speaking · Invitations"
+        },
+        {
+         "code": "4|4.5",
+         "label": "4.5",
+         "title": "Reading & Watch · So you want to be a sports star? / Sports at A.S.U."
+        },
+        {
+         "code": "4|4.6",
+         "label": "4.6",
+         "title": "Writing · A poster presentation"
+        }
+       ],
+       "canDo": "I can compare sports and athletes, explain rules and make invitations"
+      },
+      {
+       "id": "RB",
+       "title": "Review B (Units 3–4)",
+       "lessons": [
+        {
+         "code": "RB|RB",
+         "label": "RB",
+         "title": "Review B"
+        },
+        {
+         "code": "RB|CC1",
+         "label": "CC1",
+         "title": "Cross-curricular 3–4 · P.E."
+        },
+        {
+         "code": "RB|ME3",
+         "label": "ME3",
+         "title": "Metro Express 3"
+        },
+        {
+         "code": "RB|ME4",
+         "label": "ME4",
+         "title": "Metro Express 4"
+        }
+       ],
+       "canDo": "I can review and use language from Units 3 and 4"
+      },
+      {
+       "id": "5",
+       "title": "Unit 5 · Buy it now!",
+       "lessons": [
+        {
+         "code": "5|5.1",
+         "label": "5.1",
+         "title": "Vocabulary & Listening · Money verbs"
+        },
+        {
+         "code": "5|5.2",
+         "label": "5.2",
+         "title": "Reading & Grammar · 5 Steps to becoming Money Smart / be going to: affirmative and negative for plans and intentions"
+        },
+        {
+         "code": "5|5.3",
+         "label": "5.3",
+         "title": "Vocabulary, Listening & Grammar · Shopping: nouns / be going to: questions"
+        },
+        {
+         "code": "5|5.4",
+         "label": "5.4",
+         "title": "Speaking · Shopping in a clothes store"
+        },
+        {
+         "code": "5|5.5",
+         "label": "5.5",
+         "title": "Reading & Watch · Shopping / Shopping habits"
+        },
+        {
+         "code": "5|5.6",
+         "label": "5.6",
+         "title": "Writing · A thank-you note"
+        }
+       ],
+       "canDo": "I can talk about money and plans and communicate in a clothes store"
+      },
+      {
+       "id": "6",
+       "title": "Unit 6 · I dare you!",
+       "lessons": [
+        {
+         "code": "6|6.1",
+         "label": "6.1",
+         "title": "Vocabulary & Listening · Adventure sports"
+        },
+        {
+         "code": "6|6.2",
+         "label": "6.2",
+         "title": "Reading & Grammar · They call her the Bird Woman / Past progressive: affirmative and negative"
+        },
+        {
+         "code": "6|6.3",
+         "label": "6.3",
+         "title": "Vocabulary, Listening & Grammar · Adjectives of feeling / Past progressive: questions"
+        },
+        {
+         "code": "6|6.4",
+         "label": "6.4",
+         "title": "Speaking · Reacting to news"
+        },
+        {
+         "code": "6|6.5",
+         "label": "6.5",
+         "title": "Reading & Watch · Teenagers and risk / Adventure sports"
+        },
+        {
+         "code": "6|6.6",
+         "label": "6.6",
+         "title": "Writing · A blog post"
+        }
+       ],
+       "canDo": "I can describe adventure sports and feelings, talk about past actions and react to news"
+      },
+      {
+       "id": "RC",
+       "title": "Review C (Units 5–6)",
+       "lessons": [
+        {
+         "code": "RC|RC",
+         "label": "RC",
+         "title": "Review C"
+        },
+        {
+         "code": "RC|CU2",
+         "label": "CU2",
+         "title": "Culture 5–6 · Money"
+        },
+        {
+         "code": "RC|ME5",
+         "label": "ME5",
+         "title": "Metro Express 5"
+        },
+        {
+         "code": "RC|ME6",
+         "label": "ME6",
+         "title": "Metro Express 6"
+        }
+       ],
+       "canDo": "I can review and use language from Units 5 and 6"
+      },
+      {
+       "id": "7",
+       "title": "Unit 7 · It's a crime!",
+       "lessons": [
+        {
+         "code": "7|7.1",
+         "label": "7.1",
+         "title": "Vocabulary & Listening · Crime"
+        },
+        {
+         "code": "7|7.2",
+         "label": "7.2",
+         "title": "Reading & Grammar · Downtown Detective / Past progressive and simple past"
+        },
+        {
+         "code": "7|7.3",
+         "label": "7.3",
+         "title": "Vocabulary, Listening & Grammar · Safety online / Adverbs of manner"
+        },
+        {
+         "code": "7|7.4",
+         "label": "7.4",
+         "title": "Speaking · Making excuses"
+        },
+        {
+         "code": "7|7.5",
+         "label": "7.5",
+         "title": "Reading & Watch · The early hackers / Sherlock Holmes"
+        },
+        {
+         "code": "7|7.6",
+         "label": "7.6",
+         "title": "Writing · A narrative"
+        }
+       ],
+       "canDo": "I can describe crimes and online safety, tell a story about past events and make excuses"
+      },
+      {
+       "id": "8",
+       "title": "Unit 8 · My entertainment",
+       "lessons": [
+        {
+         "code": "8|8.1",
+         "label": "8.1",
+         "title": "Vocabulary & Listening · Movies and TV shows"
+        },
+        {
+         "code": "8|8.2",
+         "label": "8.2",
+         "title": "Reading & Grammar · Hidden talents / Present perfect (experiences)"
+        },
+        {
+         "code": "8|8.3",
+         "label": "8.3",
+         "title": "Vocabulary, Listening & Grammar · Performing arts / Present perfect (experiences): questions"
+        },
+        {
+         "code": "8|8.4",
+         "label": "8.4",
+         "title": "Speaking · At the movie theater"
+        },
+        {
+         "code": "8|8.5",
+         "label": "8.5",
+         "title": "Reading & Watch · Vicky Jewson and Kishan Shrikanth / Hollywood movies"
+        },
+        {
+         "code": "8|8.6",
+         "label": "8.6",
+         "title": "Writing · A review"
+        }
+       ],
+       "canDo": "I can talk about movies, performing arts and personal experiences, and communicate at a movie theater"
+      },
+      {
+       "id": "RD",
+       "title": "Review D (Units 7–8)",
+       "lessons": [
+        {
+         "code": "RD|RD",
+         "label": "RD",
+         "title": "Review D"
+        },
+        {
+         "code": "RD|CC2",
+         "label": "CC2",
+         "title": "Cross-curricular 7–8 · Literature"
+        },
+        {
+         "code": "RD|ME7",
+         "label": "ME7",
+         "title": "Metro Express 7"
+        },
+        {
+         "code": "RD|ME8",
+         "label": "ME8",
+         "title": "Metro Express 8"
+        }
+       ],
+       "canDo": "I can review and use language from Units 7 and 8"
+      }
+     ],
+     "links": {
+      "Metro-2_A2_Unit2_on-the-road-transport.html": "2|2.1",
+      "Metro-2_A2_Unit2_faster-cheaper-better-comparatives.html": "2|2.2",
+      "Metro-2_A2_Unit2_travel-with-VR-reading.html": "2|2.2",
+      "Metro-2_Unit2_a-weekend-away_long-irregular-comparatives_unlocking-english.html": "2|2.3",
+      "Metro-2_A2_Unit2-6_speaking-reading_clone-cities_unlocking-english.html": "2|2.5",
+      "Metro-2_A2_Unit2_watch-transportation-in-beijing_unlocking-english.html": "2|2.5",
+      "Metro-2_A2_Review-A_plans-trips-places_unlocking-english.html": "RA|RA",
+      "Metro-2_A2_Review-A_plans-trips-places-homework-1_unlocking-english.html": "RA|RA",
+      "Metro-2_A2_Review-A_plans-trips-places-homework-2_unlocking-english.html": "RA|RA",
+      "Metro-2-A2_Unit3_jobs_unlocking-english.html": "3|3.1"
+     }
     }
    ]
   },
