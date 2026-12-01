@@ -1,640 +1,4283 @@
 {
-  "fix": {
-    "Speakout-A2_Unit2C_eating-out_ordering-a-meal_unlocking-english.html": {
-      "dir": "Speakout",
-      "level": "A2",
-      "type": "lessons",
-      "title": "Unit 2C · Eating out · Original version"
-    },
-    "Speakout_2A_to-the-rescue_past-simple-continuous-homework_unlocking-english.html": {
-      "level": "A2+"
-    },
-    "Speakout_Unit2A+_to-the-rescue_past-simple-continuous_unlocking-english.html": {
-      "level": "A2+"
-    },
-    "Speakout_trial-test_placement-test1_unlocking-english.html": {
-      "level": "Placement test"
-    },
-    "A2. How English questions work in the present, past and future - homework.html": {
-      "dir": "Grammar",
-      "level": "A2"
-    },
-    "Spotlight-4_Unit2C_my-collection.html": {
-      "level": "Spotlight 5",
-      "title": "Spotlight 5 · 2C My collection"
-    },
-    "thanksgiving.html": {
-      "title": "Topic · Thanksgivin: history & traditions"
-    },
-    "thanksgiving-homework.html": {
-      "title": "Topic · Thanksgivin: history & traditions· homework"
-    },
-    "Speakout-A2-Plus_Unit5-Review_what-makes-a-good-gift_unlocking-english.html": {
-      "dir": "Speakout",
-      "level": "A2+",
-      "type": "lessons",
-      "title": "Unit 5 Review · What makes a good gift?",
-      "unit": {
-        "k": 5.95,
-        "label": "Unit 5 Review"
-      }
-    },
-    "Speakout-A2-Plus_Unit5-Review_what-makes-a-good-gift-homework_unlocking-english.html": {
-      "dir": "Speakout",
-      "level": "A2+",
-      "type": "homework",
-      "title": "Unit 5 Review · Can money buy time?",
-      "unit": {
-        "k": 5.95,
-        "label": "Unit 5 Review"
-      }
-    },
-    "Topics-Teens_A1-A2_Travel_Module2-2_finding-your-way-at-the-airport_unlocking-english.html": {
-      "dir": "English for Travel",
-      "level": "A1–A2",
-      "topic": "Travel",
-      "type": "lessons",
-      "title": "English for Travel · 2.2 Finding your way at the airport",
-      "courseLesson": "2.2"
-    },
-    "Topics-Teens_A1-A2_Travel_Module2-2_finding-your-way-at-the-airport-homework_unlocking-english.html": {
-      "dir": "English for Travel",
-      "level": "A1–A2",
-      "topic": "Travel",
-      "type": "homework",
-      "title": "English for Travel · 2.2 Airport homework · Part 2",
-      "courseLesson": "2.2"
-    },
-    "Topics-Teens_A2_Travel_whats-in-my-carry-on_unlocking-english.html": {
-      "dir": "English for Travel",
-      "level": "A1–A2",
-      "topic": "Travel",
-      "type": "lessons",
-      "courseLesson": "2.1",
-      "title": "English for Travel · 2.1 What's in my carry-on?"
-    },
-    "Topics-Teens_A2_Travel_whats-in-my-carry-on-homework_unlocking-english.html": {
-      "dir": "English for Travel",
-      "level": "A1–A2",
-      "topic": "Travel",
-      "type": "homework",
-      "courseLesson": "2.1",
-      "title": "English for Travel · 2.1 Carry-on practice · Homework"
-    },
-    "Topics-Teens-A2_me-and-my-day_school-day-vs-dream-day_unlocking-english.html": {
-      "dir": "English for Travel",
-      "level": "A1–A2",
-      "topic": "Me & my day",
-      "type": "lessons",
-      "courseLesson": "1.2",
-      "title": "English for Travel · 1.2 School day vs dream day"
-    },
-    "Topics-Teens-A2_me-and-my-day_school-day-vs-dream-day-homework_unlocking-english.html": {
-      "dir": "English for Travel",
-      "level": "A1–A2",
-      "topic": "Me & my day",
-      "type": "homework",
-      "courseLesson": "1.2",
-      "title": "English for Travel · 1.2 School day vs dream day · Homework"
-    },
-    "Best-Friends-Forever-3_CLIL3_music-instruments.html": {
-      "dir": "Best Friends Forever",
-      "level": "Best Friends Forever 3",
-      "type": "lessons",
-      "unit": {
-        "k": 3,
-        "label": "CLIL 3 · Music"
-      },
-      "title": "Music is magic! · Musical instruments"
-    },
-    "Best-Friends-Forever-3_CLIL3_music-instruments-homework.html": {
-      "dir": "Best Friends Forever",
-      "level": "Best Friends Forever 3",
-      "type": "homework",
-      "unit": {
-        "k": 3,
-        "label": "CLIL 3 · Music"
-      },
-      "title": "Music is magic! · Homework"
-    },
-    "Grammar-A2_do-you-have-any-plans-watch.html": {
-      "dir": "Grammar Teens",
-      "level": "A2",
-      "unit": {
-        "k": 500,
-        "label": "Plans: going to"
-      },
-      "title": "Do you have any plans? · Watch"
-    },
-    "Grammar-A2_happy-sentences-word-order-homework.html": {
-      "dir": "Grammar Teens",
-      "level": "A1+–A2",
-      "type": "homework",
-      "topic": "Present Simple & Word Order",
-      "unit": {
-        "k": 500,
-        "label": "Present Simple & Word Order"
-      },
-      "title": "Happy sentences · Homework"
-    },
-    "Grammar-A2_secrets-of-happiness-present-simple.html": {
-      "dir": "Grammar Teens",
-      "level": "A1+–A2",
-      "type": "lessons",
-      "topic": "Present Simple & Word Order",
-      "unit": {
-        "k": 500,
-        "label": "Present Simple & Word Order"
-      },
-      "title": "Secrets of happiness · Present Simple"
-    },
-    "Spotlight-4_Unit2C_my-collection-homework.html": {
-      "dir": "Spotlight",
-      "level": "Spotlight 5",
-      "type": "homework",
-      "title": "Spotlight 5 · 2C My collection · Homework"
-    },
-    "Speakout-A2plus_SpeakoutA2+Unit2C_speakout-a2plus-unit2c-eating-out-ordering-a-meal-revised-local.html": {
-      "dir": "Speakout",
-      "level": "A2",
-      "type": "lessons",
-      "title": "Unit 2C · Eating out · Revised version"
-    },
-    "Speakout-SpeakoutA2plusplus_Unit1D_speakout-a2-unit1d-i-love-cooking-verb-ing-homework-unlocking-english-homework.html": {
-      "dir": "Speakout",
-      "level": "A2+",
-      "type": "homework",
-      "title": "Unit 1D · I love cooking! · Homework"
-    },
-    "Speakout-SpeakoutA2plusplus_Unit1D_speakout-a2plusplusunit1d-i-love-cooking-verb-ing-unlocking-english-1.html": {
-      "dir": "Speakout",
-      "level": "A2+",
-      "type": "lessons",
-      "title": "Unit 1D · I love cooking!"
-    },
-    "Speakout-A2_Unit5D_can-you-lend-me-your_verbs-with-two-objects_unlocking-english.html": {
-      "dir": "Speakout",
-      "level": "A2+",
-      "type": "lessons",
-      "title": "Unit 5D · Can you lend me your …?"
-    },
-    "Topics-Teens-B1-B2_Halloween_things-that-go-bump-3-paths.html": {
-      "level": "B1–B2"
-    },
-    "Topics-Teens_Halloween_spooky-stories-legends.html": {
-      "level": "A2"
-    },
-    "Family-and-Friends-2_Starter_friends-toys-colours-numbers.html": {
-      "unit": {
-        "k": 0,
-        "label": "Starter · Welcome back!"
-      }
-    },
-    "Family-and-Friends-2_Starter_welcome-back-family-hair-homework.html": {
-      "unit": {
-        "k": 0,
-        "label": "Starter · Welcome back!"
-      }
-    },
-    "Family-and-Friends-2_Starter_welcome-back-family-hair.html": {
-      "unit": {
-        "k": 0,
-        "label": "Starter · Welcome back!"
-      }
-    },
-    "Metro-2_A2_Review-A_plans-trips-places-homework-1_unlocking-english.html": {
-      "unit": {
-        "k": 2.95,
-        "label": "Review A · Plans, trips & places"
-      }
-    },
-    "Metro-2_A2_Review-A_plans-trips-places-homework-2_unlocking-english.html": {
-      "unit": {
-        "k": 2.95,
-        "label": "Review A · Plans, trips & places"
-      }
-    },
-    "Metro-2_A2_Review-A_plans-trips-places_unlocking-english.html": {
-      "unit": {
-        "k": 2.95,
-        "label": "Review A · Plans, trips & places"
-      }
-    },
-    "Metro-3_B1_Culture-5-6_weddings-homework-1_unlocking-english.html": {
-      "unit": {
-        "k": 6.91,
-        "label": "Culture 5–6 · Weddings"
-      }
-    },
-    "Metro-3_B1_Culture-5-6_weddings-homework-2_unlocking-english.html": {
-      "unit": {
-        "k": 6.91,
-        "label": "Culture 5–6 · Weddings"
-      }
-    },
-    "Metro-3_B1_Culture-5-6_weddings.html": {
-      "unit": {
-        "k": 6.91,
-        "label": "Culture 5–6 · Weddings"
-      }
-    },
-    "Metro-3_B1_Culture-5-6_weddings_unlocking-english.html": {
-      "unit": {
-        "k": 6.91,
-        "label": "Culture 5–6 · Weddings"
-      }
-    },
-    "Metro-3_B1_Review-C_units-5-6_unlocking-english.html": {
-      "unit": {
-        "k": 6.95,
-        "label": "Review C · Units 5–6"
-      }
-    },
-    "Metro-3_B1_CLIL-Psychology_memory-homework.html": {
-      "unit": {
-        "k": 900,
-        "label": "CLIL · Psychology"
-      }
-    },
-    "Metro-3_B1_Writing-6_for-and-against-essay.html": {
-      "unit": {
-        "k": 6,
-        "label": "Unit 6"
-      }
-    },
-    "Speakout-A2plus_Grammar-review_past-simple-homework_unlocking-english(1).html": {
-      "unit": {
-        "k": 900,
-        "label": "Grammar review · Past Simple"
-      }
-    },
-    "Speakout-A2plus_Grammar-review_past-simple_unlocking-english.html": {
-      "unit": {
-        "k": 900,
-        "label": "Grammar review · Past Simple"
-      }
-    },
-    "Topics-Adults_A2_thanksgiving-traditions-homework_unlocking-english.html": {
-      "topic": "Thanksgiving",
-      "title": "Thanksgiving · History & traditions · Homework"
-    },
-    "Topics-Adults_A2_thanksgiving-traditions_unlocking-english.html": {
-      "topic": "Thanksgiving",
-      "title": "Thanksgiving · History & traditions"
-    },
-    "Topics-Kids_Thanksgiving_thankful-day-homework.html": {
-      "topic": "Thanksgiving"
-    },
-    "Topics-Kids_Thanksgiving_thankful-day.html": {
-      "topic": "Thanksgiving"
-    },
-    "Topics-Kids_sound-detective-letters-and-sounds-1.html": {
-      "topic": "Phonics"
-    },
-    "Get-Involved-B1_Unit1_look-what-you-know-review-adult-homework.html": {
-      "title": "Unit 1 · Look what you know! · Homework (adult version)"
-    },
-    "Get-Involved-B1_Unit1_look-what-you-know-review-homework.html": {
-      "title": "Unit 1 · Look what you know! · Homework (teens version)"
-    },
-    "Spotlight-4_Unit4A-4B_work-and-play-2-parts.html": {
-      "title": "Unit 4A–4B · Work and play! · New version (2 parts)"
-    },
-    "Spotlight-4_Unit4A-4B_work-and-play-how-often-time-have-to.html": {
-      "title": "Unit 4A–4B · Work and play! · Previous version"
-    },
-    "Grammar-A2_ask-me-anything-questions-homework.html": {
-      "dir": "Grammar",
-      "level": "A2",
-      "type": "homework",
-      "title": "Ask me anything · Questions · Homework"
-    },
-    "Topics-Teens_A1-A2_Travel_Module2-2_finding-your-way-at-the-airport-homework-1_unlocking-english.html": {
-      "dir": "English for Travel",
-      "level": "A1–A2",
-      "topic": "Travel",
-      "type": "homework",
-      "title": "English for Travel · 2.2 Airport homework · Part 1",
-      "courseLesson": "2.2"
-    }
+ "fix": {
+  "Speakout-A2_Unit2C_eating-out_ordering-a-meal_unlocking-english.html": {
+   "dir": "Speakout",
+   "level": "A2",
+   "type": "lessons",
+   "title": "Unit 2C · Eating out · Original version"
   },
-  "hide": [
-    "Go-Getter-3_Unit2-4_can-i-try-it-on-shopping-for-clothes(1).html",
-    "A2. How English questions work in the present, past and future - homework.html",
-    "Speakout_A2+_ Review 1. questions-homework.html",
-    "thanksgiving.html",
-    "thanksgiving-homework.html"
-  ],
-  "shelves": [
+  "Speakout_2A_to-the-rescue_past-simple-continuous-homework_unlocking-english.html": {
+   "level": "A2+"
+  },
+  "Speakout_Unit2A+_to-the-rescue_past-simple-continuous_unlocking-english.html": {
+   "level": "A2+"
+  },
+  "Speakout_trial-test_placement-test1_unlocking-english.html": {
+   "level": "Placement test"
+  },
+  "A2. How English questions work in the present, past and future - homework.html": {
+   "dir": "Grammar",
+   "level": "A2"
+  },
+  "Spotlight-4_Unit2C_my-collection.html": {
+   "level": "Spotlight 5",
+   "title": "Spotlight 5 · 2C My collection"
+  },
+  "thanksgiving.html": {
+   "title": "Topic · Thanksgivin: history & traditions"
+  },
+  "thanksgiving-homework.html": {
+   "title": "Topic · Thanksgivin: history & traditions· homework"
+  },
+  "Speakout-A2-Plus_Unit5-Review_what-makes-a-good-gift_unlocking-english.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "lessons",
+   "title": "Unit 5 Review · What makes a good gift?",
+   "unit": {
+    "k": 5.95,
+    "label": "Unit 5 Review"
+   }
+  },
+  "Speakout-A2-Plus_Unit5-Review_what-makes-a-good-gift-homework_unlocking-english.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "homework",
+   "title": "Unit 5 Review · Can money buy time?",
+   "unit": {
+    "k": 5.95,
+    "label": "Unit 5 Review"
+   }
+  },
+  "Topics-Teens_A1-A2_Travel_Module2-2_finding-your-way-at-the-airport_unlocking-english.html": {
+   "dir": "English for Travel",
+   "level": "A1–A2",
+   "topic": "Travel",
+   "type": "lessons",
+   "title": "English for Travel · 2.2 Finding your way at the airport",
+   "courseLesson": "2.2"
+  },
+  "Topics-Teens_A1-A2_Travel_Module2-2_finding-your-way-at-the-airport-homework_unlocking-english.html": {
+   "dir": "English for Travel",
+   "level": "A1–A2",
+   "topic": "Travel",
+   "type": "homework",
+   "title": "English for Travel · 2.2 Airport homework · Part 2",
+   "courseLesson": "2.2"
+  },
+  "Topics-Teens_A2_Travel_whats-in-my-carry-on_unlocking-english.html": {
+   "dir": "English for Travel",
+   "level": "A1–A2",
+   "topic": "Travel",
+   "type": "lessons",
+   "courseLesson": "2.1",
+   "title": "English for Travel · 2.1 What's in my carry-on?"
+  },
+  "Topics-Teens_A2_Travel_whats-in-my-carry-on-homework_unlocking-english.html": {
+   "dir": "English for Travel",
+   "level": "A1–A2",
+   "topic": "Travel",
+   "type": "homework",
+   "courseLesson": "2.1",
+   "title": "English for Travel · 2.1 Carry-on practice · Homework"
+  },
+  "Topics-Teens-A2_me-and-my-day_school-day-vs-dream-day_unlocking-english.html": {
+   "dir": "English for Travel",
+   "level": "A1–A2",
+   "topic": "Me & my day",
+   "type": "lessons",
+   "courseLesson": "1.2",
+   "title": "English for Travel · 1.2 School day vs dream day"
+  },
+  "Topics-Teens-A2_me-and-my-day_school-day-vs-dream-day-homework_unlocking-english.html": {
+   "dir": "English for Travel",
+   "level": "A1–A2",
+   "topic": "Me & my day",
+   "type": "homework",
+   "courseLesson": "1.2",
+   "title": "English for Travel · 1.2 School day vs dream day · Homework"
+  },
+  "Best-Friends-Forever-3_CLIL3_music-instruments.html": {
+   "dir": "Best Friends Forever",
+   "level": "Best Friends Forever 3",
+   "type": "lessons",
+   "unit": {
+    "k": 3,
+    "label": "CLIL 3 · Music"
+   },
+   "title": "Music is magic! · Musical instruments"
+  },
+  "Best-Friends-Forever-3_CLIL3_music-instruments-homework.html": {
+   "dir": "Best Friends Forever",
+   "level": "Best Friends Forever 3",
+   "type": "homework",
+   "unit": {
+    "k": 3,
+    "label": "CLIL 3 · Music"
+   },
+   "title": "Music is magic! · Homework"
+  },
+  "Grammar-A2_do-you-have-any-plans-watch.html": {
+   "dir": "Grammar Teens",
+   "level": "A2",
+   "unit": {
+    "k": 500,
+    "label": "Plans: going to"
+   },
+   "title": "Do you have any plans? · Watch"
+  },
+  "Grammar-A2_happy-sentences-word-order-homework.html": {
+   "dir": "Grammar Teens",
+   "level": "A1+–A2",
+   "type": "homework",
+   "topic": "Present Simple & Word Order",
+   "unit": {
+    "k": 500,
+    "label": "Present Simple & Word Order"
+   },
+   "title": "Happy sentences · Homework"
+  },
+  "Grammar-A2_secrets-of-happiness-present-simple.html": {
+   "dir": "Grammar Teens",
+   "level": "A1+–A2",
+   "type": "lessons",
+   "topic": "Present Simple & Word Order",
+   "unit": {
+    "k": 500,
+    "label": "Present Simple & Word Order"
+   },
+   "title": "Secrets of happiness · Present Simple"
+  },
+  "Spotlight-4_Unit2C_my-collection-homework.html": {
+   "dir": "Spotlight",
+   "level": "Spotlight 5",
+   "type": "homework",
+   "title": "Spotlight 5 · 2C My collection · Homework"
+  },
+  "Speakout-A2plus_SpeakoutA2+Unit2C_speakout-a2plus-unit2c-eating-out-ordering-a-meal-revised-local.html": {
+   "dir": "Speakout",
+   "level": "A2",
+   "type": "lessons",
+   "title": "Unit 2C · Eating out · Revised version"
+  },
+  "Speakout-SpeakoutA2plusplus_Unit1D_speakout-a2-unit1d-i-love-cooking-verb-ing-homework-unlocking-english-homework.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "homework",
+   "title": "Unit 1D · I love cooking! · Homework"
+  },
+  "Speakout-SpeakoutA2plusplus_Unit1D_speakout-a2plusplusunit1d-i-love-cooking-verb-ing-unlocking-english-1.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "lessons",
+   "title": "Unit 1D · I love cooking!"
+  },
+  "Speakout-A2_Unit5D_can-you-lend-me-your_verbs-with-two-objects_unlocking-english.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "lessons",
+   "title": "Unit 5D · Can you lend me your …?"
+  },
+  "Topics-Teens-B1-B2_Halloween_things-that-go-bump-3-paths.html": {
+   "level": "B1–B2"
+  },
+  "Topics-Teens_Halloween_spooky-stories-legends.html": {
+   "level": "A2"
+  },
+  "Family-and-Friends-2_Starter_friends-toys-colours-numbers.html": {
+   "unit": {
+    "k": 0,
+    "label": "Starter · Welcome back!"
+   }
+  },
+  "Family-and-Friends-2_Starter_welcome-back-family-hair-homework.html": {
+   "unit": {
+    "k": 0,
+    "label": "Starter · Welcome back!"
+   }
+  },
+  "Family-and-Friends-2_Starter_welcome-back-family-hair.html": {
+   "unit": {
+    "k": 0,
+    "label": "Starter · Welcome back!"
+   }
+  },
+  "Metro-2_A2_Review-A_plans-trips-places-homework-1_unlocking-english.html": {
+   "unit": {
+    "k": 2.95,
+    "label": "Review A · Plans, trips & places"
+   }
+  },
+  "Metro-2_A2_Review-A_plans-trips-places-homework-2_unlocking-english.html": {
+   "unit": {
+    "k": 2.95,
+    "label": "Review A · Plans, trips & places"
+   }
+  },
+  "Metro-2_A2_Review-A_plans-trips-places_unlocking-english.html": {
+   "unit": {
+    "k": 2.95,
+    "label": "Review A · Plans, trips & places"
+   }
+  },
+  "Metro-3_B1_Culture-5-6_weddings-homework-1_unlocking-english.html": {
+   "unit": {
+    "k": 6.91,
+    "label": "Culture 5–6 · Weddings"
+   }
+  },
+  "Metro-3_B1_Culture-5-6_weddings-homework-2_unlocking-english.html": {
+   "unit": {
+    "k": 6.91,
+    "label": "Culture 5–6 · Weddings"
+   }
+  },
+  "Metro-3_B1_Culture-5-6_weddings.html": {
+   "unit": {
+    "k": 6.91,
+    "label": "Culture 5–6 · Weddings"
+   }
+  },
+  "Metro-3_B1_Culture-5-6_weddings_unlocking-english.html": {
+   "unit": {
+    "k": 6.91,
+    "label": "Culture 5–6 · Weddings"
+   }
+  },
+  "Metro-3_B1_Review-C_units-5-6_unlocking-english.html": {
+   "unit": {
+    "k": 6.95,
+    "label": "Review C · Units 5–6"
+   }
+  },
+  "Metro-3_B1_CLIL-Psychology_memory-homework.html": {
+   "unit": {
+    "k": 900,
+    "label": "CLIL · Psychology"
+   }
+  },
+  "Metro-3_B1_Writing-6_for-and-against-essay.html": {
+   "unit": {
+    "k": 6,
+    "label": "Unit 6"
+   }
+  },
+  "Speakout-A2plus_Grammar-review_past-simple-homework_unlocking-english(1).html": {
+   "unit": {
+    "k": 900,
+    "label": "Grammar review · Past Simple"
+   }
+  },
+  "Speakout-A2plus_Grammar-review_past-simple_unlocking-english.html": {
+   "unit": {
+    "k": 900,
+    "label": "Grammar review · Past Simple"
+   }
+  },
+  "Topics-Adults_A2_thanksgiving-traditions-homework_unlocking-english.html": {
+   "topic": "Thanksgiving",
+   "title": "Thanksgiving · History & traditions · Homework"
+  },
+  "Topics-Adults_A2_thanksgiving-traditions_unlocking-english.html": {
+   "topic": "Thanksgiving",
+   "title": "Thanksgiving · History & traditions"
+  },
+  "Topics-Kids_Thanksgiving_thankful-day-homework.html": {
+   "topic": "Thanksgiving"
+  },
+  "Topics-Kids_Thanksgiving_thankful-day.html": {
+   "topic": "Thanksgiving"
+  },
+  "Topics-Kids_sound-detective-letters-and-sounds-1.html": {
+   "topic": "Phonics"
+  },
+  "Get-Involved-B1_Unit1_look-what-you-know-review-adult-homework.html": {
+   "title": "Unit 1 · Look what you know! · Homework (adult version)"
+  },
+  "Get-Involved-B1_Unit1_look-what-you-know-review-homework.html": {
+   "title": "Unit 1 · Look what you know! · Homework (teens version)"
+  },
+  "Spotlight-4_Unit4A-4B_work-and-play-2-parts.html": {
+   "title": "Unit 4A–4B · Work and play! · New version (2 parts)"
+  },
+  "Spotlight-4_Unit4A-4B_work-and-play-how-often-time-have-to.html": {
+   "title": "Unit 4A–4B · Work and play! · Previous version"
+  },
+  "Grammar-A2_ask-me-anything-questions-homework.html": {
+   "dir": "Grammar",
+   "level": "A2",
+   "type": "homework",
+   "title": "Ask me anything · Questions · Homework"
+  },
+  "Topics-Teens_A1-A2_Travel_Module2-2_finding-your-way-at-the-airport-homework-1_unlocking-english.html": {
+   "dir": "English for Travel",
+   "level": "A1–A2",
+   "topic": "Travel",
+   "type": "homework",
+   "title": "English for Travel · 2.2 Airport homework · Part 1",
+   "courseLesson": "2.2"
+  }
+ },
+ "hide": [
+  "Go-Getter-3_Unit2-4_can-i-try-it-on-shopping-for-clothes(1).html",
+  "A2. How English questions work in the present, past and future - homework.html",
+  "Speakout_A2+_ Review 1. questions-homework.html",
+  "thanksgiving.html",
+  "thanksgiving-homework.html"
+ ],
+ "shelves": [
+  {
+   "id": "authors-courses",
+   "name": "Author's Courses",
+   "sub": "Авторские программы Unlocking English with Val",
+   "color": "#6F4E37"
+  }
+ ],
+ "books": [
+  {
+   "dir": "English for Travel",
+   "name": "English for Travel",
+   "sub": "A1–A2 · Teens",
+   "grp": "authors-courses",
+   "color": "#6F4E37",
+   "defLevel": "A1–A2",
+   "modules": [
     {
-      "id": "authors-courses",
-      "name": "Author's Courses",
-      "sub": "Авторские программы Unlocking English with Val",
-      "color": "#6F4E37"
+     "id": "0",
+     "title": "Module 0 · Start",
+     "canDo": "I can show what I already know.",
+     "lessons": [
+      {
+       "code": "0",
+       "title": "Diagnostic"
+      }
+     ]
+    },
+    {
+     "id": "1",
+     "title": "Module 1 · Me & my day",
+     "canDo": "I can talk about me and my day and ask a new friend the same questions.",
+     "lessons": [
+      {
+       "code": "1.1",
+       "title": "Words & grammar in context · Daily routine"
+      },
+      {
+       "code": "1.2",
+       "title": "Grammar in speaking · School day vs dream day"
+      },
+      {
+       "code": "1.3",
+       "title": "How to… Meeting a new friend"
+      },
+      {
+       "code": "1.4",
+       "title": "Video · a teen's day / vlog"
+      },
+      {
+       "code": "1.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "title": "Module 2 · Airport",
+     "canDo": "I can find my flight and gate, ask for help on board and understand simple arrival information.",
+     "lessons": [
+      {
+       "code": "2.1",
+       "title": "What's in my carry-on?"
+      },
+      {
+       "code": "2.2",
+       "title": "Finding your way at the airport"
+      },
+      {
+       "code": "2.3",
+       "title": "How to… On board"
+      },
+      {
+       "code": "2.4",
+       "title": "Real-world Listening & Communication · Welcome back!"
+      },
+      {
+       "code": "2.R",
+       "title": "Airport Challenge · Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "title": "Module 3 · Hotel",
+     "canDo": "I can check in at a hotel, ask about my room and say when something doesn't work.",
+     "lessons": [
+      {
+       "code": "3.1",
+       "title": "Words & grammar in context · My hotel room"
+      },
+      {
+       "code": "3.2",
+       "title": "Grammar in speaking · Room tour"
+      },
+      {
+       "code": "3.3",
+       "title": "How to… Checking in & making a complaint"
+      },
+      {
+       "code": "3.4",
+       "title": "Video · checking in at a hotel"
+      },
+      {
+       "code": "3.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "R1",
+     "title": "Review 1 · Modules 1–3",
+     "canDo": "I can use everything from modules 1–3.",
+     "lessons": [
+      {
+       "code": "R1",
+       "title": "Review 1 · Modules 1–3"
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "title": "Module 4 · Café & food",
+     "canDo": "I can order food, ask what is in a dish and ask for the bill.",
+     "lessons": [
+      {
+       "code": "4.1",
+       "title": "Words & grammar in context · What's on the menu?"
+      },
+      {
+       "code": "4.2",
+       "title": "Grammar in speaking · I'd like…"
+      },
+      {
+       "code": "4.3",
+       "title": "How to… Ordering in a café"
+      },
+      {
+       "code": "4.4",
+       "title": "Video · ordering food"
+      },
+      {
+       "code": "4.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "title": "Module 5 · In the city",
+     "canDo": "I can ask the way, understand the answer and buy a ticket.",
+     "lessons": [
+      {
+       "code": "5.1",
+       "title": "Words & grammar in context · Around town"
+      },
+      {
+       "code": "5.2",
+       "title": "Grammar in speaking · I'm looking for…"
+      },
+      {
+       "code": "5.3",
+       "title": "How to… Asking the way & buying a ticket"
+      },
+      {
+       "code": "5.4",
+       "title": "Video · asking for directions"
+      },
+      {
+       "code": "5.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "title": "Module 6 · Shopping & money",
+     "canDo": "I can ask about the price and size, try things on and buy something.",
+     "lessons": [
+      {
+       "code": "6.1",
+       "title": "Words & grammar in context · Souvenirs & clothes"
+      },
+      {
+       "code": "6.2",
+       "title": "Grammar in speaking · Which one is better?"
+      },
+      {
+       "code": "6.3",
+       "title": "How to… In a shop"
+      },
+      {
+       "code": "6.4",
+       "title": "Video · shopping"
+      },
+      {
+       "code": "6.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "R2",
+     "title": "Review 2 · Modules 4–6",
+     "canDo": "I can use everything from modules 4–6.",
+     "lessons": [
+      {
+       "code": "R2",
+       "title": "Review 2 · Modules 4–6"
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "title": "Module 7 · Help!",
+     "canDo": "I can explain a problem: I feel ill, I'm lost or I've lost something.",
+     "lessons": [
+      {
+       "code": "7.1",
+       "title": "Words & grammar in context · What's the matter?"
+      },
+      {
+       "code": "7.2",
+       "title": "Grammar in speaking · Problems on a trip"
+      },
+      {
+       "code": "7.3",
+       "title": "How to… Asking for help"
+      },
+      {
+       "code": "7.4",
+       "title": "Video · at the pharmacy"
+      },
+      {
+       "code": "7.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "title": "Module 8 · My trip",
+     "canDo": "I can tell a friend about my trip and ask about their trip.",
+     "lessons": [
+      {
+       "code": "8.1",
+       "title": "Words & grammar in context · Holiday stories"
+      },
+      {
+       "code": "8.2",
+       "title": "Grammar in speaking · Did you…?"
+      },
+      {
+       "code": "8.3",
+       "title": "How to… Talking about a trip"
+      },
+      {
+       "code": "8.4",
+       "title": "Video · a travel story"
+      },
+      {
+       "code": "8.R",
+       "title": "Review + mission"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "title": "Module 9 · Final trip",
+     "canDo": "I can go through a whole trip in English, from the airport to the story about it.",
+     "lessons": [
+      {
+       "code": "9.1",
+       "title": "Words & grammar in context · Planning a trip"
+      },
+      {
+       "code": "9.2",
+       "title": "Grammar in speaking · Our plan"
+      },
+      {
+       "code": "9.3",
+       "title": "How to… Making plans with a friend"
+      },
+      {
+       "code": "9.4",
+       "title": "Video · planning a holiday"
+      },
+      {
+       "code": "9.R",
+       "title": "Review + mission"
+      }
+     ]
     }
-  ],
-  "books": [
+   ]
+  },
+  {
+   "dir": "Best Friends Forever",
+   "name": "Best Friends Forever",
+   "sub": "Kids · учебник",
+   "grp": "kids",
+   "color": "#5E7F5A",
+   "num": true,
+   "defLevel": "Best Friends Forever 3"
+  },
+  {
+   "dir": "Grammar Teens",
+   "name": "Grammar",
+   "sub": "Teens · грамматика и практика",
+   "grp": "teens",
+   "color": "#6F4E37"
+  },
+  {
+   "dir": "Speakout",
+   "routes": [
     {
-      "dir": "English for Travel",
-      "name": "English for Travel",
-      "sub": "A1–A2 · Teens",
-      "grp": "authors-courses",
-      "color": "#6F4E37",
-      "defLevel": "A1–A2",
-      "modules": [
+     "level": "A2",
+     "kind": "speakout",
+     "modules": [
+      {
+       "id": "1",
+       "title": "Unit 1 · me and you",
+       "lessons": [
         {
-          "id": "0",
-          "title": "Module 0 · Start",
-          "canDo": "I can show what I already know.",
-          "lessons": [
-            {
-              "code": "0",
-              "title": "Diagnostic"
-            }
-          ]
+         "code": "1|1A",
+         "label": "1A",
+         "title": "Hi!"
         },
         {
-          "id": "1",
-          "title": "Module 1 · Me & my day",
-          "canDo": "I can talk about me and my day and ask a new friend the same questions.",
-          "lessons": [
-            {
-              "code": "1.1",
-              "title": "Words & grammar in context · Daily routine"
-            },
-            {
-              "code": "1.2",
-              "title": "Grammar in speaking · School day vs dream day"
-            },
-            {
-              "code": "1.3",
-              "title": "How to… Meeting a new friend"
-            },
-            {
-              "code": "1.4",
-              "title": "Video · a teen's day / vlog"
-            },
-            {
-              "code": "1.R",
-              "title": "Review + mission"
-            }
-          ]
+         "code": "1|1B",
+         "label": "1B",
+         "title": "Same but different"
         },
         {
-          "id": "2",
-          "title": "Module 2 · Airport",
-          "canDo": "I can find my flight and gate, ask for help on board and understand simple arrival information.",
-          "lessons": [
-            {
-              "code": "2.1",
-              "title": "What's in my carry-on?"
-            },
-            {
-              "code": "2.2",
-              "title": "Finding your way at the airport"
-            },
-            {
-              "code": "2.3",
-              "title": "How to… On board"
-            },
-            {
-              "code": "2.4",
-              "title": "Real-world Listening & Communication · Welcome back!"
-            },
-            {
-              "code": "2.R",
-              "title": "Airport Challenge · Review + mission"
-            }
-          ]
+         "code": "1|1C",
+         "label": "1C",
+         "title": "Let's meet."
         },
         {
-          "id": "3",
-          "title": "Module 3 · Hotel",
-          "canDo": "I can check in at a hotel, ask about my room and say when something doesn't work.",
-          "lessons": [
-            {
-              "code": "3.1",
-              "title": "Words & grammar in context · My hotel room"
-            },
-            {
-              "code": "3.2",
-              "title": "Grammar in speaking · Room tour"
-            },
-            {
-              "code": "3.3",
-              "title": "How to… Checking in & making a complaint"
-            },
-            {
-              "code": "3.4",
-              "title": "Video · checking in at a hotel"
-            },
-            {
-              "code": "3.R",
-              "title": "Review + mission"
-            }
-          ]
-        },
-        {
-          "id": "R1",
-          "title": "Review 1 · Modules 1–3",
-          "canDo": "I can use everything from modules 1–3.",
-          "lessons": [
-            {
-              "code": "R1",
-              "title": "Review 1 · Modules 1–3"
-            }
-          ]
-        },
-        {
-          "id": "4",
-          "title": "Module 4 · Café & food",
-          "canDo": "I can order food, ask what is in a dish and ask for the bill.",
-          "lessons": [
-            {
-              "code": "4.1",
-              "title": "Words & grammar in context · What's on the menu?"
-            },
-            {
-              "code": "4.2",
-              "title": "Grammar in speaking · I'd like…"
-            },
-            {
-              "code": "4.3",
-              "title": "How to… Ordering in a café"
-            },
-            {
-              "code": "4.4",
-              "title": "Video · ordering food"
-            },
-            {
-              "code": "4.R",
-              "title": "Review + mission"
-            }
-          ]
-        },
-        {
-          "id": "5",
-          "title": "Module 5 · In the city",
-          "canDo": "I can ask the way, understand the answer and buy a ticket.",
-          "lessons": [
-            {
-              "code": "5.1",
-              "title": "Words & grammar in context · Around town"
-            },
-            {
-              "code": "5.2",
-              "title": "Grammar in speaking · I'm looking for…"
-            },
-            {
-              "code": "5.3",
-              "title": "How to… Asking the way & buying a ticket"
-            },
-            {
-              "code": "5.4",
-              "title": "Video · asking for directions"
-            },
-            {
-              "code": "5.R",
-              "title": "Review + mission"
-            }
-          ]
-        },
-        {
-          "id": "6",
-          "title": "Module 6 · Shopping & money",
-          "canDo": "I can ask about the price and size, try things on and buy something.",
-          "lessons": [
-            {
-              "code": "6.1",
-              "title": "Words & grammar in context · Souvenirs & clothes"
-            },
-            {
-              "code": "6.2",
-              "title": "Grammar in speaking · Which one is better?"
-            },
-            {
-              "code": "6.3",
-              "title": "How to… In a shop"
-            },
-            {
-              "code": "6.4",
-              "title": "Video · shopping"
-            },
-            {
-              "code": "6.R",
-              "title": "Review + mission"
-            }
-          ]
-        },
-        {
-          "id": "R2",
-          "title": "Review 2 · Modules 4–6",
-          "canDo": "I can use everything from modules 4–6.",
-          "lessons": [
-            {
-              "code": "R2",
-              "title": "Review 2 · Modules 4–6"
-            }
-          ]
-        },
-        {
-          "id": "7",
-          "title": "Module 7 · Help!",
-          "canDo": "I can explain a problem: I feel ill, I'm lost or I've lost something.",
-          "lessons": [
-            {
-              "code": "7.1",
-              "title": "Words & grammar in context · What's the matter?"
-            },
-            {
-              "code": "7.2",
-              "title": "Grammar in speaking · Problems on a trip"
-            },
-            {
-              "code": "7.3",
-              "title": "How to… Asking for help"
-            },
-            {
-              "code": "7.4",
-              "title": "Video · at the pharmacy"
-            },
-            {
-              "code": "7.R",
-              "title": "Review + mission"
-            }
-          ]
-        },
-        {
-          "id": "8",
-          "title": "Module 8 · My trip",
-          "canDo": "I can tell a friend about my trip and ask about their trip.",
-          "lessons": [
-            {
-              "code": "8.1",
-              "title": "Words & grammar in context · Holiday stories"
-            },
-            {
-              "code": "8.2",
-              "title": "Grammar in speaking · Did you…?"
-            },
-            {
-              "code": "8.3",
-              "title": "How to… Talking about a trip"
-            },
-            {
-              "code": "8.4",
-              "title": "Video · a travel story"
-            },
-            {
-              "code": "8.R",
-              "title": "Review + mission"
-            }
-          ]
-        },
-        {
-          "id": "9",
-          "title": "Module 9 · Final trip",
-          "canDo": "I can go through a whole trip in English, from the airport to the story about it.",
-          "lessons": [
-            {
-              "code": "9.1",
-              "title": "Words & grammar in context · Planning a trip"
-            },
-            {
-              "code": "9.2",
-              "title": "Grammar in speaking · Our plan"
-            },
-            {
-              "code": "9.3",
-              "title": "How to… Making plans with a friend"
-            },
-            {
-              "code": "9.4",
-              "title": "Video · planning a holiday"
-            },
-            {
-              "code": "9.R",
-              "title": "Review + mission"
-            }
-          ]
+         "code": "1|1D",
+         "label": "1D",
+         "title": "Family and friends"
         }
-      ]
+       ],
+       "canDo": "I can introduce myself and talk about the people in my life"
+      },
+      {
+       "id": "2",
+       "title": "Unit 2 · lifestyle",
+       "lessons": [
+        {
+         "code": "2|2A",
+         "label": "2A",
+         "title": "Can't live without it"
+        },
+        {
+         "code": "2|2B",
+         "label": "2B",
+         "title": "Your lifestyle and you"
+        },
+        {
+         "code": "2|2C",
+         "label": "2C",
+         "title": "Eating out"
+        },
+        {
+         "code": "2|2D",
+         "label": "2D",
+         "title": "The Indian Relay"
+        }
+       ],
+       "canDo": "I can talk about food, my habits and order a meal"
+      },
+      {
+       "id": "3",
+       "title": "Unit 3 · home",
+       "lessons": [
+        {
+         "code": "3|3A",
+         "label": "3A",
+         "title": "Come in."
+        },
+        {
+         "code": "3|3B",
+         "label": "3B",
+         "title": "Too much stuff"
+        },
+        {
+         "code": "3|3C",
+         "label": "3C",
+         "title": "What can I bring?"
+        },
+        {
+         "code": "3|3D",
+         "label": "3D",
+         "title": "Your neighbourhood"
+        }
+       ],
+       "canDo": "I can describe my home and my area and invite people"
+      },
+      {
+       "id": "4",
+       "title": "Unit 4 · this world",
+       "lessons": [
+        {
+         "code": "4|4A",
+         "label": "4A",
+         "title": "What a decade!"
+        },
+        {
+         "code": "4|4B",
+         "label": "4B",
+         "title": "Life in numbers"
+        },
+        {
+         "code": "4|4C",
+         "label": "4C",
+         "title": "Where can I get …?"
+        },
+        {
+         "code": "4|4D",
+         "label": "4D",
+         "title": "Sakura time"
+        }
+       ],
+       "canDo": "I can talk about the past, numbers and shopping"
+      },
+      {
+       "id": "5",
+       "title": "Unit 5 · the past",
+       "lessons": [
+        {
+         "code": "5|5A",
+         "label": "5A",
+         "title": "Then and now"
+        },
+        {
+         "code": "5|5B",
+         "label": "5B",
+         "title": "What went wrong?"
+        },
+        {
+         "code": "5|5C",
+         "label": "5C",
+         "title": "Sorry I'm late."
+        },
+        {
+         "code": "5|5D",
+         "label": "5D",
+         "title": "My weekend was …"
+        }
+       ],
+       "canDo": "I can tell stories about my past and apologise"
+      },
+      {
+       "id": "6",
+       "title": "Unit 6 · out and about",
+       "lessons": [
+        {
+         "code": "6|6A",
+         "label": "6A",
+         "title": "Meet me in town."
+        },
+        {
+         "code": "6|6B",
+         "label": "6B",
+         "title": "My way"
+        },
+        {
+         "code": "6|6C",
+         "label": "6C",
+         "title": "Getting around"
+        },
+        {
+         "code": "6|6D",
+         "label": "6D",
+         "title": "Cities: nature's new wild"
+        }
+       ],
+       "canDo": "I can describe people and places and find my way in a city"
+      },
+      {
+       "id": "7",
+       "title": "Unit 7 · work",
+       "lessons": [
+        {
+         "code": "7|7A",
+         "label": "7A",
+         "title": "Odd jobs"
+        },
+        {
+         "code": "7|7B",
+         "label": "7B",
+         "title": "An extra day"
+        },
+        {
+         "code": "7|7C",
+         "label": "7C",
+         "title": "I'm calling to check …"
+        },
+        {
+         "code": "7|7D",
+         "label": "7D",
+         "title": "Would you like to …?"
+        }
+       ],
+       "canDo": "I can talk about jobs and skills and make phone calls"
+      },
+      {
+       "id": "8",
+       "title": "Unit 8 · travellers",
+       "lessons": [
+        {
+         "code": "8|8A",
+         "label": "8A",
+         "title": "Trip advice"
+        },
+        {
+         "code": "8|8B",
+         "label": "8B",
+         "title": "Surprise travel"
+        },
+        {
+         "code": "8|8C",
+         "label": "8C",
+         "title": "At a hotel"
+        },
+        {
+         "code": "8|8D",
+         "label": "8D",
+         "title": "Arctic Academy"
+        }
+       ],
+       "canDo": "I can plan a trip, ask for things in a hotel and talk about a trip"
+      }
+     ],
+     "links": {
+      "Speakout-A2. Lesson 1B-same-but-different(2).html": "1|1B",
+      "Speakout-A2_1C_lets-meet-suggestions_unlocking-english.html": "1|1C",
+      "Speakout-A2_1C_lets-meet-homework_unlocking-english.html": "1|1C",
+      "Speakout-A2. Lesson 1D · Family and friends · A2 The People in My Life.html": "1|1D",
+      "Speakout-A2_1D_family-and-friends-homework_unlocking-english.html": "1|1D",
+      "Speakout-A2_Unit2A_cant-live-without-it_full-lesson-GB-VB_unlocking-english.html": "2|2A",
+      "Speakout-A2_Unit2A_cant-live-without-it_a-an-some-any_unlocking-english.html": "2|2A",
+      "Speakout-A2_Unit2A_cant-live-without-it-workbook-homework_unlocking-english.html": "2|2A",
+      "Speakout-A2_Unit5B_life-events-workbook-homework_unlocking-english.html": "5|5B",
+      "Speakout-A2_Unit6A_meet-me-in-town_present-continuous_unlocking-english.html": "6|6A"
+     }
     },
     {
-      "dir": "Best Friends Forever",
-      "name": "Best Friends Forever",
-      "sub": "Kids · учебник",
-      "grp": "kids",
-      "color": "#5E7F5A",
-      "num": true,
-      "defLevel": "Best Friends Forever 3"
+     "level": "A2+",
+     "kind": "speakout",
+     "modules": [
+      {
+       "id": "1",
+       "title": "Unit 1 · my life",
+       "lessons": [
+        {
+         "code": "1|1A",
+         "label": "1A",
+         "title": "Something in common"
+        },
+        {
+         "code": "1|1B",
+         "label": "1B",
+         "title": "Nice job"
+        },
+        {
+         "code": "1|1C",
+         "label": "1C",
+         "title": "You can do it!"
+        },
+        {
+         "code": "1|1D",
+         "label": "1D",
+         "title": "I love cooking!"
+        }
+       ],
+       "canDo": "I can talk about my life, work and likes and ask people about theirs"
+      },
+      {
+       "id": "2",
+       "title": "Unit 2 · help",
+       "lessons": [
+        {
+         "code": "2|2A",
+         "label": "2A",
+         "title": "To the rescue!"
+        },
+        {
+         "code": "2|2B",
+         "label": "2B",
+         "title": "Oops!"
+        },
+        {
+         "code": "2|2C",
+         "label": "2C",
+         "title": "How can I help?"
+        },
+        {
+         "code": "2|2D",
+         "label": "2D",
+         "title": "Difficult situations"
+        }
+       ],
+       "canDo": "I can tell stories, talk about travel problems and offer help"
+      },
+      {
+       "id": "3",
+       "title": "Unit 3 · learn",
+       "lessons": [
+        {
+         "code": "3|3A",
+         "label": "3A",
+         "title": "A helping hand"
+        },
+        {
+         "code": "3|3B",
+         "label": "3B",
+         "title": "I saw it on TV"
+        },
+        {
+         "code": "3|3C",
+         "label": "3C",
+         "title": "Life hacks"
+        },
+        {
+         "code": "3|3D",
+         "label": "3D",
+         "title": "School rules"
+        }
+       ],
+       "canDo": "I can talk about education, rules and TV and give clear instructions"
+      },
+      {
+       "id": "4",
+       "title": "Unit 4 · try this",
+       "lessons": [
+        {
+         "code": "4|4A",
+         "label": "4A",
+         "title": "I've never …"
+        },
+        {
+         "code": "4|4B",
+         "label": "4B",
+         "title": "World record"
+        },
+        {
+         "code": "4|4C",
+         "label": "4C",
+         "title": "The perfect gift"
+        },
+        {
+         "code": "4|4D",
+         "label": "4D",
+         "title": "A taste of the Bayous"
+        }
+       ],
+       "canDo": "I can talk about my experiences, compare journeys and recommend things"
+      },
+      {
+       "id": "5",
+       "title": "Unit 5 · things",
+       "lessons": [
+        {
+         "code": "5|5A",
+         "label": "5A",
+         "title": "Lucky find"
+        },
+        {
+         "code": "5|5B",
+         "label": "5B",
+         "title": "The world of 'slow'"
+        },
+        {
+         "code": "5|5C",
+         "label": "5C",
+         "title": "It's the best!"
+        },
+        {
+         "code": "5|5D",
+         "label": "5D",
+         "title": "Can you lend me your …?"
+        }
+       ],
+       "canDo": "I can talk about objects, quantities and products"
+      },
+      {
+       "id": "6",
+       "title": "Unit 6 · fit and well",
+       "lessons": [
+        {
+         "code": "6|6A",
+         "label": "6A",
+         "title": "Sport for all"
+        },
+        {
+         "code": "6|6B",
+         "label": "6B",
+         "title": "Stressed!"
+        },
+        {
+         "code": "6|6C",
+         "label": "6C",
+         "title": "How do you feel?"
+        },
+        {
+         "code": "6|6D",
+         "label": "6D",
+         "title": "Driven: The Billy Monger Story"
+        }
+       ],
+       "canDo": "I can talk about sport, stress and health"
+      },
+      {
+       "id": "7",
+       "title": "Unit 7 · downtime",
+       "lessons": [
+        {
+         "code": "7|7A",
+         "label": "7A",
+         "title": "Where shall we go?"
+        },
+        {
+         "code": "7|7B",
+         "label": "7B",
+         "title": "Takeaway"
+        },
+        {
+         "code": "7|7C",
+         "label": "7C",
+         "title": "At the exhibition"
+        },
+        {
+         "code": "7|7D",
+         "label": "7D",
+         "title": "Nice picture!"
+        }
+       ],
+       "canDo": "I can make plans, talk about food and ask for permission"
+      },
+      {
+       "id": "8",
+       "title": "Unit 8 · tomorrow",
+       "lessons": [
+        {
+         "code": "8|8A",
+         "label": "8A",
+         "title": "Blue-sky thinking"
+        },
+        {
+         "code": "8|8B",
+         "label": "8B",
+         "title": "Hopes and dreams"
+        },
+        {
+         "code": "8|8C",
+         "label": "8C",
+         "title": "Go green"
+        },
+        {
+         "code": "8|8D",
+         "label": "8D",
+         "title": "Tomorrow's Food"
+        }
+       ],
+       "canDo": "I can make predictions, talk about decisions and check information"
+      }
+     ],
+     "links": {
+      "Speakout-A2plus_Unit1A_something-in-common_questions_unlocking-english.html": "1|1A",
+      "Speakout_Unit2A+_to-the-rescue_past-simple-continuous_unlocking-english.html": "2|2A",
+      "Speakout_2A_to-the-rescue_past-simple-continuous-homework_unlocking-english.html": "2|2A",
+      "Speakout-A2plus_Unit2A_listening-2-01-animal-rescues_unlocking-english.html": "2|2A"
+     }
     },
     {
-      "dir": "Grammar Teens",
-      "name": "Grammar",
-      "sub": "Teens · грамматика и практика",
-      "grp": "teens",
-      "color": "#6F4E37"
+     "level": "B2+",
+     "kind": "speakout",
+     "modules": [
+      {
+       "id": "1",
+       "title": "Unit 1 · connections",
+       "lessons": [
+        {
+         "code": "1|1A",
+         "label": "1A",
+         "title": "New friends"
+        },
+        {
+         "code": "1|1B",
+         "label": "1B",
+         "title": "Places"
+        },
+        {
+         "code": "1|1C",
+         "label": "1C",
+         "title": "Things we love"
+        },
+        {
+         "code": "1|1D",
+         "label": "1D",
+         "title": "Comfort food"
+        }
+       ],
+       "canDo": "I can talk about the people, places and things that are important to me"
+      },
+      {
+       "id": "2",
+       "title": "Unit 2 · competition",
+       "lessons": [
+        {
+         "code": "2|2A",
+         "label": "2A",
+         "title": "Getting away with it"
+        },
+        {
+         "code": "2|2B",
+         "label": "2B",
+         "title": "Friend or foe?"
+        },
+        {
+         "code": "2|2C",
+         "label": "2C",
+         "title": "In the workplace"
+        },
+        {
+         "code": "2|2D",
+         "label": "2D",
+         "title": "Challenge"
+        }
+       ],
+       "canDo": "I can discuss competition, cheating and rivalry and evaluate ideas"
+      },
+      {
+       "id": "3",
+       "title": "Unit 3 · inspiration",
+       "lessons": [
+        {
+         "code": "3|3A",
+         "label": "3A",
+         "title": "Fanfiction"
+        },
+        {
+         "code": "3|3B",
+         "label": "3B",
+         "title": "Street chatter"
+        },
+        {
+         "code": "3|3C",
+         "label": "3C",
+         "title": "Carrot or stick?"
+        },
+        {
+         "code": "3|3D",
+         "label": "3D",
+         "title": "Role models"
+        }
+       ],
+       "canDo": "I can talk about creativity, emotions and inspiring people"
+      },
+      {
+       "id": "4",
+       "title": "Unit 4 · image",
+       "lessons": [
+        {
+         "code": "4|4A",
+         "label": "4A",
+         "title": "'Selfie-expression'"
+        },
+        {
+         "code": "4|4B",
+         "label": "4B",
+         "title": "Creating a brand"
+        },
+        {
+         "code": "4|4C",
+         "label": "4C",
+         "title": "Presenting yourself"
+        },
+        {
+         "code": "4|4D",
+         "label": "4D",
+         "title": "Branding and behaviour"
+        }
+       ],
+       "canDo": "I can present proposals, brands and myself professionally"
+      },
+      {
+       "id": "5",
+       "title": "Unit 5 · change",
+       "lessons": [
+        {
+         "code": "5|5A",
+         "label": "5A",
+         "title": "Life-changing decisions"
+        },
+        {
+         "code": "5|5B",
+         "label": "5B",
+         "title": "Conservational change"
+        },
+        {
+         "code": "5|5C",
+         "label": "5C",
+         "title": "Effecting change"
+        },
+        {
+         "code": "5|5D",
+         "label": "5D",
+         "title": "Habits"
+        }
+       ],
+       "canDo": "I can talk about life-changing decisions and campaigns for change"
+      },
+      {
+       "id": "6",
+       "title": "Unit 6 · oops!",
+       "lessons": [
+        {
+         "code": "6|6A",
+         "label": "6A",
+         "title": "Algorithm"
+        },
+        {
+         "code": "6|6B",
+         "label": "6B",
+         "title": "Online blunders"
+        },
+        {
+         "code": "6|6C",
+         "label": "6C",
+         "title": "In dispute"
+        },
+        {
+         "code": "6|6D",
+         "label": "6D",
+         "title": "Tech fail"
+        }
+       ],
+       "canDo": "I can talk about mistakes, complain and negotiate in a dispute"
+      },
+      {
+       "id": "7",
+       "title": "Unit 7 · trends",
+       "lessons": [
+        {
+         "code": "7|7A",
+         "label": "7A",
+         "title": "The word on the street"
+        },
+        {
+         "code": "7|7B",
+         "label": "7B",
+         "title": "Food fads"
+        },
+        {
+         "code": "7|7C",
+         "label": "7C",
+         "title": "Pre-loved"
+        },
+        {
+         "code": "7|7D",
+         "label": "7D",
+         "title": "Past and present"
+        }
+       ],
+       "canDo": "I can explain words and trends and persuade people"
+      },
+      {
+       "id": "8",
+       "title": "Unit 8 · the future",
+       "lessons": [
+        {
+         "code": "8|8A",
+         "label": "8A",
+         "title": "Dystopias and utopias"
+        },
+        {
+         "code": "8|8B",
+         "label": "8B",
+         "title": "The science we need"
+        },
+        {
+         "code": "8|8C",
+         "label": "8C",
+         "title": "Spend or save?"
+        },
+        {
+         "code": "8|8D",
+         "label": "8D",
+         "title": "Science fiction"
+        }
+       ],
+       "canDo": "I can debate the future, technology and money"
+      }
+     ],
+     "links": {}
     }
-  ]
+   ]
+  },
+  {
+   "dir": "Metro",
+   "routes": [
+    {
+     "level": "Metro 3",
+     "kind": "numbered",
+     "modules": [
+      {
+       "id": "W",
+       "title": "Welcome to Metro",
+       "lessons": [
+        {
+         "code": "W|W",
+         "label": "W",
+         "title": "Welcome to Metro"
+        }
+       ],
+       "canDo": "I can review A2 language and get to know the book"
+      },
+      {
+       "id": "1",
+       "title": "Unit 1 · Body and mind",
+       "lessons": [
+        {
+         "code": "1|1.1",
+         "label": "1.1",
+         "title": "Vocabulary & Listening · Feelings and emotions / Fears and phobias"
+        },
+        {
+         "code": "1|1.2",
+         "label": "1.2",
+         "title": "Reading & Grammar · Emotional moments / Use of gerund (-ing form)"
+        },
+        {
+         "code": "1|1.3",
+         "label": "1.3",
+         "title": "Vocabulary, Listening & Grammar · Body: actions / Use of infinitives"
+        },
+        {
+         "code": "1|1.4",
+         "label": "1.4",
+         "title": "Speaking · Sharing problems"
+        },
+        {
+         "code": "1|1.5",
+         "label": "1.5",
+         "title": "Reading & Watch · Technology that reads your emotions / video «Happiness in Mexico»"
+        },
+        {
+         "code": "1|1.6",
+         "label": "1.6",
+         "title": "Writing · A story about a memorable experience"
+        }
+       ],
+       "canDo": "I can talk about feelings, fears and body language and share problems"
+      },
+      {
+       "id": "2",
+       "title": "Unit 2 · Follow the rules",
+       "lessons": [
+        {
+         "code": "2|2.1",
+         "label": "2.1",
+         "title": "Vocabulary & Listening · do and make / Home rules"
+        },
+        {
+         "code": "2|2.2",
+         "label": "2.2",
+         "title": "Reading & Grammar · Devices @ school: cool or not cool? / be allowed to, let, and make"
+        },
+        {
+         "code": "2|2.3",
+         "label": "2.3",
+         "title": "Vocabulary, Listening & Grammar · Bullying / Zero conditional"
+        },
+        {
+         "code": "2|2.4",
+         "label": "2.4",
+         "title": "Speaking · Asking for and giving permission"
+        },
+        {
+         "code": "2|2.5",
+         "label": "2.5",
+         "title": "Reading & Watch · Together we can stop bullying / video «Rules at home and at school»"
+        },
+        {
+         "code": "2|2.6",
+         "label": "2.6",
+         "title": "Writing · School rules"
+        }
+       ],
+       "canDo": "I can talk about rules at home and school and ask for permission"
+      },
+      {
+       "id": "RA",
+       "title": "Review A (Units 1–2)",
+       "lessons": [
+        {
+         "code": "RA|RA",
+         "label": "RA",
+         "title": "Review A · Units 1–2"
+        },
+        {
+         "code": "RA|CC1",
+         "label": "CC1",
+         "title": "Cross-curricular 1–2 · Psychology"
+        },
+        {
+         "code": "RA|ME1",
+         "label": "ME1",
+         "title": "Metro Express 1"
+        },
+        {
+         "code": "RA|ME2",
+         "label": "ME2",
+         "title": "Metro Express 2"
+        }
+       ],
+       "canDo": "I can show what I can do in Units 1–2"
+      },
+      {
+       "id": "3",
+       "title": "Unit 3 · Big issues",
+       "lessons": [
+        {
+         "code": "3|3.1",
+         "label": "3.1",
+         "title": "Vocabulary & Listening · Man-made and natural problems / Wildfires at Yellowstone Park"
+        },
+        {
+         "code": "3|3.2",
+         "label": "3.2",
+         "title": "Reading & Grammar · Our greatest threats: article / will / won't: future predictions"
+        },
+        {
+         "code": "3|3.3",
+         "label": "3.3",
+         "title": "Vocabulary, Listening & Grammar · Environmental problems and solutions / be going to: future predictions"
+        },
+        {
+         "code": "3|3.4",
+         "label": "3.4",
+         "title": "Speaking · Asking for and giving opinions"
+        },
+        {
+         "code": "3|3.5",
+         "label": "3.5",
+         "title": "Reading & Watch · Our greatest threats: comments / video «A smart city»"
+        },
+        {
+         "code": "3|3.6",
+         "label": "3.6",
+         "title": "Writing · An opinion essay"
+        }
+       ],
+       "canDo": "I can talk about problems in the world, make predictions and give opinions"
+      },
+      {
+       "id": "4",
+       "title": "Unit 4 · Tell the truth",
+       "lessons": [
+        {
+         "code": "4|4.1",
+         "label": "4.1",
+         "title": "Vocabulary & Listening · Truth and lies / The Apollo moon landings"
+        },
+        {
+         "code": "4|4.2",
+         "label": "4.2",
+         "title": "Reading & Grammar · Truth or myth? / First conditional"
+        },
+        {
+         "code": "4|4.3",
+         "label": "4.3",
+         "title": "Vocabulary, Listening & Grammar · Nouns ending with -ion / Modals: might, must, and can't"
+        },
+        {
+         "code": "4|4.4",
+         "label": "4.4",
+         "title": "Speaking · Expressing disbelief"
+        },
+        {
+         "code": "4|4.5",
+         "label": "4.5",
+         "title": "Reading & Watch · April Fools' Day / video «Truth and lies»"
+        },
+        {
+         "code": "4|4.6",
+         "label": "4.6",
+         "title": "Writing · Describing pictures"
+        }
+       ],
+       "canDo": "I can talk about truth and lies, make guesses and express disbelief"
+      },
+      {
+       "id": "RB",
+       "title": "Review B (Units 3–4)",
+       "lessons": [
+        {
+         "code": "RB|RB",
+         "label": "RB",
+         "title": "Review B · Units 3–4"
+        },
+        {
+         "code": "RB|CU1",
+         "label": "CU1",
+         "title": "Culture 3–4 · New York"
+        },
+        {
+         "code": "RB|ME3",
+         "label": "ME3",
+         "title": "Metro Express 3"
+        },
+        {
+         "code": "RB|ME4",
+         "label": "ME4",
+         "title": "Metro Express 4"
+        }
+       ],
+       "canDo": "I can show what I can do in Units 3–4"
+      },
+      {
+       "id": "5",
+       "title": "Unit 5 · Getting along",
+       "lessons": [
+        {
+         "code": "5|5.1",
+         "label": "5.1",
+         "title": "Vocabulary & Listening · Relationship verbs / Couples"
+        },
+        {
+         "code": "5|5.2",
+         "label": "5.2",
+         "title": "Reading & Grammar · Romeo and Juliet / Present perfect: just, already, and yet"
+        },
+        {
+         "code": "5|5.3",
+         "label": "5.3",
+         "title": "Vocabulary, Listening & Grammar · Expressing emotions / used to"
+        },
+        {
+         "code": "5|5.4",
+         "label": "5.4",
+         "title": "Speaking · Talking about recent events"
+        },
+        {
+         "code": "5|5.5",
+         "label": "5.5",
+         "title": "Reading & Watch · A history of Adidas and Puma / video «Milton and Phyllis»"
+        },
+        {
+         "code": "5|5.6",
+         "label": "5.6",
+         "title": "Writing · A description of a relationship"
+        }
+       ],
+       "canDo": "I can talk about relationships, recent events and how things used to be"
+      },
+      {
+       "id": "6",
+       "title": "Unit 6 · The senses",
+       "lessons": [
+        {
+         "code": "6|6.1",
+         "label": "6.1",
+         "title": "Vocabulary & Listening · Sense verbs and adjectives / An Asian food market"
+        },
+        {
+         "code": "6|6.2",
+         "label": "6.2",
+         "title": "Reading & Grammar · The brain: our sixth sense? / Present perfect: for and since"
+        },
+        {
+         "code": "6|6.3",
+         "label": "6.3",
+         "title": "Vocabulary, Listening & Grammar · Sleep / Simple past or present perfect?"
+        },
+        {
+         "code": "6|6.4",
+         "label": "6.4",
+         "title": "Speaking · Talking about experiences"
+        },
+        {
+         "code": "6|6.5",
+         "label": "6.5",
+         "title": "Reading & Watch · Sleep well! / video «Synesthesia»"
+        },
+        {
+         "code": "6|6.6",
+         "label": "6.6",
+         "title": "Writing · A for and against essay"
+        }
+       ],
+       "canDo": "I can describe senses and sleep and talk about my experiences"
+      },
+      {
+       "id": "RC",
+       "title": "Review C (Units 5–6)",
+       "lessons": [
+        {
+         "code": "RC|RC",
+         "label": "RC",
+         "title": "Review C · Units 5–6"
+        },
+        {
+         "code": "RC|CU2",
+         "label": "CU2",
+         "title": "Culture 5–6 · Weddings"
+        },
+        {
+         "code": "RC|ME5",
+         "label": "ME5",
+         "title": "Metro Express 5"
+        },
+        {
+         "code": "RC|ME6",
+         "label": "ME6",
+         "title": "Metro Express 6"
+        }
+       ],
+       "canDo": "I can show what I can do in Units 5–6"
+      },
+      {
+       "id": "7",
+       "title": "Unit 7 · Do the right thing",
+       "lessons": [
+        {
+         "code": "7|7.1",
+         "label": "7.1",
+         "title": "Vocabulary & Listening · Positive actions / Positive news stories"
+        },
+        {
+         "code": "7|7.2",
+         "label": "7.2",
+         "title": "Reading & Grammar · How would you do these jobs better? / would for imaginary situations"
+        },
+        {
+         "code": "7|7.3",
+         "label": "7.3",
+         "title": "Vocabulary, Listening & Grammar · Helping: people and places / Second conditional"
+        },
+        {
+         "code": "7|7.4",
+         "label": "7.4",
+         "title": "Speaking · Giving and replying to advice"
+        },
+        {
+         "code": "7|7.5",
+         "label": "7.5",
+         "title": "Reading & Watch · Moral dilemmas / video «Bureo»"
+        },
+        {
+         "code": "7|7.6",
+         "label": "7.6",
+         "title": "Writing · A persuasive essay"
+        }
+       ],
+       "canDo": "I can talk about helping people, imaginary situations and give advice"
+      },
+      {
+       "id": "8",
+       "title": "Unit 8 · Creativity",
+       "lessons": [
+        {
+         "code": "8|8.1",
+         "label": "8.1",
+         "title": "Vocabulary & Listening · Creativity: adjectives / On the radio"
+        },
+        {
+         "code": "8|8.2",
+         "label": "8.2",
+         "title": "Reading & Grammar · But is it art? / Relative clauses"
+        },
+        {
+         "code": "8|8.3",
+         "label": "8.3",
+         "title": "Vocabulary, Listening & Grammar · Creativity: verbs / Subject and object questions"
+        },
+        {
+         "code": "8|8.4",
+         "label": "8.4",
+         "title": "Speaking · Talking about likes and dislikes"
+        },
+        {
+         "code": "8|8.5",
+         "label": "8.5",
+         "title": "Reading & Watch · Teen creators / video «Graffiti Life»"
+        },
+        {
+         "code": "8|8.6",
+         "label": "8.6",
+         "title": "Writing · A biography"
+        }
+       ],
+       "canDo": "I can talk about art and creative people and say what I like and dislike"
+      },
+      {
+       "id": "RD",
+       "title": "Review D (Units 7–8)",
+       "lessons": [
+        {
+         "code": "RD|RD",
+         "label": "RD",
+         "title": "Review D · Units 7–8"
+        },
+        {
+         "code": "RD|CC2",
+         "label": "CC2",
+         "title": "Cross-curricular 7–8 · Literature"
+        },
+        {
+         "code": "RD|ME7",
+         "label": "ME7",
+         "title": "Metro Express 7"
+        },
+        {
+         "code": "RD|ME8",
+         "label": "ME8",
+         "title": "Metro Express 8"
+        }
+       ],
+       "canDo": "I can show what I can do in Units 7–8"
+      }
+     ],
+     "links": {
+      "Metro-3_B1_CLIL-Psychology_memory-homework.html": "RA|CC1",
+      "Metro-3_B1_Writing-6_for-and-against-essay.html": "6|6.6",
+      "Metro-3_B1_Review-C_units-5-6_unlocking-english.html": "RC|RC",
+      "Metro-3_B1_Culture-5-6_weddings_unlocking-english.html": "RC|CU2",
+      "Metro-3_B1_Culture-5-6_weddings-homework-1_unlocking-english.html": "RC|CU2",
+      "Metro-3_B1_Culture-5-6_weddings-homework-2_unlocking-english.html": "RC|CU2"
+     }
+    }
+   ]
+  },
+  {
+   "dir": "Go Getter",
+   "routes": [
+    {
+     "level": "Go Getter 3",
+     "kind": "numbered",
+     "modules": [
+      {
+       "id": "0",
+       "title": "Unit 0 · Get started!",
+       "lessons": [
+        {
+         "code": "0|0.1",
+         "label": "0.1",
+         "title": "Get started · Places in town"
+        },
+        {
+         "code": "0|0.2",
+         "label": "0.2",
+         "title": "Get started · Jobs"
+        },
+        {
+         "code": "0|0.3",
+         "label": "0.3",
+         "title": "Get started · School subjects"
+        },
+        {
+         "code": "0|0.4",
+         "label": "0.4",
+         "title": "Get started · Adjectives"
+        },
+        {
+         "code": "0|0.5",
+         "label": "0.5",
+         "title": "Get started · Food and drink"
+        }
+       ],
+       "canDo": "I can talk about my town, school, jobs, food and my plans"
+      },
+      {
+       "id": "1",
+       "title": "Unit 1 · Life at home",
+       "lessons": [
+        {
+         "code": "1|1.1",
+         "label": "1.1",
+         "title": "Vocabulary · Household chores"
+        },
+        {
+         "code": "1|1.2",
+         "label": "1.2",
+         "title": "Grammar · Present Continuous (photostory, Say it!)"
+        },
+        {
+         "code": "1|1.3",
+         "label": "1.3",
+         "title": "Grammar · Present Simple and Present Continuous"
+        },
+        {
+         "code": "1|1.4",
+         "label": "1.4",
+         "title": "Communication · Asking for and offering help"
+        },
+        {
+         "code": "1|1.5",
+         "label": "1.5",
+         "title": "Reading · Brothers and sisters"
+        },
+        {
+         "code": "1|1.6",
+         "label": "1.6",
+         "title": "Listening and Writing · Family time activities"
+        },
+        {
+         "code": "1|1.7",
+         "label": "1.7",
+         "title": "Language Revision + Pronunciation /ʃ/"
+        },
+        {
+         "code": "1|C1",
+         "label": "C1",
+         "title": "Get Culture · Unusual places to live: The Arctic"
+        }
+       ],
+       "canDo": "I can talk about chores and family life, ask for and offer help"
+      },
+      {
+       "id": "2",
+       "title": "Unit 2 · Shopping",
+       "lessons": [
+        {
+         "code": "2|2.1",
+         "label": "2.1",
+         "title": "Vocabulary · Shopping: nouns and phrases"
+        },
+        {
+         "code": "2|2.2",
+         "label": "2.2",
+         "title": "Grammar · Comparative and superlative adjectives (photostory, Say it!)"
+        },
+        {
+         "code": "2|2.3",
+         "label": "2.3",
+         "title": "Grammar · too, not ... enough, (not) as ... as"
+        },
+        {
+         "code": "2|2.4",
+         "label": "2.4",
+         "title": "Communication · Shopping for clothes"
+        },
+        {
+         "code": "2|2.5",
+         "label": "2.5",
+         "title": "Reading · Welcome to Paws Cat Café"
+        },
+        {
+         "code": "2|2.6",
+         "label": "2.6",
+         "title": "Listening and Writing · Opinions and comparisons"
+        },
+        {
+         "code": "2|2.7",
+         "label": "2.7",
+         "title": "Language Revision + Pronunciation /p/ and /ɔː/"
+        }
+       ],
+       "canDo": "I can compare shops and things and shop for clothes"
+      },
+      {
+       "id": "SR1",
+       "title": "Skills Revision 1&2 + Test 1",
+       "lessons": [
+        {
+         "code": "SR1|SR1",
+         "label": "SR1",
+         "title": "Skills Revision 1&2"
+        },
+        {
+         "code": "SR1|T1",
+         "label": "T1",
+         "title": "Test 1 · Units 1–2"
+        }
+       ],
+       "canDo": "I can show what I can do in Units 1–2"
+      },
+      {
+       "id": "3",
+       "title": "Unit 3 · Going on holiday",
+       "lessons": [
+        {
+         "code": "3|3.1",
+         "label": "3.1",
+         "title": "Vocabulary · Holiday activities"
+        },
+        {
+         "code": "3|3.2",
+         "label": "3.2",
+         "title": "Grammar · Past Simple affirmative and negative (photostory, Say it!)"
+        },
+        {
+         "code": "3|3.3",
+         "label": "3.3",
+         "title": "Grammar · Past Simple questions and short answers"
+        },
+        {
+         "code": "3|3.4",
+         "label": "3.4",
+         "title": "Communication · Making requests"
+        },
+        {
+         "code": "3|3.5",
+         "label": "3.5",
+         "title": "Reading · My Alaskan holiday"
+        },
+        {
+         "code": "3|3.6",
+         "label": "3.6",
+         "title": "Listening and Writing · My holiday"
+        },
+        {
+         "code": "3|3.7",
+         "label": "3.7",
+         "title": "Language Revision + Pronunciation /ð/ and /d/"
+        },
+        {
+         "code": "3|C2",
+         "label": "C2",
+         "title": "Get Culture · A journey around the USA"
+        }
+       ],
+       "canDo": "I can talk about past holidays and make requests"
+      },
+      {
+       "id": "4",
+       "title": "Unit 4 · Useful things",
+       "lessons": [
+        {
+         "code": "4|4.1",
+         "label": "4.1",
+         "title": "Vocabulary · Useful things (gadgets)"
+        },
+        {
+         "code": "4|4.2",
+         "label": "4.2",
+         "title": "Grammar · Past Continuous (photostory, Say it!)"
+        },
+        {
+         "code": "4|4.3",
+         "label": "4.3",
+         "title": "Grammar · Adverbs of manner"
+        },
+        {
+         "code": "4|4.4",
+         "label": "4.4",
+         "title": "Communication · Sympathising"
+        },
+        {
+         "code": "4|4.5",
+         "label": "4.5",
+         "title": "Reading · The first public mobile phone call"
+        },
+        {
+         "code": "4|4.6",
+         "label": "4.6",
+         "title": "Listening and Writing · What happened?"
+        },
+        {
+         "code": "4|4.7",
+         "label": "4.7",
+         "title": "Language Revision + Pronunciation /ʒ/"
+        }
+       ],
+       "canDo": "I can tell a story about the past, talk about gadgets and sympathise"
+      },
+      {
+       "id": "SR2",
+       "title": "Skills Revision 3&4 + Test 2",
+       "lessons": [
+        {
+         "code": "SR2|SR2",
+         "label": "SR2",
+         "title": "Skills Revision 3&4"
+        },
+        {
+         "code": "SR2|T2",
+         "label": "T2",
+         "title": "Test 2 · Units 3–4"
+        },
+        {
+         "code": "SR2|HY",
+         "label": "HY",
+         "title": "Half-year exam · Units 0–4"
+        }
+       ],
+       "canDo": "I can show what I can do in Units 3–4"
+      },
+      {
+       "id": "5",
+       "title": "Unit 5 · Health matters",
+       "lessons": [
+        {
+         "code": "5|5.1",
+         "label": "5.1",
+         "title": "Vocabulary · Health problems"
+        },
+        {
+         "code": "5|5.2",
+         "label": "5.2",
+         "title": "Grammar · have to (photostory, Say it!)"
+        },
+        {
+         "code": "5|5.3",
+         "label": "5.3",
+         "title": "Grammar · should"
+        },
+        {
+         "code": "5|5.4",
+         "label": "5.4",
+         "title": "Communication · Giving health advice"
+        },
+        {
+         "code": "5|5.5",
+         "label": "5.5",
+         "title": "Reading · Exercise!"
+        },
+        {
+         "code": "5|5.6",
+         "label": "5.6",
+         "title": "Listening and Writing · Giving advice"
+        },
+        {
+         "code": "5|5.7",
+         "label": "5.7",
+         "title": "Language Revision + Pronunciation /eɪ/ and /əʊ/"
+        },
+        {
+         "code": "5|C3",
+         "label": "C3",
+         "title": "Get Culture · British TV"
+        }
+       ],
+       "canDo": "I can talk about health problems and give advice"
+      },
+      {
+       "id": "6",
+       "title": "Unit 6 · Cooking and eating",
+       "lessons": [
+        {
+         "code": "6|6.1",
+         "label": "6.1",
+         "title": "Vocabulary · Cooking verbs"
+        },
+        {
+         "code": "6|6.2",
+         "label": "6.2",
+         "title": "Grammar · Present Perfect affirmative and negative (photostory, Say it!)"
+        },
+        {
+         "code": "6|6.3",
+         "label": "6.3",
+         "title": "Grammar · ever and never"
+        },
+        {
+         "code": "6|6.4",
+         "label": "6.4",
+         "title": "Communication · Preferences"
+        },
+        {
+         "code": "6|6.5",
+         "label": "6.5",
+         "title": "Reading · Ice cream"
+        },
+        {
+         "code": "6|6.6",
+         "label": "6.6",
+         "title": "Listening and Writing · A simple recipe"
+        },
+        {
+         "code": "6|6.7",
+         "label": "6.7",
+         "title": "Language Revision + Pronunciation /uː/"
+        }
+       ],
+       "canDo": "I can describe food, talk about experiences and say what I prefer"
+      },
+      {
+       "id": "SR3",
+       "title": "Skills Revision 5&6 + Test 3",
+       "lessons": [
+        {
+         "code": "SR3|SR3",
+         "label": "SR3",
+         "title": "Skills Revision 5&6"
+        },
+        {
+         "code": "SR3|T3",
+         "label": "T3",
+         "title": "Test 3 · Units 5–6"
+        }
+       ],
+       "canDo": "I can show what I can do in Units 5–6"
+      },
+      {
+       "id": "7",
+       "title": "Unit 7 · Where I live",
+       "lessons": [
+        {
+         "code": "7|7.1",
+         "label": "7.1",
+         "title": "Vocabulary · Places to live; parts of the house"
+        },
+        {
+         "code": "7|7.2",
+         "label": "7.2",
+         "title": "Grammar · Present Continuous for future arrangements (photostory, Say it!)"
+        },
+        {
+         "code": "7|7.3",
+         "label": "7.3",
+         "title": "Grammar · must, mustn't, can"
+        },
+        {
+         "code": "7|7.4",
+         "label": "7.4",
+         "title": "Communication · Making, accepting and declining invitations"
+        },
+        {
+         "code": "7|7.5",
+         "label": "7.5",
+         "title": "Reading · A good neighbourhood"
+        },
+        {
+         "code": "7|7.6",
+         "label": "7.6",
+         "title": "Listening and Writing · A neighbourhood event"
+        },
+        {
+         "code": "7|7.7",
+         "label": "7.7",
+         "title": "Language Revision + Pronunciation silent consonants"
+        },
+        {
+         "code": "7|C4",
+         "label": "C4",
+         "title": "Get Culture · Very British food"
+        }
+       ],
+       "canDo": "I can describe my home and neighbourhood, talk about plans and invite friends"
+      },
+      {
+       "id": "8",
+       "title": "Unit 8 · A happy life",
+       "lessons": [
+        {
+         "code": "8|8.1",
+         "label": "8.1",
+         "title": "Vocabulary · Life ambitions"
+        },
+        {
+         "code": "8|8.2",
+         "label": "8.2",
+         "title": "Grammar · will for predictions (photostory, Say it!)"
+        },
+        {
+         "code": "8|8.3",
+         "label": "8.3",
+         "title": "Grammar · Questions and question words"
+        },
+        {
+         "code": "8|8.4",
+         "label": "8.4",
+         "title": "Communication · Agreeing and disagreeing"
+        },
+        {
+         "code": "8|8.5",
+         "label": "8.5",
+         "title": "Reading · Debbie's teen problem page"
+        },
+        {
+         "code": "8|8.6",
+         "label": "8.6",
+         "title": "Listening and Writing · Predictions for the future"
+        },
+        {
+         "code": "8|8.7",
+         "label": "8.7",
+         "title": "Language Revision + Pronunciation /z/ and /s/"
+        }
+       ],
+       "canDo": "I can make predictions, talk about manners and agree or disagree"
+      },
+      {
+       "id": "SR4",
+       "title": "Skills Revision 7&8 + Test 4",
+       "lessons": [
+        {
+         "code": "SR4|SR4",
+         "label": "SR4",
+         "title": "Skills Revision 7&8"
+        },
+        {
+         "code": "SR4|T4",
+         "label": "T4",
+         "title": "Test 4 · Units 7–8"
+        },
+        {
+         "code": "SR4|FE",
+         "label": "FE",
+         "title": "Final exam · Units 0–8"
+        }
+       ],
+       "canDo": "I can show what I can do in Units 7–8"
+      }
+     ],
+     "links": {
+      "Go-Getter_Unit1_1-7-language-revision.html": "1|1.7",
+      "Go-Getter-3_A2_Unit1_revision-test-1-7.html": "1|1.7",
+      "Go-Getter_Unit1_get-culture-unusual-places-to-live.html": "1|C1",
+      "Go-Getter_Unit2_2-1-shopping-vocabulary.html": "2|2.1",
+      "Go-Getter_Unit2-2_the-green-bag-is-the-best-comparatives-superlatives.html": "2|2.2",
+      "Go-Getter_Unit2-3_doctor-q-the-shopping-too-enough-as-as.html": "2|2.3",
+      "Go-Getter-3_Unit2-4_can-i-try-it-on-shopping-for-clothes.html": "2|2.4"
+     }
+    }
+   ]
+  },
+  {
+   "dir": "Get Involved",
+   "routes": [
+    {
+     "level": "B1",
+     "kind": "skills",
+     "modules": [
+      {
+       "id": "0",
+       "title": "Starter · What do you know?",
+       "lessons": [
+        {
+         "code": "0|S·V",
+         "label": "S·V",
+         "title": "Starter: vocabulary review"
+        },
+        {
+         "code": "0|S·G",
+         "label": "S·G",
+         "title": "Starter: grammar review"
+        }
+       ],
+       "canDo": "I can talk about my activities, likes and dislikes and the environment"
+      },
+      {
+       "id": "1",
+       "title": "Unit 1 · Amazing people",
+       "lessons": [
+        {
+         "code": "1|1·V",
+         "label": "1·V",
+         "title": "Vocabulary"
+        },
+        {
+         "code": "1|1·R",
+         "label": "1·R",
+         "title": "Reading: A magazine article: Unique strengths"
+        },
+        {
+         "code": "1|1·G1",
+         "label": "1·G1",
+         "title": "Grammar"
+        },
+        {
+         "code": "1|1·G2",
+         "label": "1·G2",
+         "title": "Grammar"
+        },
+        {
+         "code": "1|1·G3",
+         "label": "1·G3",
+         "title": "Grammar"
+        },
+        {
+         "code": "1|1·L",
+         "label": "1·L",
+         "title": "Listening: A radio interview about an inspirational teenager"
+        },
+        {
+         "code": "1|1·S",
+         "label": "1·S",
+         "title": "Real-world speaking: Giving an opinion"
+        },
+        {
+         "code": "1|1·W",
+         "label": "1·W",
+         "title": "Writing: A profile (because, so, although)"
+        },
+        {
+         "code": "1|1·P",
+         "label": "1·P",
+         "title": "Project: Create a video about an inspiring person"
+        }
+       ],
+       "canDo": "I can describe people and tell the story of someone who inspires me"
+      },
+      {
+       "id": "2",
+       "title": "Unit 2 · Love to learn!",
+       "lessons": [
+        {
+         "code": "2|2·V",
+         "label": "2·V",
+         "title": "Vocabulary"
+        },
+        {
+         "code": "2|2·R",
+         "label": "2·R",
+         "title": "Reading: Online reviews: Learn new skills!"
+        },
+        {
+         "code": "2|2·G1",
+         "label": "2·G1",
+         "title": "Grammar"
+        },
+        {
+         "code": "2|2·G2",
+         "label": "2·G2",
+         "title": "Grammar"
+        },
+        {
+         "code": "2|2·G3",
+         "label": "2·G3",
+         "title": "Grammar"
+        },
+        {
+         "code": "2|2·L",
+         "label": "2·L",
+         "title": "Listening: A podcast about learning languages"
+        },
+        {
+         "code": "2|2·S",
+         "label": "2·S",
+         "title": "Real-world speaking: Asking for and giving information"
+        },
+        {
+         "code": "2|2·W",
+         "label": "2·W",
+         "title": "Writing: A blog (using tenses correctly)"
+        },
+        {
+         "code": "2|2·P",
+         "label": "2·P",
+         "title": "Project: Create a tutorial to teach your classmates a new skill"
+        }
+       ],
+       "canDo": "I can talk about my skills and experiences and ask for and give information"
+      },
+      {
+       "id": "3",
+       "title": "Unit 3 · Look after yourself",
+       "lessons": [
+        {
+         "code": "3|3·V",
+         "label": "3·V",
+         "title": "Vocabulary"
+        },
+        {
+         "code": "3|3·R",
+         "label": "3·R",
+         "title": "Reading: An advice page: Mind what you eat!"
+        },
+        {
+         "code": "3|3·G1",
+         "label": "3·G1",
+         "title": "Grammar"
+        },
+        {
+         "code": "3|3·G2",
+         "label": "3·G2",
+         "title": "Grammar"
+        },
+        {
+         "code": "3|3·L",
+         "label": "3·L",
+         "title": "Listening: An informal conversation about healthy habits"
+        },
+        {
+         "code": "3|3·S",
+         "label": "3·S",
+         "title": "Real-world speaking: Giving instructions"
+        },
+        {
+         "code": "3|3·W",
+         "label": "3·W",
+         "title": "Writing: An informal email (punctuation)"
+        },
+        {
+         "code": "3|3·P",
+         "label": "3·P",
+         "title": "Project: Create a diary of a fitness weekend"
+        }
+       ],
+       "canDo": "I can give advice about health and healthy habits"
+      },
+      {
+       "id": "4",
+       "title": "Unit 4 · Invention",
+       "lessons": [
+        {
+         "code": "4|4·V",
+         "label": "4·V",
+         "title": "Vocabulary"
+        },
+        {
+         "code": "4|4·R",
+         "label": "4·R",
+         "title": "Reading: An online article: Science making a difference"
+        },
+        {
+         "code": "4|4·G1",
+         "label": "4·G1",
+         "title": "Grammar"
+        },
+        {
+         "code": "4|4·G2",
+         "label": "4·G2",
+         "title": "Grammar"
+        },
+        {
+         "code": "4|4·G3",
+         "label": "4·G3",
+         "title": "Grammar"
+        },
+        {
+         "code": "4|4·L",
+         "label": "4·L",
+         "title": "Listening: A talk about an invention"
+        },
+        {
+         "code": "4|4·S",
+         "label": "4·S",
+         "title": "Real-world speaking: Checking information; question tags"
+        },
+        {
+         "code": "4|4·W",
+         "label": "4·W",
+         "title": "Writing: A formal letter (formal language)"
+        },
+        {
+         "code": "4|4·P",
+         "label": "4·P",
+         "title": "Project: Present an invention as a product pitch"
+        }
+       ],
+       "canDo": "I can describe and present an invention or product"
+      },
+      {
+       "id": "5",
+       "title": "Unit 5 · Smile!",
+       "lessons": [
+        {
+         "code": "5|5·V",
+         "label": "5·V",
+         "title": "Vocabulary"
+        },
+        {
+         "code": "5|5·R",
+         "label": "5·R",
+         "title": "Reading: An online article: Smile please!"
+        },
+        {
+         "code": "5|5·G1",
+         "label": "5·G1",
+         "title": "Grammar"
+        },
+        {
+         "code": "5|5·G2",
+         "label": "5·G2",
+         "title": "Grammar"
+        },
+        {
+         "code": "5|5·G3",
+         "label": "5·G3",
+         "title": "Grammar"
+        },
+        {
+         "code": "5|5·L",
+         "label": "5·L",
+         "title": "Listening: An audio guide"
+        },
+        {
+         "code": "5|5·S",
+         "label": "5·S",
+         "title": "Real-world speaking: Talking about photos"
+        },
+        {
+         "code": "5|5·W",
+         "label": "5·W",
+         "title": "Writing: An online post (both and neither)"
+        },
+        {
+         "code": "5|5·P",
+         "label": "5·P",
+         "title": "Project: Create a timeline about the history of selfies"
+        }
+       ],
+       "canDo": "I can talk about art and photos and describe how things are made"
+      },
+      {
+       "id": "6",
+       "title": "Unit 6 · Let's go!",
+       "lessons": [
+        {
+         "code": "6|6·V",
+         "label": "6·V",
+         "title": "Vocabulary"
+        },
+        {
+         "code": "6|6·R",
+         "label": "6·R",
+         "title": "Reading: An interview: Miro's real world-schooling adventure"
+        },
+        {
+         "code": "6|6·G1",
+         "label": "6·G1",
+         "title": "Grammar"
+        },
+        {
+         "code": "6|6·G2",
+         "label": "6·G2",
+         "title": "Grammar"
+        },
+        {
+         "code": "6|6·G3",
+         "label": "6·G3",
+         "title": "Grammar"
+        },
+        {
+         "code": "6|6·L",
+         "label": "6·L",
+         "title": "Listening: A conversation between two teenagers"
+        },
+        {
+         "code": "6|6·S",
+         "label": "6·S",
+         "title": "Real-world speaking: Buying tickets; will for spontaneous decisions"
+        },
+        {
+         "code": "6|6·W",
+         "label": "6·W",
+         "title": "Writing: An opinion essay (giving opinions)"
+        },
+        {
+         "code": "6|6·P",
+         "label": "6·P",
+         "title": "Project: Create a map and itinerary for a world-schooling curriculum"
+        }
+       ],
+       "canDo": "I can plan a trip, buy tickets and talk about future plans"
+      },
+      {
+       "id": "7",
+       "title": "Unit 7 · Choices",
+       "lessons": [
+        {
+         "code": "7|7·V",
+         "label": "7·V",
+         "title": "Vocabulary"
+        },
+        {
+         "code": "7|7·R",
+         "label": "7·R",
+         "title": "Reading: An infographic: Digital DOs and digital DON'Ts"
+        },
+        {
+         "code": "7|7·G1",
+         "label": "7·G1",
+         "title": "Grammar"
+        },
+        {
+         "code": "7|7·G2",
+         "label": "7·G2",
+         "title": "Grammar"
+        },
+        {
+         "code": "7|7·L",
+         "label": "7·L",
+         "title": "Listening: A radio phone-in about surviving without your phone"
+        },
+        {
+         "code": "7|7·S",
+         "label": "7·S",
+         "title": "Real-world speaking: Giving advice"
+        },
+        {
+         "code": "7|7·W",
+         "label": "7·W",
+         "title": "Writing: A survey report (indefinite pronouns)"
+        },
+        {
+         "code": "7|7·P",
+         "label": "7·P",
+         "title": "Project: Write a questionnaire to find out about screen habits"
+        }
+       ],
+       "canDo": "I can talk about technology habits and imagine different situations"
+      },
+      {
+       "id": "8",
+       "title": "Unit 8 · In the news",
+       "lessons": [
+        {
+         "code": "8|8·V",
+         "label": "8·V",
+         "title": "Vocabulary"
+        },
+        {
+         "code": "8|8·R",
+         "label": "8·R",
+         "title": "Reading: A web page: How to spot fake news"
+        },
+        {
+         "code": "8|8·G1",
+         "label": "8·G1",
+         "title": "Grammar"
+        },
+        {
+         "code": "8|8·G2",
+         "label": "8·G2",
+         "title": "Grammar"
+        },
+        {
+         "code": "8|8·L",
+         "label": "8·L",
+         "title": "Listening: A radio news bulletin"
+        },
+        {
+         "code": "8|8·S",
+         "label": "8·S",
+         "title": "Real-world speaking: Reacting to news"
+        },
+        {
+         "code": "8|8·W",
+         "label": "8·W",
+         "title": "Writing: A news report (editing your writing)"
+        },
+        {
+         "code": "8|8·P",
+         "label": "8·P",
+         "title": "Project: Report a news story in two different ways"
+        }
+       ],
+       "canDo": "I can report what people said and judge if news is reliable"
+      },
+      {
+       "id": "9",
+       "title": "Unit 9 · Look what you know!",
+       "lessons": [
+        {
+         "code": "9|9·V",
+         "label": "9·V",
+         "title": "Vocabulary"
+        },
+        {
+         "code": "9|9·R",
+         "label": "9·R",
+         "title": "Reading: Review of reading subskills"
+        },
+        {
+         "code": "9|9·G",
+         "label": "9·G",
+         "title": "Grammar"
+        },
+        {
+         "code": "9|9·L",
+         "label": "9·L",
+         "title": "Listening: Review of listening subskills"
+        },
+        {
+         "code": "9|9·S",
+         "label": "9·S",
+         "title": "Real-world speaking: Review of key phrases"
+        },
+        {
+         "code": "9|9·W",
+         "label": "9·W",
+         "title": "Writing: Review of writing subskills"
+        }
+       ],
+       "canDo": "I can show what I have learnt in the whole book"
+      }
+     ],
+     "links": {
+      "Get-Involved-B1_Unit1_people-who-make-a-difference.html": "1|1·R",
+      "Get-Involved-B1_Unit1_project-who-inspires-you.html": "1|1·P",
+      "Get-Involved-B1_WB-Unit2_skills-and-abilities-homework.html": "2|2·V",
+      "Get-Involved-B1_Unit2_reading-learn-new-skills-homework.html": "2|2·R",
+      "Get-Involved-B1_Unit2_present-perfect-for-since-homework_unlocking-english.html": "2|2·G1",
+      "Get-Involved-B1_Unit2_top-student-present-perfect.html": "2|2·G1",
+      "Get-Involved-B1_Unit2_present-perfect-past-simple_unlocking-english.html": "2|2·G3",
+      "Get-Involved-B1_Unit2_present-perfect-past-simple-homework_unlocking-english.html": "2|2·G3",
+      "Get-Involved-B1_Unit2_real-world-speaking-asking-for-information_unlocking-english.html": "2|2·S",
+      "Get-Involved-B1_Unit2_real-world-speaking-asking-for-information-homework_unlocking-english.html": "2|2·S"
+     }
+    }
+   ]
+  },
+  {
+   "dir": "Family and Friends",
+   "routes": [
+    {
+     "level": "Family and Friends 1",
+     "kind": "skills",
+     "modules": [
+      {
+       "id": "S",
+       "title": "Starter · Hello!",
+       "lessons": [
+        {
+         "code": "S|S",
+         "label": "S",
+         "title": "Hello!"
+        }
+       ],
+       "canDo": "I can say hello, my name and my age"
+      },
+      {
+       "id": "1",
+       "title": "Unit 1 · What's this?",
+       "lessons": [
+        {
+         "code": "1|1·W",
+         "label": "1·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "1|1·P",
+         "label": "1·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "1|1·S",
+         "label": "1·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can name school things"
+      },
+      {
+       "id": "2",
+       "title": "Unit 2 · Playtime!",
+       "lessons": [
+        {
+         "code": "2|2·W",
+         "label": "2·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "2|2·P",
+         "label": "2·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "2|2·S",
+         "label": "2·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can name toys and ask whose toy it is"
+      },
+      {
+       "id": "3",
+       "title": "Unit 3 · This is my nose!",
+       "lessons": [
+        {
+         "code": "3|3·W",
+         "label": "3·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "3|3·P",
+         "label": "3·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "3|3·S",
+         "label": "3·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can name parts of the body"
+      },
+      {
+       "id": "FT1",
+       "title": "Fluency Time 1 + Review 1",
+       "lessons": [
+        {
+         "code": "FT1|FT1",
+         "label": "FT1",
+         "title": "Fluency Time 1 · Introductions"
+        },
+        {
+         "code": "FT1|R1",
+         "label": "R1",
+         "title": "Review 1"
+        }
+       ],
+       "canDo": "I can talk: introductions"
+      },
+      {
+       "id": "4",
+       "title": "Unit 4 · He's a hero!",
+       "lessons": [
+        {
+         "code": "4|4·W",
+         "label": "4·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "4|4·P",
+         "label": "4·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "4|4·S",
+         "label": "4·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can name jobs and say who people are"
+      },
+      {
+       "id": "5",
+       "title": "Unit 5 · Where's the ball?",
+       "lessons": [
+        {
+         "code": "5|5·W",
+         "label": "5·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "5|5·P",
+         "label": "5·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "5|5·S",
+         "label": "5·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say where things are"
+      },
+      {
+       "id": "6",
+       "title": "Unit 6 · Billy's teddy!",
+       "lessons": [
+        {
+         "code": "6|6·W",
+         "label": "6·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "6|6·P",
+         "label": "6·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "6|6·S",
+         "label": "6·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can name family members and say whose things they are"
+      },
+      {
+       "id": "FT2",
+       "title": "Fluency Time 2 + Review 2",
+       "lessons": [
+        {
+         "code": "FT2|FT2",
+         "label": "FT2",
+         "title": "Fluency Time 2 · Playing outside"
+        },
+        {
+         "code": "FT2|R2",
+         "label": "R2",
+         "title": "Review 2"
+        }
+       ],
+       "canDo": "I can talk: playing outside"
+      },
+      {
+       "id": "7",
+       "title": "Unit 7 · Are these his trousers?",
+       "lessons": [
+        {
+         "code": "7|7·W",
+         "label": "7·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "7|7·P",
+         "label": "7·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "7|7·S",
+         "label": "7·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can name clothes and say whose they are"
+      },
+      {
+       "id": "8",
+       "title": "Unit 8 · Where's Grandma?",
+       "lessons": [
+        {
+         "code": "8|8·W",
+         "label": "8·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "8|8·P",
+         "label": "8·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "8|8·S",
+         "label": "8·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can name rooms and say where people are"
+      },
+      {
+       "id": "9",
+       "title": "Unit 9 · Lunchtime!",
+       "lessons": [
+        {
+         "code": "9|9·W",
+         "label": "9·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "9|9·P",
+         "label": "9·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "9|9·S",
+         "label": "9·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say what I have got in my lunch box"
+      },
+      {
+       "id": "FT3",
+       "title": "Fluency Time 3 + Review 3",
+       "lessons": [
+        {
+         "code": "FT3|FT3",
+         "label": "FT3",
+         "title": "Fluency Time 3 · Getting dressed"
+        },
+        {
+         "code": "FT3|R3",
+         "label": "R3",
+         "title": "Review 3"
+        }
+       ],
+       "canDo": "I can talk: getting dressed"
+      },
+      {
+       "id": "10",
+       "title": "Unit 10 · A new friend!",
+       "lessons": [
+        {
+         "code": "10|10·W",
+         "label": "10·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "10|10·P",
+         "label": "10·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "10|10·S",
+         "label": "10·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can describe a friend and shapes"
+      },
+      {
+       "id": "11",
+       "title": "Unit 11 · I like monkeys!",
+       "lessons": [
+        {
+         "code": "11|11·W",
+         "label": "11·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "11|11·P",
+         "label": "11·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "11|11·S",
+         "label": "11·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say which animals I like and describe them"
+      },
+      {
+       "id": "12",
+       "title": "Unit 12 · Dinnertime!",
+       "lessons": [
+        {
+         "code": "12|12·W",
+         "label": "12·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "12|12·P",
+         "label": "12·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "12|12·S",
+         "label": "12·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say what food I like and don't like"
+      },
+      {
+       "id": "FT4",
+       "title": "Fluency Time 4 + Review 4",
+       "lessons": [
+        {
+         "code": "FT4|FT4",
+         "label": "FT4",
+         "title": "Fluency Time 4 · At the dinner table"
+        },
+        {
+         "code": "FT4|R4",
+         "label": "R4",
+         "title": "Review 4"
+        }
+       ],
+       "canDo": "I can talk: at the dinner table"
+      },
+      {
+       "id": "13",
+       "title": "Unit 13 · Tidy up!",
+       "lessons": [
+        {
+         "code": "13|13·W",
+         "label": "13·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "13|13·P",
+         "label": "13·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "13|13·S",
+         "label": "13·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can describe my bedroom and count to 20"
+      },
+      {
+       "id": "14",
+       "title": "Unit 14 · Action Boy can run!",
+       "lessons": [
+        {
+         "code": "14|14·W",
+         "label": "14·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "14|14·P",
+         "label": "14·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "14|14·S",
+         "label": "14·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say what I and others can and can't do"
+      },
+      {
+       "id": "15",
+       "title": "Unit 15 · Let's play ball!",
+       "lessons": [
+        {
+         "code": "15|15·W",
+         "label": "15·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "15|15·P",
+         "label": "15·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "15|15·S",
+         "label": "15·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can suggest what to do at the beach"
+      },
+      {
+       "id": "FT5",
+       "title": "Fluency Time 5 + Review 5",
+       "lessons": [
+        {
+         "code": "FT5|FT5",
+         "label": "FT5",
+         "title": "Fluency Time 5 · Finding things"
+        },
+        {
+         "code": "FT5|R5",
+         "label": "R5",
+         "title": "Review 5"
+        }
+       ],
+       "canDo": "I can talk: finding things"
+      }
+     ],
+     "links": {
+      "Family-and-Friends-1_Unit2_playtime.html": "2|2·W",
+      "Family-and-Friends-1_Unit1-2_playtime-reading-homework.html": "2|2·S",
+      "Family-and-Friends-1_Unit3_my-body-this-these-homework.html": "3|3·W",
+      "Family-and-Friends-1_Unit3_this-is-my-nose-fluency-time-review.html": "FT1|FT1"
+     }
+    },
+    {
+     "level": "Family and Friends 2",
+     "kind": "skills",
+     "modules": [
+      {
+       "id": "S",
+       "title": "Starter · Welcome back!",
+       "lessons": [
+        {
+         "code": "S|S",
+         "label": "S",
+         "title": "Welcome back!"
+        }
+       ],
+       "canDo": "I can describe people, family and toys"
+      },
+      {
+       "id": "1",
+       "title": "Unit 1 · Our new things",
+       "lessons": [
+        {
+         "code": "1|1·W",
+         "label": "1·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "1|1·P",
+         "label": "1·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "1|1·S",
+         "label": "1·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can name school things and use this/that/these/those"
+      },
+      {
+       "id": "2",
+       "title": "Unit 2 · They're happy now!",
+       "lessons": [
+        {
+         "code": "2|2·W",
+         "label": "2·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "2|2·P",
+         "label": "2·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "2|2·S",
+         "label": "2·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can talk about feelings"
+      },
+      {
+       "id": "3",
+       "title": "Unit 3 · I can ride a bike!",
+       "lessons": [
+        {
+         "code": "3|3·W",
+         "label": "3·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "3|3·P",
+         "label": "3·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "3|3·S",
+         "label": "3·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say what I can and can't do and where things are"
+      },
+      {
+       "id": "FT1",
+       "title": "Fluency Time 1 + Review 1",
+       "lessons": [
+        {
+         "code": "FT1|FT1",
+         "label": "FT1",
+         "title": "Fluency Time 1 · Classroom language"
+        },
+        {
+         "code": "FT1|R1",
+         "label": "R1",
+         "title": "Review 1"
+        }
+       ],
+       "canDo": "I can use classroom language"
+      },
+      {
+       "id": "4",
+       "title": "Unit 4 · Have you got a milkshake?",
+       "lessons": [
+        {
+         "code": "4|4·W",
+         "label": "4·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "4|4·P",
+         "label": "4·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "4|4·S",
+         "label": "4·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can talk about food I have got and count to 100"
+      },
+      {
+       "id": "5",
+       "title": "Unit 5 · We've got English!",
+       "lessons": [
+        {
+         "code": "5|5·W",
+         "label": "5·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "5|5·P",
+         "label": "5·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "5|5·S",
+         "label": "5·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can talk about my timetable and school rooms"
+      },
+      {
+       "id": "6",
+       "title": "Unit 6 · Let's play after school!",
+       "lessons": [
+        {
+         "code": "6|6·W",
+         "label": "6·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "6|6·P",
+         "label": "6·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "6|6·S",
+         "label": "6·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say what I do and don't do after school"
+      },
+      {
+       "id": "FT2",
+       "title": "Fluency Time 2 + Review 2",
+       "lessons": [
+        {
+         "code": "FT2|FT2",
+         "label": "FT2",
+         "title": "Fluency Time 2 · Shopping"
+        },
+        {
+         "code": "FT2|R2",
+         "label": "R2",
+         "title": "Review 2"
+        }
+       ],
+       "canDo": "I can buy things in a shop"
+      },
+      {
+       "id": "7",
+       "title": "Unit 7 · Let's buy presents!",
+       "lessons": [
+        {
+         "code": "7|7·W",
+         "label": "7·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "7|7·P",
+         "label": "7·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "7|7·S",
+         "label": "7·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say what people like and choose a present"
+      },
+      {
+       "id": "8",
+       "title": "Unit 8 · What's the time?",
+       "lessons": [
+        {
+         "code": "8|8·W",
+         "label": "8·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "8|8·P",
+         "label": "8·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "8|8·S",
+         "label": "8·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can tell the time and talk about my day"
+      },
+      {
+       "id": "9",
+       "title": "Unit 9 · Where does she work?",
+       "lessons": [
+        {
+         "code": "9|9·W",
+         "label": "9·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "9|9·P",
+         "label": "9·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "9|9·S",
+         "label": "9·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say where people work"
+      },
+      {
+       "id": "FT3",
+       "title": "Fluency Time 3 + Review 3",
+       "lessons": [
+        {
+         "code": "FT3|FT3",
+         "label": "FT3",
+         "title": "Fluency Time 3 · Making plans"
+        },
+        {
+         "code": "FT3|R3",
+         "label": "R3",
+         "title": "Review 3"
+        }
+       ],
+       "canDo": "I can make plans with a friend"
+      },
+      {
+       "id": "10",
+       "title": "Unit 10 · It's hot today!",
+       "lessons": [
+        {
+         "code": "10|10·W",
+         "label": "10·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "10|10·P",
+         "label": "10·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "10|10·S",
+         "label": "10·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can talk about the weather and what to wear"
+      },
+      {
+       "id": "11",
+       "title": "Unit 11 · What are you wearing?",
+       "lessons": [
+        {
+         "code": "11|11·W",
+         "label": "11·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "11|11·P",
+         "label": "11·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "11|11·S",
+         "label": "11·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can describe what people are wearing"
+      },
+      {
+       "id": "12",
+       "title": "Unit 12 · You're sleeping!",
+       "lessons": [
+        {
+         "code": "12|12·W",
+         "label": "12·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "12|12·P",
+         "label": "12·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "12|12·S",
+         "label": "12·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say what people are doing now"
+      },
+      {
+       "id": "FT4",
+       "title": "Fluency Time 4 + Review 4",
+       "lessons": [
+        {
+         "code": "FT4|FT4",
+         "label": "FT4",
+         "title": "Fluency Time 4 · At a party"
+        },
+        {
+         "code": "FT4|R4",
+         "label": "R4",
+         "title": "Review 4"
+        }
+       ],
+       "canDo": "I can talk at a party"
+      },
+      {
+       "id": "13",
+       "title": "Unit 13 · Look at all the animals!",
+       "lessons": [
+        {
+         "code": "13|13·W",
+         "label": "13·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "13|13·P",
+         "label": "13·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "13|13·S",
+         "label": "13·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can compare animals"
+      },
+      {
+       "id": "14",
+       "title": "Unit 14 · Look at the photos!",
+       "lessons": [
+        {
+         "code": "14|14·W",
+         "label": "14·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "14|14·P",
+         "label": "14·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "14|14·S",
+         "label": "14·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can talk about the past with was / were"
+      },
+      {
+       "id": "15",
+       "title": "Unit 15 · Well done!",
+       "lessons": [
+        {
+         "code": "15|15·W",
+         "label": "15·W",
+         "title": "Words & Grammar"
+        },
+        {
+         "code": "15|15·P",
+         "label": "15·P",
+         "title": "Phonics"
+        },
+        {
+         "code": "15|15·S",
+         "label": "15·S",
+         "title": "Skills"
+        }
+       ],
+       "canDo": "I can say what there was and use ordinal numbers"
+      },
+      {
+       "id": "FT5",
+       "title": "Fluency Time 5 + Review 5",
+       "lessons": [
+        {
+         "code": "FT5|FT5",
+         "label": "FT5",
+         "title": "Fluency Time 5 · Playing games"
+        },
+        {
+         "code": "FT5|R5",
+         "label": "R5",
+         "title": "Review 5"
+        }
+       ],
+       "canDo": "I can play a game in English"
+      }
+     ],
+     "links": {}
+    }
+   ]
+  },
+  {
+   "dir": "Spotlight",
+   "routes": [
+    {
+     "level": "Spotlight 3",
+     "kind": "spotlight-pairs",
+     "modules": [
+      {
+       "id": "0",
+       "title": "Starter · Welcome back!",
+       "lessons": [
+        {
+         "code": "0|Starter",
+         "label": "Starter",
+         "title": "Welcome back!"
+        }
+       ],
+       "canDo": "I can say hello and remember what I know from last year"
+      },
+      {
+       "id": "1",
+       "title": "Module 1 · School days!",
+       "lessons": [
+        {
+         "code": "1|Units 1–2",
+         "label": "Units 1–2",
+         "title": "School days!"
+        },
+        {
+         "code": "1|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can name school things, spell my name, talk about school subjects and give commands"
+      },
+      {
+       "id": "2",
+       "title": "Module 2 · Family moments!",
+       "lessons": [
+        {
+         "code": "2|Units 3–4",
+         "label": "Units 3–4",
+         "title": "Family moments!"
+        },
+        {
+         "code": "2|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can introduce my family"
+      },
+      {
+       "id": "3",
+       "title": "Module 3 · All the things I like!",
+       "lessons": [
+        {
+         "code": "3|Units 5–6",
+         "label": "Units 5–6",
+         "title": "All the things I like!"
+        },
+        {
+         "code": "3|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can name food and drink, say what I like and don't like and order food"
+      },
+      {
+       "id": "4",
+       "title": "Module 4 · Come in and play!",
+       "lessons": [
+        {
+         "code": "4|Units 7–8",
+         "label": "Units 7–8",
+         "title": "Come in and play!"
+        },
+        {
+         "code": "4|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can say whose things these are and name rooms and furniture"
+      },
+      {
+       "id": "5",
+       "title": "Module 5 · Furry friends!",
+       "lessons": [
+        {
+         "code": "5|Units 9–10",
+         "label": "Units 9–10",
+         "title": "Furry friends!"
+        },
+        {
+         "code": "5|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can describe animals and their bodies, say what animals can do and say how old I am"
+      },
+      {
+       "id": "6",
+       "title": "Module 6 · Home, sweet home!",
+       "lessons": [
+        {
+         "code": "6|Units 11–12",
+         "label": "Units 11–12",
+         "title": "Home, sweet home!"
+        },
+        {
+         "code": "6|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can say where things are in my home"
+      },
+      {
+       "id": "7",
+       "title": "Module 7 · A Day off!",
+       "lessons": [
+        {
+         "code": "7|Units 13–14",
+         "label": "Units 13–14",
+         "title": "A Day off!"
+        },
+        {
+         "code": "7|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can say what people are doing now and talk about my free time"
+      },
+      {
+       "id": "8",
+       "title": "Module 8 · Day by day!",
+       "lessons": [
+        {
+         "code": "8|Units 15–16",
+         "label": "Units 15–16",
+         "title": "Day by day!"
+        },
+        {
+         "code": "8|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can talk about my day and tell the time"
+      }
+     ],
+     "links": {
+      "Spotlight-3_Unit3A-3B_a-new-member-family-his-her.html": "2|Units 3–4",
+      "Spotlight-3_Unit4A-4B_a-happy-family-plurals-toy-soldier.html": "2|Units 3–4",
+      "Spotlight-3_Unit4A-4B_a-happy-family-homework.html": "2|Units 3–4"
+     }
+    },
+    {
+     "level": "Spotlight 4",
+     "kind": "spotlight-pairs",
+     "modules": [
+      {
+       "id": "0",
+       "title": "Starter · Back together!",
+       "lessons": [
+        {
+         "code": "0|Starter",
+         "label": "Starter",
+         "title": "Back together!"
+        }
+       ],
+       "canDo": "I can say hello and remember what I know from last year"
+      },
+      {
+       "id": "1",
+       "title": "Module 1 · Family & friends!",
+       "lessons": [
+        {
+         "code": "1|Units 1–2",
+         "label": "Units 1–2",
+         "title": "Family & friends!"
+        },
+        {
+         "code": "1|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can describe people and things, say where things are and what is happening now, say what I can do"
+      },
+      {
+       "id": "2",
+       "title": "Module 2 · A working day!",
+       "lessons": [
+        {
+         "code": "2|Units 3–4",
+         "label": "Units 3–4",
+         "title": "A working day!"
+        },
+        {
+         "code": "2|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can talk about places and jobs, describe my everyday life and tell the time"
+      },
+      {
+       "id": "3",
+       "title": "Module 3 · Tasty treats!",
+       "lessons": [
+        {
+         "code": "3|Units 5–6",
+         "label": "Units 5–6",
+         "title": "Tasty treats!"
+        },
+        {
+         "code": "3|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can talk about food, buy food and ask about prices"
+      },
+      {
+       "id": "4",
+       "title": "Module 4 · At the zoo!",
+       "lessons": [
+        {
+         "code": "4|Units 7–8",
+         "label": "Units 7–8",
+         "title": "At the zoo!"
+        },
+        {
+         "code": "4|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can talk about animals and what they usually do, compare animals and talk about rules"
+      },
+      {
+       "id": "5",
+       "title": "Module 5 · Where were you yesterday?",
+       "lessons": [
+        {
+         "code": "5|Units 9–10",
+         "label": "Units 9–10",
+         "title": "Where were you yesterday?"
+        },
+        {
+         "code": "5|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can say where I and other people were and describe feelings"
+      },
+      {
+       "id": "6",
+       "title": "Module 6 · Tell the tale!",
+       "lessons": [
+        {
+         "code": "6|Units 11–12",
+         "label": "Units 11–12",
+         "title": "Tell the tale!"
+        },
+        {
+         "code": "6|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can talk about the past and tell a story"
+      },
+      {
+       "id": "7",
+       "title": "Module 7 · Days to remember!",
+       "lessons": [
+        {
+         "code": "7|Units 13–14",
+         "label": "Units 13–14",
+         "title": "Days to remember!"
+        },
+        {
+         "code": "7|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can talk about past events and describe my classmates"
+      },
+      {
+       "id": "8",
+       "title": "Module 8 · Places to go!",
+       "lessons": [
+        {
+         "code": "8|Units 15–16",
+         "label": "Units 15–16",
+         "title": "Places to go!"
+        },
+        {
+         "code": "8|Now I know",
+         "label": "Now I know",
+         "title": "Повторение модуля"
+        }
+       ],
+       "canDo": "I can talk about countries and my holiday plans"
+      }
+     ],
+     "links": {
+      "Spotlight-4_Module1_baby-bears-world-trip.html": "1|Units 1–2",
+      "Spotlight-4_Module1_can-or-ing.html": "1|Units 1–2",
+      "Spotlight-4_Unit2B_happy-family-happy-sounds.html": "1|Units 1–2",
+      "Spotlight-4_Module1_now-i-know-baby-bears-first-day.html": "1|Now I know",
+      "Spotlight-4_Module1_now-i-know-notebook.html": "1|Now I know",
+      "Spotlight-4_Unit3A_places-in-town-words-notebook.html": "2|Units 3–4",
+      "Spotlight-4_Unit3A-3B_animal-hospital-jobs.html": "2|Units 3–4",
+      "Spotlight-4_Unit4A-4B_work-and-play-how-often-time-have-to.html": "2|Units 3–4"
+     }
+    },
+    {
+     "level": "Spotlight 5",
+     "kind": "spotlight5",
+     "modules": [
+      {
+       "id": "0",
+       "title": "Starter Unit",
+       "lessons": [
+        {
+         "code": "0|S",
+         "label": "S",
+         "title": "Starter Unit"
+        }
+       ],
+       "canDo": "I can introduce myself and others and name classroom objects"
+      },
+      {
+       "id": "1",
+       "title": "Module 1 · School days",
+       "lessons": [
+        {
+         "code": "1|1a",
+         "label": "1a",
+         "title": "School!"
+        },
+        {
+         "code": "1|1b",
+         "label": "1b",
+         "title": "First day!"
+        },
+        {
+         "code": "1|1c",
+         "label": "1c",
+         "title": "Favourite subjects"
+        },
+        {
+         "code": "1|1·CC",
+         "label": "1·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "1|1·PC",
+         "label": "1·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can talk about my school and introduce myself"
+      },
+      {
+       "id": "2",
+       "title": "Module 2 · That's me!",
+       "lessons": [
+        {
+         "code": "2|2a",
+         "label": "2a",
+         "title": "I'm from …"
+        },
+        {
+         "code": "2|2b",
+         "label": "2b",
+         "title": "My things"
+        },
+        {
+         "code": "2|2c",
+         "label": "2c",
+         "title": "My collection"
+        },
+        {
+         "code": "2|2·CC",
+         "label": "2·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "2|2·PC",
+         "label": "2·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can talk about where people are from and about my things"
+      },
+      {
+       "id": "3",
+       "title": "Module 3 · My home, my castle",
+       "lessons": [
+        {
+         "code": "3|3a",
+         "label": "3a",
+         "title": "At home"
+        },
+        {
+         "code": "3|3b",
+         "label": "3b",
+         "title": "Move in!"
+        },
+        {
+         "code": "3|3c",
+         "label": "3c",
+         "title": "My bedroom"
+        },
+        {
+         "code": "3|3·CC",
+         "label": "3·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "3|3·PC",
+         "label": "3·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can describe my home and say where things are"
+      },
+      {
+       "id": "4",
+       "title": "Module 4 · Family ties",
+       "lessons": [
+        {
+         "code": "4|4a",
+         "label": "4a",
+         "title": "My family!"
+        },
+        {
+         "code": "4|4b",
+         "label": "4b",
+         "title": "Who's who"
+        },
+        {
+         "code": "4|4c",
+         "label": "4c",
+         "title": "Famous people"
+        },
+        {
+         "code": "4|4·CC",
+         "label": "4·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "4|4·PC",
+         "label": "4·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can describe my family and other people"
+      },
+      {
+       "id": "5",
+       "title": "Module 5 · World animals",
+       "lessons": [
+        {
+         "code": "5|5a",
+         "label": "5a",
+         "title": "Amazing creatures"
+        },
+        {
+         "code": "5|5b",
+         "label": "5b",
+         "title": "At the zoo"
+        },
+        {
+         "code": "5|5c",
+         "label": "5c",
+         "title": "My pet"
+        },
+        {
+         "code": "5|5·CC",
+         "label": "5·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "5|5·PC",
+         "label": "5·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can talk about animals and my pet"
+      },
+      {
+       "id": "6",
+       "title": "Module 6 · Round the clock",
+       "lessons": [
+        {
+         "code": "6|6a",
+         "label": "6a",
+         "title": "Wake up!"
+        },
+        {
+         "code": "6|6b",
+         "label": "6b",
+         "title": "At work"
+        },
+        {
+         "code": "6|6c",
+         "label": "6c",
+         "title": "Weekends"
+        },
+        {
+         "code": "6|6·CC",
+         "label": "6·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "6|6·PC",
+         "label": "6·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can talk about my day, jobs and what people are doing now"
+      },
+      {
+       "id": "7",
+       "title": "Module 7 · In all weathers",
+       "lessons": [
+        {
+         "code": "7|7a",
+         "label": "7a",
+         "title": "Year after year"
+        },
+        {
+         "code": "7|7b",
+         "label": "7b",
+         "title": "Dress right"
+        },
+        {
+         "code": "7|7c",
+         "label": "7c",
+         "title": "It's fun"
+        },
+        {
+         "code": "7|7·CC",
+         "label": "7·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "7|7·PC",
+         "label": "7·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can talk about the weather and clothes"
+      },
+      {
+       "id": "8",
+       "title": "Module 8 · Special days",
+       "lessons": [
+        {
+         "code": "8|8a",
+         "label": "8a",
+         "title": "Celebrations"
+        },
+        {
+         "code": "8|8b",
+         "label": "8b",
+         "title": "Master chef"
+        },
+        {
+         "code": "8|8c",
+         "label": "8c",
+         "title": "It's my birthday!"
+        },
+        {
+         "code": "8|8·CC",
+         "label": "8·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "8|8·PC",
+         "label": "8·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can talk about celebrations, food and party plans"
+      },
+      {
+       "id": "9",
+       "title": "Module 9 · Modern living",
+       "lessons": [
+        {
+         "code": "9|9a",
+         "label": "9a",
+         "title": "Going shopping"
+        },
+        {
+         "code": "9|9b",
+         "label": "9b",
+         "title": "It was great!"
+        },
+        {
+         "code": "9|9c",
+         "label": "9c",
+         "title": "Don't miss it!"
+        },
+        {
+         "code": "9|9·CC",
+         "label": "9·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "9|9·PC",
+         "label": "9·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can talk about shops, last weekend and films"
+      },
+      {
+       "id": "10",
+       "title": "Module 10 · Holidays",
+       "lessons": [
+        {
+         "code": "10|10a",
+         "label": "10a",
+         "title": "Travel & leisure"
+        },
+        {
+         "code": "10|10b",
+         "label": "10b",
+         "title": "Summer fun"
+        },
+        {
+         "code": "10|10c",
+         "label": "10c",
+         "title": "Just a note"
+        },
+        {
+         "code": "10|10·CC",
+         "label": "10·CC",
+         "title": "Culture Corner · English in Use · Extensive reading"
+        },
+        {
+         "code": "10|10·PC",
+         "label": "10·PC",
+         "title": "Progress Check"
+        }
+       ],
+       "canDo": "I can talk about holidays and plans and accept or refuse invitations"
+      }
+     ],
+     "links": {
+      "Spotlight-5_Unit1B_first-day.html": "1|1b",
+      "Spotlight-5_Unit1B_lazy-words.html": "1|1b",
+      "Spotlight-5_Unit1C-1D_favourite-subjects-schools-in-england.html": "1|1c",
+      "Spotlight-5_Unit1D_schools-in-england-presentation.html": "1|1·CC",
+      "Spotlight-5_Unit2A_im-from-countries-nationalities-have-got.html": "2|2a",
+      "Spotlight-5_Unit2A_have-got-grammar-trainer.html": "2|2a",
+      "Spotlight-5_Unit2C-2D_my-collection-uk-souvenirs-english-in-use.html": "2|2·CC",
+      "Spotlight-5_Unit3A_at-home-rooms-ordinal-numbers.html": "3|3a"
+     }
+    }
+   ]
+  }
+ ]
 }

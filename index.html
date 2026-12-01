@@ -210,7 +210,8 @@ function parse(paths) {
     if (HIDE.indexOf(p) > -1) return null;
     var fx = FIX[p] || {};
     var dir = fx.dir || parts[0] || guessBook(file), bk = BOOKS.filter(function (x) { return x.dir === dir; })[0];
-    var level = fx.level || (bk && bk.modules && bk.defLevel) || parts[1] || (parts.length ? "" : (bk && (bk.kids || bk.num) ? guessKidsLevel(file, bk) : guessLevel(file))) || (bk && bk.defLevel) || "", tf = (parts[2] || "").toLowerCase();
+    var linkedRoute = bk && (bk.routes || []).filter(function(r){ return r.links && Object.prototype.hasOwnProperty.call(r.links,p); });
+    var level = fx.level || (linkedRoute && linkedRoute.length === 1 && linkedRoute[0].level) || (bk && bk.modules && bk.defLevel) || parts[1] || (parts.length ? "" : (bk && (bk.kids || bk.num) ? guessKidsLevel(file, bk) : guessLevel(file))) || (bk && bk.defLevel) || "", tf = (parts[2] || "").toLowerCase();
     var type = fx.type || TYPES[tf] || (parts[2] ? parts[2] : (/homework|\bhw\b/i.test(file) ? "homework" : "lessons"));
     var unit = fx.unit && typeof fx.unit.k === "number" && typeof fx.unit.label === "string" ? {k:fx.unit.k,label:fx.unit.label} : unitOf(file), tags = topicsOf(file, fx);
     if (unit.k === 999 && tags.length) { var main = tags.filter(function (t) { return t[0] !== "g"; })[0] || tags[0]; unit = { k: 500, label: main[1] }; }
@@ -352,26 +353,70 @@ function courseCode(d) {
   m = d.file.match(/(?:^|[^a-z0-9])review[-_ ]?(\d+)(?=[^a-z0-9]|$)/i);
   return m ? "R" + m[1] : "";
 }
-function courseRoute(b, items, w) {
+function textbookCode(d, r) {
+  var fx = FIX[d.path] || {}, n = d.file, m;
+  var all = r.modules.reduce(function(a,u){return a.concat(u.lessons);},[]);
+  function norm(v){return String(v).toUpperCase().replace(/·/g,".");}
+  function unique(label, unit) { var found = all.filter(function(l){return norm(l.label) === norm(label) && (unit == null || l.code.split("|")[0] === String(unit));}); return found.length === 1 ? found[0].code : ""; }
+  if (fx.routeLesson) { var explicit = String(fx.routeLesson); return all.some(function(l){return l.code===explicit;}) ? explicit : unique(explicit); }
+  if (r.links && Object.prototype.hasOwnProperty.call(r.links,d.path)) return r.links[d.path];
+  // Unambiguous filenames only; other material remains visible below the route.
+  m = n.match(/(?:^|[_-])Route[-_]([0-9A-Za-z.]+)(?=[_-]|\.html)/i); if(m) return unique(m[1]);
+  if(r.kind==="speakout"){
+    m=n.match(/(?:^|[^a-z0-9])(?:unit[-_ ]?|lesson[-_ ]?)?(\d{1,2}[a-d])(?=[^a-z0-9]|$)/i);
+    return m?unique(m[1]):"";
+  }
+  if(r.kind==="numbered"){
+    m=n.match(/(?:^|[^a-z0-9])unit[-_ ]?(\d{1,2})[._-](\d{1,2})(?=[^a-z0-9]|$)/i);
+    if(m) return unique(m[1]+"."+m[2]);
+    m=n.match(/(?:^|[^a-z0-9])writing[-_ ]?(\d{1,2})(?=[^a-z0-9]|$)/i);
+    if(m && d.dir==="Metro") return unique(m[1]+".6");
+    m=n.match(/review[-_ ]?([a-d])(?=[^a-z0-9]|$)/i); if(m) return unique("R"+m[1]);
+    return "";
+  }
+  if(r.kind==="skills"){
+    m=n.match(/(?:^|[^a-z0-9])unit[-_ ]?(\d{1,2})[-_.·](G[123]?|V|R|L|S|W|P)(?=[^a-z0-9]|$)/i);
+    if(m) return unique(m[1]+"·"+m[2]);
+    if(d.dir==="Family and Friends" && /(?:^|[^a-z0-9])starter(?=[^a-z0-9]|$)/i.test(n)) return unique("S");
+    return "";
+  }
+  if(r.kind==="spotlight-pairs"){
+    m=n.match(/module[-_ ]?(\d{1,2})(?=[^a-z0-9]|$)/i);
+    if(m && /now[-_ ]i[-_ ]know/i.test(n)) return unique("Now I know",m[1]);
+    m=n.match(/unit[-_ ]?(\d{1,2})[ab]?(?=[^a-z0-9]|$)/i);
+    if(m){var u=+m[1],mod=Math.ceil(u/2);return unique("Units "+(mod*2-1)+"–"+(mod*2),mod);}
+    if(/(?:^|[^a-z0-9])starter(?=[^a-z0-9]|$)/i.test(n))return unique("Starter");
+    return "";
+  }
+  if(r.kind==="spotlight5"){
+    m=n.match(/(?:unit|module)[-_ ]?(\d{1,2})([abc])(?=[^a-z0-9]|$)/i); if(m) return unique(m[1]+m[2]);
+    m=n.match(/(?:unit|module)[-_ ]?(\d{1,2})d(?=[^a-z0-9]|$)/i); if(m) return unique(m[1]+"·CC");
+    m=n.match(/module[-_ ]?(\d{1,2})(?=[^a-z0-9]|$)/i); if(m&&/progress[-_ ]check/i.test(n)) return unique(m[1]+"·PC");
+    if(/(?:^|[^a-z0-9])starter(?=[^a-z0-9]|$)/i.test(n))return unique("S");
+  }
+  return "";
+}
+function courseRoute(b, items, w, route) {
+  var codeOf = route ? function(d){return textbookCode(d,route);} : courseCode;
   var used = [], total = b.modules.reduce(function(n,m){return n + m.lessons.length;},0);
-  var ready = b.modules.reduce(function(n,m){return n + m.lessons.filter(function(l){return items.some(function(d){return courseCode(d) === l.code && d.type === "lessons";});}).length;},0);
+  var ready = b.modules.reduce(function(n,m){return n + m.lessons.filter(function(l){return items.some(function(d){return codeOf(d) === l.code && d.type === "lessons";});}).length;},0);
   w.append(el("p","secsub", ready + " / " + total + " lessons available · Уроки по маршруту"));
   b.modules.forEach(function(m){
     var details = el("details","level course-module"), summary = el("summary",null,m.title);
-    var count = m.lessons.filter(function(l){return items.some(function(d){return courseCode(d) === l.code && d.type === "lessons";});}).length;
+    var count = m.lessons.filter(function(l){return items.some(function(d){return codeOf(d) === l.code && d.type === "lessons";});}).length;
     summary.append(el("span","cnt",count + " / " + m.lessons.length));
     details.append(summary);
-    if (count || items.some(function(d){return m.lessons.some(function(l){return courseCode(d) === l.code;});})) details.open = true;
+    if (count || items.some(function(d){return m.lessons.some(function(l){return codeOf(d) === l.code;});})) details.open = true;
     if (m.canDo) details.append(el("p","course-cando",m.canDo));
     var pairs = el("div","pairs"), hd = el("div","phead");
     hd.append(el("span","l","Lesson · Урок"),el("span","x",""),el("span","h","Homework · Домашка")); pairs.append(hd);
     m.lessons.forEach(function(l){
-      var found = items.filter(function(d){return courseCode(d) === l.code && (d.type === "lessons" || d.type === "homework");});
+      var found = items.filter(function(d){return codeOf(d) === l.code && (d.type === "lessons" || d.type === "homework");});
       var lessons = found.filter(function(d){return d.type === "lessons";}), homework = found.filter(function(d){return d.type === "homework";});
       found.forEach(function(d){used.push(d.path);});
       var row = el("div","pair" + (lessons.length && homework.length ? "" : " solo")), left = el("div","side"), right = el("div","side");
       if(lessons.length) lessons.forEach(function(d){left.append(item(d));});
-      else { var planned = el("div","planned",l.code + " " + l.title); planned.append(el("span","soon",LOADED ? "Coming soon · Скоро" : FAILED ? "Not loaded · Не загружено" : "Loading…")); left.append(planned); }
+      else { var planned = el("div","planned",(l.label || l.code) + " " + l.title); planned.append(el("span","soon",LOADED ? "Coming soon · Скоро" : FAILED ? "Not loaded · Не загружено" : "Loading…")); left.append(planned); }
       if(homework.length) homework.forEach(function(d){right.append(item(d));});
       else right.append(el("div","none","—"));
       row.append(left,el("div","link"),right); pairs.append(row);
@@ -387,8 +432,8 @@ function viewBook(b, onlyLevel) {
   var head = el("div", "chead"); head.append(el("h1", null, b.name), el("span", "sub", b.sub || "")); w.append(back, head);
   var items = DATA.filter(function (d) { return d.dir === b.dir; });
   if (Array.isArray(b.modules) && b.modules.length) { courseRoute(b, items, w); app.append(w); window.scrollTo(0, 0); return; }
-  if (!items.length) { w.append(el("div", "empty", LOADED ? "Coming soon · Скоро здесь появятся уроки и домашние задания." : "Loading… · Загружаю…")); app.append(w); return; }
-  var levels = uniq(items.map(function (d) { return d.level; })).sort(function (a, c) { return lvRank(a) - lvRank(c) || a.localeCompare(c); });
+  if (!items.length && !(b.routes && b.routes.length)) { w.append(el("div", "empty", LOADED ? "Coming soon · Скоро здесь появятся уроки и домашние задания." : "Loading… · Загружаю…")); app.append(w); return; }
+  var levels = uniq(items.map(function (d) { return d.level; }).concat((b.routes || []).map(function(r){return r.level;}))).sort(function (a, c) { return lvRank(a) - lvRank(c) || a.localeCompare(c); });
   if (levels.length > 1) {
     var tabs = el("div", "tabs");
     [["", "All levels"]].concat(levels.map(function (l) { return [l, l || "Other"]; })).forEach(function (t) {
@@ -399,6 +444,8 @@ function viewBook(b, onlyLevel) {
   levels.filter(function (l) { return !onlyLevel || l === onlyLevel; }).forEach(function (l) {
     var box = el("section", "level"); box.append(el("h2", null, l || "All levels"));
     var li = items.filter(function (d) { return d.level === l; }), types = uniq(li.map(function (d) { return d.type; }));
+    var route = (b.routes || []).filter(function(r){return r.level===l;})[0];
+    if (route) { w.append(box); courseRoute({modules:route.modules},li,w,route); return; }
     types.sort(function (a, c) { var o = { lessons: 0, homework: 1 }; return (a in o ? o[a] : 2) - (c in o ? o[c] : 2) || a.localeCompare(c); });
     if (types.indexOf("lessons") > -1 && types.indexOf("homework") > -1) { box.append(pairList(li)); var rest = types.filter(function (t) { return t !== "lessons" && t !== "homework"; }); types = rest; if (!rest.length) { w.append(box); return; } }
     var cols = el("div", "cols");
