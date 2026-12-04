@@ -1,26 +1,35 @@
-name: Temporary large HTML transfer test
+name: Assemble verified lesson on temporary result branch
 on:
   push:
     branches: [ue-transfer-test-20261204]
+    paths: ['.ue-transfer-test/lesson-*', '.github/workflows/ue-transfer-test.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
-  verify:
+  assemble:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify byte-preserving assembly
+        with:
+          fetch-depth: 0
+      - name: Verify and assemble exact HTML
         shell: bash
         run: |
-          python3 - <<'PY'
-          import hashlib
-          from pathlib import Path
-          one=Path(".ue-transfer-test/part-one").read_bytes()
-          two=Path(".ue-transfer-test/part-two").read_bytes()
-          assert len(one)==1000000 and len(two)==2000000
-          data=two+two+one
-          for count,expected in [(1,"6bcf28be4646b2318a3860c2fd68ae7908d9e7d802aad88af64f583c88abe41d"),(2,"3adbfee397b47a15fd2fa53c966d51327bb8228647b6c18e256037e9317fe766"),(4,"455fcd1394093e1cd8997344f80eedb17674056d6a548c1de521faaed69ac698")]:
-              assembled=data*count
-              assert hashlib.sha256(assembled).hexdigest()==expected
-              print(f"Verified {len(assembled)} bytes, SHA-256 {expected}")
-          PY
+          set -euo pipefail
+          target=Speakout-A2plus_Unit2C_how-can-i-help_unlocking-english.html
+          base=af0e538d60bdb696f4b308145ff88717126be2d2
+          cat .ue-transfer-test/lesson-0{0,1,2,3,4,5,6,7} > "$RUNNER_TEMP/$target"
+          test "$(wc -c < "$RUNNER_TEMP/$target")" -eq 8054569
+          echo "d21f23adc0dd5e0bcb3371c1537c6fae8f08bda380a78a41045c935be538b241  $RUNNER_TEMP/$target" | sha256sum -c -
+          test "$(git hash-object "$RUNNER_TEMP/$target")" = 99e05daf1ac6bd3953db0db0c058c68776ddd47e
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$base"
+          git checkout --detach "$base"
+          test ! -e "$target"
+          cp "$RUNNER_TEMP/$target" "$target"
+          git add -- "$target"
+          test "$(git diff --cached --name-only)" = "$target"
+          test "$(git rev-parse ":$target")" = 99e05daf1ac6bd3953db0db0c058c68776ddd47e
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Add verified Speakout A2+ Unit 2C lesson"
+          git push origin HEAD:refs/heads/ue-transfer-result-20261204
+          git rev-parse HEAD
