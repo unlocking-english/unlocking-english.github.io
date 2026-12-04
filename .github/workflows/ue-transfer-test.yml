@@ -1,0 +1,26 @@
+name: Temporary large HTML transfer test
+on:
+  push:
+    branches: [ue-transfer-test-20261204]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify byte-preserving assembly
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          from pathlib import Path
+          one=Path(".ue-transfer-test/part-one").read_bytes()
+          two=Path(".ue-transfer-test/part-two").read_bytes()
+          assert len(one)==1000000 and len(two)==2000000
+          data=two+two+one
+          for count,expected in [(1,"6bcf28be4646b2318a3860c2fd68ae7908d9e7d802aad88af64f583c88abe41d"),(2,"3adbfee397b47a15fd2fa53c966d51327bb8228647b6c18e256037e9317fe766"),(4,"455fcd1394093e1cd8997344f80eedb17674056d6a548c1de521faaed69ac698")]:
+              assembled=data*count
+              assert hashlib.sha256(assembled).hexdigest()==expected
+              print(f"Verified {len(assembled)} bytes, SHA-256 {expected}")
+          PY
