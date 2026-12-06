@@ -15,7 +15,7 @@ jobs:
           python - <<'PY'
           import urllib.request, pathlib, io
           from PIL import Image
-          ids=[13870720,6218720,1672337,6315163,19536401,29493523,7953751,19587866,5853911,9665338,14821867,3298041]
+          ids=[11705902,13464195,5727753,6273487,35412876,10729284,6072441,19308209,34931080,7222031,6285772,35098524,6045066,6305608,15380959,34804414,10068656]
           for i in ids:
               url=f'https://images.pexels.com/photos/{i}/pexels-photo-{i}.jpeg?auto=compress&cs=tinysrgb&w=720'
               req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
@@ -25,10 +25,10 @@ jobs:
               im.thumbnail((650,650))
               im.save(pathlib.Path('photos')/f'{i}.jpg',quality=79,optimize=True)
               print(i,im.size)
-          assert len(list(pathlib.Path('photos').glob('*.jpg')))==12
+          assert len(list(pathlib.Path('photos').glob('*.jpg')))==17
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: winter-approved-photos
+          name: winter-new-comparison-photos
           path: photos/*.jpg
           retention-days: 1
