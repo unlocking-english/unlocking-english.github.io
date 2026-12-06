@@ -1,0 +1,35 @@
+name: Retrieve winter stock photographs
+on:
+  push:
+    branches: [ue-winter-visuals-20261206-03]
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download public images
+        run: |
+          mkdir -p photos
+          python -m pip install Pillow
+          python - <<'PY'
+          import urllib.request, pathlib, io
+          from PIL import Image
+          from concurrent.futures import ThreadPoolExecutor
+          ids=[11705902,13464195,5727753,6273487,41259923,10729284,6072441,19308209,34931080,7222031,6285772,35098524,6045066,6305608,15380959,35412876,34804414,10068656,9665338,1672337,29493523,19587866,3298041,19536401,7953751,14821867]
+          def download(i):
+              url=f'https://images.pexels.com/photos/{i}/pexels-photo-{i}.jpeg?auto=compress&cs=tinysrgb&w=1000'
+              req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
+              with urllib.request.urlopen(req,timeout=40) as response:
+                  data=response.read(15000000)
+              im=Image.open(io.BytesIO(data)).convert('RGB')
+              im.thumbnail((950,950))
+              im.save(pathlib.Path('photos')/f'{i}.jpg',quality=82,optimize=True)
+              print(i,im.size)
+          with ThreadPoolExecutor(max_workers=6) as e: list(e.map(download,ids))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: winter-new-photographs
+          path: photos/*.jpg
+          retention-days: 1
