@@ -1727,7 +1727,7 @@ function streetChatterAppendices(){
     const fb=h('span',{class:'fbm','aria-live':'polite'});
     const check=h('button',{class:'btn ghost small',type:'button',onclick:()=>{
       if(fields.some(x=>!x.value.trim())){fb.className='fbm';fb.textContent='Complete all gaps first.';return;}
-      let hits=0;fields.forEach((f,i)=>{const ok=keys[i].some(a=>normEn(a)===normEn(f.value));f.classList.toggle('ok',ok);f.classList.toggle('no',!ok);f.style.borderColor=ok?'var(--correct)':'var(--wrong)';f.style.background=ok?'var(--correct-tint)':'var(--wrong-tint)';if(ok)hits++;});
+      let hits=0;fields.forEach((f,i)=>{const normalizeAppendix = v => normEn(v).replace(/[-\u2010\u2011\u2013]/g, ' ').replace(/\s+/g, ' ').trim(); const ok=keys[i].some(a=>normalizeAppendix(a)===normalizeAppendix(f.value));f.classList.toggle('ok',ok);f.classList.toggle('no',!ok);f.style.borderColor=ok?'var(--correct)':'var(--wrong)';f.style.background=ok?'var(--correct-tint)':'var(--wrong-tint)';if(ok)hits++;});
       const ok=hits===fields.length;fb.className='fbm '+(ok?'ok':'no');fb.textContent=ok?'✓ Correct!':hits+' / '+fields.length+' match the suggested answer. Try again or compare with the model.';if(ok)soundOk();else soundNo();
     }},'Check');
     return h('div',{class:'row-actions'},check,fb);
