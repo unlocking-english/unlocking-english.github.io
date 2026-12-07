@@ -849,8 +849,8 @@ textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px
 #lesson .key:nth-of-type(5n+5){--uv-tint:var(--uv-rose);--uv-accent:#a85c78}
 #lesson .key-head{background:linear-gradient(120deg,var(--uv-tint),var(--paper,#fff) 85%);border:1px solid var(--uv-accent);border-left:6px solid var(--uv-accent);border-radius:20px;padding:16px 18px;box-shadow:0 4px 12px #31202a0b}
 #lesson .key-head .sticker{display:grid;place-items:center;flex-shrink:0}
-#lesson .key-head[data-uv-icon] .sticker svg{display:none}
-#lesson .key-head[data-uv-icon] .sticker::before{content:attr(data-uv-icon);font-size:clamp(30px,4.5vw,49px);line-height:1.15;font-family:system-ui,"Apple Color Emoji","Segoe UI Emoji",sans-serif}
+
+
 #lesson .stage{background:linear-gradient(95deg,var(--uv-tint,var(--uv-blue)),#ffffffb8);border-left:5px solid var(--uv-accent,#517da6);padding:12px 14px;border-radius:13px;margin-top:14px}
 #lesson .stage .sn{background:var(--uv-accent,#517da6)}
 #lesson .stage[data-uv-icon] b::before{content:attr(data-uv-icon) " ";font-size:1.3em;font-family:system-ui,"Apple Color Emoji","Segoe UI Emoji",sans-serif}
@@ -901,7 +901,7 @@ textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px
 
 /* Kids-style emoji rendering; semantic key art. */
 :root {--f-emoji:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;}
-.uev-emoji,.emo,.ic,#lesson .stage[data-uv-icon] b::before,#lesson .key-head[data-uv-icon] .sticker::before,#lesson .subhead[data-uv-icon]::before,.winter-room,.winter-fallback {font-family:var(--f-emoji)!important;font-weight:400}
+.uev-emoji,.emo,.ic,#lesson .stage[data-uv-icon] b::before,#lesson .subhead[data-uv-icon]::before,.winter-room,.winter-fallback {font-family:var(--f-emoji)!important;font-weight:400}
 #lesson .key-head.ue-key-art .sticker{overflow:hidden;background:transparent;border:0;box-shadow:none;position:relative}
 #lesson .key-head.ue-key-art .sticker::before,#lesson .key-head.ue-key-art .sticker::after{content:none!important;display:none!important}
 #lesson .key-head.ue-key-art .sticker img.ue-key-art-img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block!important}
@@ -1159,11 +1159,18 @@ function refresh() {
 }
 
 /* ---------- layout ---------- */
+/* Key art: resolve to a real, built-in SVG before rendering; never emit an empty sticker. */
+function keyArtName(k) {
+  if (typeof k.art === "string" && Object.prototype.hasOwnProperty.call(ART, k.art) && ART[k.art].trim()) return k.art;
+  const label = String(k.tag || "") + " " + String(k.title || "");
+  const rules = [[/listen|audio|pronunciation/i,"sound"],[/read|story|article/i,"book"],[/grammar|vocab|word|lexis|form|rule/i,"blocks"],[/speak|talk|role|discuss/i,"bubbles"],[/warm|start|lead.in/i,"heart"],[/write|review|practice|home/i,"star"]];
+  return (rules.find(([r]) => r.test(label)) || [null,"star"])[1];
+}
 function section(k, i) {
   if (i) $("#lesson").append(h("div", { class: "divider", "aria-hidden": "true", html: art("star") }));
   const s = h("section", { class: "key", id: k.id },
     h("div", { class: "key-head" },
-      h("div", { class: "left" }, h("span", { class: "sticker", html: art(k.art) }),
+      h("div", { class: "left" }, h("span", { class: "sticker", html: art(keyArtName(k)) }),
         h("div", { class: "txt" }, h("span", { class: "pill keytag" }, k.tag), h("h2", { class: "section-title", html: k.title }), ruLine(k.ru))),
       h("span", { class: "count", id: "count-" + k.id })));
   $("#lesson").append(s);
@@ -1741,23 +1748,32 @@ function decorate(){
  document.querySelectorAll("#lesson .key-head").forEach(head=>{
    const circle=head.querySelector(".sticker");
    if(!circle||head.classList.contains("winter-key-illustrated")||head.classList.contains("ue-key-art"))return;
-   const category=kind(head.querySelector(".section-title")?.textContent);
+   const category=kind((head.querySelector(".keytag")?.textContent||"")+" "+(head.querySelector(".section-title")?.textContent||""));
    if(!category)return;
    const image=document.createElement("img"); image.src=pictures[category]; image.alt="";image.setAttribute("aria-hidden","true");
-   image.className="ue-key-art-img";circle.replaceChildren(image);head.classList.add("ue-key-art");
+   image.className="ue-key-art-img";
+   const apply=()=>{if(image.naturalWidth>0){circle.replaceChildren(image);head.classList.add("ue-key-art");}};
+   if(image.complete)apply();else image.addEventListener("load",apply,{once:true});
  });
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",decorate,{once:true});else decorate();
 })();
 
-/* VLS 1.3: key-thumbnail fallback, leaves native or approved art untouched. */
+/* Key-thumbnail guard: a real DOM icon, never a parent-dependent CSS pseudo-element. */
 (function(){
   function fill(){document.querySelectorAll('#lesson .key-head').forEach(head=>{
-    const circle=head.querySelector('.sticker');if(!circle||circle.querySelector('img, svg *')||circle.textContent.trim()||head.dataset.uvIcon)return;
-    const label=head.textContent.toLowerCase();
-    const rules=[[/listen|audio/,'🎧'],[/grammar|form|rule/,'📐'],[/read|story/,'📖'],[/vocab|word|lexis/,'🧩'],[/speak|talk|role|discuss/,'💬'],[/write/,'✍️'],[/review|exit/,'🌟']];
-    const symbol=rules.find(([re])=>re.test(label))?.[1]||'🔑';
-    const icon=document.createElement('span');icon.className='uev-key-fallback';icon.setAttribute('aria-hidden','true');icon.textContent=symbol;circle.append(icon);
+    const circle=head.querySelector('.sticker'); if(!circle)return;
+    const fallback=()=>{
+      const label=head.textContent.toLowerCase();
+      const rules=[[/listen|audio|pronunciation/,'🎧'],[/read|story|article/,'📖'],[/grammar|form|rule/,'📐'],[/vocab|word|lexis/,'🧩'],[/speak|talk|role|discuss/,'💬'],[/airport|travel/,'✈️'],[/write/,'✍️'],[/review|exit/,'🌟']];
+      const symbol=rules.find(([re])=>re.test(label))?.[1]||'🔑';
+      const icon=document.createElement('span');icon.className='uev-key-fallback';icon.setAttribute('aria-hidden','true');icon.textContent=symbol;
+      head.classList.remove('ue-key-art');circle.replaceChildren(icon);
+    };
+    const image=circle.querySelector('img');
+    if(image){if(image.complete && !image.naturalWidth)fallback();else if(!image.complete)image.addEventListener('error',fallback,{once:true});return;}
+    if(circle.querySelector('svg path,svg circle,svg rect,svg polygon,svg line,svg polyline,svg ellipse,svg text,svg use')||circle.textContent.trim())return;
+    fallback();
   });}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fill,{once:true});else fill();
 })();
