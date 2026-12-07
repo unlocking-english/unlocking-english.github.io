@@ -1,15 +1,69 @@
 {
  "fix": {
-  "Topics-Adults_Theme_winter-decorations_unlocking-english.html": {"dir":"Topics","level":"A2–A2+","topic":"Winter Decorations","type":"lessons","title":"Winter Decorations"},
-  "Topics-Adults_Theme_winter-decorations-homework_unlocking-english.html": {"dir":"Topics","level":"A2–A2+","topic":"Winter Decorations","type":"homework","title":"Winter Decorations · My Dream Winter Home · Homework"},
-  "Speakout-SpeakoutA2plusplus_Review1_my-life-these-days_unlocking-english.html": {"dir":"Speakout","level":"A2+","type":"lessons","title":"Review 1 · My life, these days"},
-  "Speakout-SpeakoutA2plusplus_Review1_my-life-these-days-homework_unlocking-english.html": {"dir":"Speakout","level":"A2+","type":"homework","title":"Review 1 · My life, these days · Homework"},
-  "Get-Involved-B1_Unit3_mind-what-you-eat_unlocking-english.html": {"dir":"Get Involved","level":"B1","type":"lesson","title":"Unit 3 · Mind what you eat!","routeLesson":"3|3·R"},
-  "Get-Involved-B1_Unit3_mind-what-you-eat-homework_unlocking-english.html": {"dir":"Get Involved","level":"B1","type":"homework","title":"Unit 3 · Are pets good for your health? · Homework","routeLesson":"3|3·R"},
-  "Spotlight-5_Unit3C-3D_my-bedroom-english-house.html": {"dir":"Spotlight","level":"Spotlight 5","type":"lessons","title":"My bedroom · Part 1"},
-  "Spotlight-5_Unit3C-3D_my-bedroom-english-house_part2.html": {"dir":"Spotlight","level":"Spotlight 5","type":"lessons","title":"An English house · Part 2"},
-  "Spotlight-5_Unit3C-3D_my-bedroom-english-house-homework-1.html": {"dir":"Spotlight","level":"Spotlight 5","type":"homework","title":"My bedroom · Homework 1"},
-  "Spotlight-5_Unit3C-3D_my-bedroom-english-house-homework-2.html": {"dir":"Spotlight","level":"Spotlight 5","type":"homework","title":"An English house · Homework 2"},
+  "Topics-Adults_Theme_winter-decorations_unlocking-english.html": {
+   "dir": "Topics",
+   "level": "A2–A2+",
+   "topic": "Winter Decorations",
+   "type": "lessons",
+   "title": "Winter Decorations"
+  },
+  "Topics-Adults_Theme_winter-decorations-homework_unlocking-english.html": {
+   "dir": "Topics",
+   "level": "A2–A2+",
+   "topic": "Winter Decorations",
+   "type": "homework",
+   "title": "Winter Decorations · My Dream Winter Home · Homework"
+  },
+  "Speakout-SpeakoutA2plusplus_Review1_my-life-these-days_unlocking-english.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "lessons",
+   "title": "Review 1 · My life, these days"
+  },
+  "Speakout-SpeakoutA2plusplus_Review1_my-life-these-days-homework_unlocking-english.html": {
+   "dir": "Speakout",
+   "level": "A2+",
+   "type": "homework",
+   "title": "Review 1 · My life, these days · Homework"
+  },
+  "Get-Involved-B1_Unit3_mind-what-you-eat_unlocking-english.html": {
+   "dir": "Get Involved",
+   "level": "B1",
+   "type": "lessons",
+   "title": "Unit 3 · Mind what you eat!",
+   "routeLesson": "3|3·R"
+  },
+  "Get-Involved-B1_Unit3_mind-what-you-eat-homework_unlocking-english.html": {
+   "dir": "Get Involved",
+   "level": "B1",
+   "type": "homework",
+   "title": "Unit 3 · Are pets good for your health? · Homework",
+   "routeLesson": "3|3·R"
+  },
+  "Spotlight-5_Unit3C-3D_my-bedroom-english-house.html": {
+   "dir": "Spotlight",
+   "level": "Spotlight 5",
+   "type": "lessons",
+   "title": "My bedroom · Part 1"
+  },
+  "Spotlight-5_Unit3C-3D_my-bedroom-english-house_part2.html": {
+   "dir": "Spotlight",
+   "level": "Spotlight 5",
+   "type": "lessons",
+   "title": "An English house · Part 2"
+  },
+  "Spotlight-5_Unit3C-3D_my-bedroom-english-house-homework-1.html": {
+   "dir": "Spotlight",
+   "level": "Spotlight 5",
+   "type": "homework",
+   "title": "My bedroom · Homework 1"
+  },
+  "Spotlight-5_Unit3C-3D_my-bedroom-english-house-homework-2.html": {
+   "dir": "Spotlight",
+   "level": "Spotlight 5",
+   "type": "homework",
+   "title": "An English house · Homework 2"
+  },
   "English-File-A2_Unit5_PE3-the-real-london-homework_unlocking-english.html": {
    "dir": "English File",
    "level": "A2",
@@ -311,7 +365,13 @@
   "Topics-Kids_sound-detective-letters-and-sounds-1.html": {
    "topic": "Phonics"
   },
-  "Get-Involved-B1_Unit3_look-after-yourself-homework_unlocking-english.html": {"dir":"Get Involved","level":"B1","type":"homework","title":"Unit 3 · Look after yourself · Homework","routeLesson":"3|3·V"},
+  "Get-Involved-B1_Unit3_look-after-yourself-homework_unlocking-english.html": {
+   "dir": "Get Involved",
+   "level": "B1",
+   "type": "homework",
+   "title": "Unit 3 · Look after yourself · Homework",
+   "routeLesson": "3|3·V"
+  },
   "Get-Involved-B1_Unit3_look-after-yourself_unlocking-english.html": {
    "dir": "Get Involved",
    "level": "B1",
@@ -344,6 +404,27 @@
    "type": "homework",
    "title": "English for Travel · 2.2 Airport homework · Part 1",
    "courseLesson": "2.2"
+  },
+  "Spotlight-5_Unit7A_funny-animals.html": {
+   "dir": "Spotlight",
+   "level": "Spotlight 4",
+   "type": "lessons",
+   "title": "Unit 7A · Funny animals! · Zoo Adventure",
+   "routeLesson": "4|Units 7–8"
+  },
+  "Get-Involved-B1_Unit2_writing-a-blog_unlocking-english.html": {
+   "dir": "Get Involved",
+   "level": "B1",
+   "type": "lessons",
+   "title": "Unit 2 · Writing a blog",
+   "routeLesson": "2|2·W"
+  },
+  "Get-Involved-B1_Unit2_writing-a-blog-homework_unlocking-english.html": {
+   "dir": "Get Involved",
+   "level": "B1",
+   "type": "homework",
+   "title": "Unit 2 · Writing a blog · Homework",
+   "routeLesson": "2|2·W"
   }
  },
  "hide": [
