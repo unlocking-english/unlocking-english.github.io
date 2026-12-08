@@ -1,0 +1,19 @@
+name: Export published Spotlight 4 lesson
+on:
+  push:
+    branches:
+      - ue-archive-spotlight4-20261208
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify exact published HTML
+        run: test "$(git hash-object 'Spotlight-4_Unit6A-6B_make-a-meal-of-it-shopping-prices.html')" = 923daf702efcc3e61e23d47ba94def655d349626
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spotlight4-archive
+          path: Spotlight-4_Unit6A-6B_make-a-meal-of-it-shopping-prices.html
+          retention-days: 1
