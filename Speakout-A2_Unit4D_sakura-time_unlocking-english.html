@@ -823,6 +823,14 @@ textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px
 .ue-speaking-keywords{margin-top:8px;padding:8px 12px;background:var(--mist);border-radius:var(--radius-sm);overflow-wrap:anywhere}
 @media(max-width:620px){.ue-speaking-support{padding:10px 12px}.ue-speaking-list .q{gap:8px}}
 
+/* Self-check v1.0 */
+.ue-selfcheck{margin:10px 0 0;display:grid;gap:6px;justify-items:start}.ue-selfcheck .model{width:100%;white-space:pre-wrap;font-weight:500}.ue-selfcheck .row-actions{margin:0}.ue-self-selected{background:var(--mist)!important;border-color:var(--denim)!important;color:var(--ink)!important;font-weight:700}.ue-self-gaps{display:grid;gap:12px;margin-top:12px}.ue-self-gap{border-top:1px solid var(--line);padding-top:10px}.ue-self-gap>b{font-size:13px}.pg .model{margin:8px auto;max-width:540px;white-space:pre-wrap}.pg .pg-act button{font-size:14px}
+
+/* Self-check v1.1 — responsive answer fields, correction and mistake bank */
+.ue-answer-wide,input[type=text].ue-answer-wide,textarea.ue-answer-wide{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;margin:6px 0;padding:10px 12px;font:inherit;line-height:1.5;white-space:pre-wrap}
+textarea.ue-answer-wide{resize:vertical;min-height:3.5em}input[type=text].ue-answer-inline{width:min(var(--ue-answer-width,14ch),100%);max-width:100%;min-width:0;padding:5px 8px;font:inherit}
+.ue-selfcheck{width:100%;min-width:0}.ue-self-notice,.ue-self-retry{width:100%;min-width:0;background:var(--mist);border:1px solid var(--line);border-radius:var(--radius-sm,10px);padding:12px}.ue-self-notice p{margin:5px 0}.ue-self-retry textarea{background:var(--paper)}.ue-selfcheck button{max-width:100%;white-space:normal;text-align:left}.ue-mistake-bank{margin:32px 0}.ue-mistake-bank>summary,.ue-mistake-item>summary{cursor:pointer;font-weight:700}.ue-mistake-body{display:grid;gap:10px;margin-top:12px}.ue-mistake-item{background:var(--besh);border:1px solid var(--line);border-radius:var(--radius-sm,10px);padding:12px;overflow-wrap:anywhere}.ue-mistake-item p{margin:6px 0}.ue-mistake-item a{color:var(--denim)}.ue-mistake-model{margin-top:8px}.pg .pg-in input{width:100%;max-width:100%;font-size:18px;text-align:left}.pg-dots i.review{background:var(--hazelnut,#cfb59e)}.pg .pg-end b{color:var(--ink,#3b2a1f)}
+
 .uev{--uev-peach:#F2E8DE;--uev-blue:#E7EFF2;--uev-green:#E7EDE2;--uev-lilac:#EEE8F1;--uev-yellow:#F7EFDA;--uev-icon:34px;--uev-min:155px;--uev-radius:14px;--uev-media:65px}
 /* VLS v1.0: namespaced, static, follows seasonal variables without changing them */
 .uev{--uev-line:var(--ue-t-line,var(--line,var(--cloud,#e6dcd0)));--uev-base:var(--paper,#fff);--uev-accent:var(--ue-t-accent,var(--coffee,var(--plum,#6f4e37)));--uev-ink:var(--ink,#3b2a1f);--uev-tint:var(--ue-t-tint,var(--sand,#f3e8df));--uev-mist:var(--ue-t-mist,var(--mist,#e3edf5));color:var(--uev-ink);margin:16px 0;min-width:0;overflow-wrap:anywhere}
@@ -849,8 +857,8 @@ textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px
 #lesson .key:nth-of-type(5n+5){--uv-tint:var(--uv-rose);--uv-accent:#a85c78}
 #lesson .key-head{background:linear-gradient(120deg,var(--uv-tint),var(--paper,#fff) 85%);border:1px solid var(--uv-accent);border-left:6px solid var(--uv-accent);border-radius:20px;padding:16px 18px;box-shadow:0 4px 12px #31202a0b}
 #lesson .key-head .sticker{display:grid;place-items:center;flex-shrink:0}
-#lesson .key-head[data-uv-icon] .sticker svg{display:none}
-#lesson .key-head[data-uv-icon] .sticker::before{content:attr(data-uv-icon);font-size:clamp(30px,4.5vw,49px);line-height:1.15;font-family:system-ui,"Apple Color Emoji","Segoe UI Emoji",sans-serif}
+
+
 #lesson .stage{background:linear-gradient(95deg,var(--uv-tint,var(--uv-blue)),#ffffffb8);border-left:5px solid var(--uv-accent,#517da6);padding:12px 14px;border-radius:13px;margin-top:14px}
 #lesson .stage .sn{background:var(--uv-accent,#517da6)}
 #lesson .stage[data-uv-icon] b::before{content:attr(data-uv-icon) " ";font-size:1.3em;font-family:system-ui,"Apple Color Emoji","Segoe UI Emoji",sans-serif}
@@ -899,6 +907,67 @@ textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px
 
 #lesson .subhead[data-uv-icon]::before{content:attr(data-uv-icon) " ";font-family:system-ui,"Apple Color Emoji","Segoe UI Emoji",sans-serif}
 
+/* Kids-style emoji rendering; semantic key art. */
+:root {--f-emoji:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;}
+.uev-emoji,.emo,.ic,#lesson .stage[data-uv-icon] b::before,#lesson .subhead[data-uv-icon]::before,.winter-room,.winter-fallback {font-family:var(--f-emoji)!important;font-weight:400}
+#lesson .key-head.ue-key-art .sticker{overflow:hidden;background:transparent;border:0;box-shadow:none;position:relative}
+#lesson .key-head.ue-key-art .sticker::before,#lesson .key-head.ue-key-art .sticker::after{content:none!important;display:none!important}
+#lesson .key-head.ue-key-art .sticker img.ue-key-art-img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block!important}
+
+/* Visual Composition 1.3 · approved Review 1 / Metro 2 pilots · presentation only. */
+.uev-emphasis{color:inherit}.uev-em-marker{background:linear-gradient(transparent 56%,var(--ue-t-swatch,var(--hazelnut,#d8c2a8)) 56%);padding:0 .08em;border-radius:2px;font-weight:700}.uev-em-underline{text-decoration-color:var(--ue-t-accent,var(--denim,#3e6a8a));text-decoration-thickness:2px;text-underline-offset:4px;font-weight:650}.uev-em-strong{font-weight:750}.uev-em-italic{font-style:italic}
+.uev-grid.uev-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.uev-grid.uev-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.uev-grid.uev-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.uev-grid-compact .uev-tile{padding:12px;gap:7px}.uev-grid-compact .uev-media{min-height:48px}.uev-grid-compact .uev-media .uev-emoji{font-size:34px}
+.uev-routegrid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:10px}.uev-routegrid li{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--uev-line);border-radius:14px;background:var(--uev-color,var(--uev-tint))}.uev-routegrid .uev-emoji{font-size:28px}.uev-routegrid strong{display:block;font-family:var(--f-display,Georgia,serif);font-size:1.08em}.uev-routegrid small{display:block;color:var(--muted,#7a6555);font-size:.82em;line-height:1.4}
+.uev-formula{display:flex;flex-wrap:wrap;align-items:stretch;gap:9px}.uev-formulapart{flex:1 1 105px;padding:12px 14px;border-radius:12px;border:1px solid var(--uev-line);background:var(--uev-color,var(--uev-tint));text-align:center}.uev-formulapart small{display:block;margin-bottom:4px;color:var(--muted,#7a6555);font-size:.76em}.uev-formulapart strong{font-size:1.08em}
+.uev-quote{margin:18px 0;padding:16px 22px;background:var(--uev-color,var(--uev-tint));border-left:4px solid var(--uev-accent);border-radius:0 14px 14px 0}.uev-quote blockquote{margin:0;font:italic 600 clamp(19px,2.7vw,26px)/1.45 var(--f-display,Georgia,serif);display:flex;align-items:flex-start;gap:12px}.uev-quote figcaption{font-size:.8em;margin-top:8px;color:var(--muted,#7a6555)}
+.uev-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.uev-layout-wide-left{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.uev-layout-wide-right{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.uev-layout>.uev{margin:0}
+.uev-editorial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px 22px;align-items:start;padding:24px}.uev-editorial>.uev-articlehead{display:flex;flex-direction:column;align-items:flex-start;margin:0;grid-column:1;grid-row:1/span 2;min-height:140px}.uev-editorial>.uev-articlehead .uev-media{flex:none;width:100%;min-height:96px}.uev-editorial>.uev-articlehead .uev-img{max-height:200px}.uev-editorial>.uev-articlehead .uev-title{font:600 clamp(20px,2.8vw,30px)/1.2 var(--f-display,Georgia,serif);display:block}.uev-editorial>.uev-articlebody{grid-column:2;max-width:70ch}.uev-editorial>.uev-articlebody p{line-height:1.85;margin:0 0 14px}.uev-editorial>:not(.uev-articlehead){grid-column:2}
+.uev-key-fallback{font:400 36px/1.1 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}.uev-emoji{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-weight:400}
+#lesson .key-head{border-bottom:1px solid var(--line,#e6dcd0);padding-bottom:14px}#lesson .key>.subhead{font-family:var(--f-display,Georgia,serif);font-size:clamp(20px,2.4vw,23px);line-height:1.35;border-left:3px solid var(--ue-t-swatch,var(--hazelnut,#cfb59e));padding-left:11px}#lesson .key>.task{max-width:75ch;line-height:1.6;padding-left:11px}#lesson .key>.taskru{padding-left:11px}
+@media(max-width:700px){.uev-grid.uev-cols-3,.uev-grid.uev-cols-4{grid-template-columns:repeat(2,minmax(0,1fr))}.uev-layout,.uev-layout-wide-left,.uev-layout-wide-right,.uev-editorial{grid-template-columns:1fr}.uev-editorial{padding:16px}.uev-editorial>.uev-articlehead{grid-row:auto;grid-column:1;flex-direction:row;align-items:center;min-height:0}.uev-editorial>.uev-articlehead .uev-media{width:78px;min-height:64px}.uev-editorial>:not(.uev-articlehead){grid-column:1}.uev-quote{padding:14px 16px}}
+@media(max-width:380px){.uev-grid.uev-cols-2{grid-template-columns:1fr}.uev-grid.uev-cols-3,.uev-grid.uev-cols-4{grid-template-columns:repeat(2,minmax(0,1fr))}.uev-grid .uev-tile{padding:10px}.uev-formulapart{flex-basis:90px}.uev-key-fallback{font-size:28px}}
+
+/* Adults: editorial rhythm, compact illustrations; existing v1.2 key art retained. */
+.uev-editorial .uev-articlehead .uev-emoji{font-size:48px}.uev-routegrid li{padding:11px 13px}.uev-routegrid .uev-emoji{font-size:26px}.uev-tilebody .uev-label{font-family:var(--f-display,Georgia,serif);font-size:1.16em}.uev-table thead th{font-family:var(--f-display,Georgia,serif)}
+
+.tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:820px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.tgrid{grid-template-columns:1fr}}
+.route .rline{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0}
+.route .rstop{background:#F9F6F0;border:1px solid var(--line,#e6ddd0);border-radius:999px;padding:4px 12px;font-weight:600}
+.route .rleg{color:#3E6A8A;font-weight:600;font-size:14px}
+.blog img{width:100%;max-height:300px;object-fit:cover;border-radius:12px;display:block;margin-bottom:10px}
+.blog .noimg{font-size:48px;text-align:center;padding:20px;background:#f1ebe2;border-radius:12px;margin-bottom:10px}
+
+.bank6b{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}.bank6b .bw{border:1px solid var(--line);border-radius:var(--radius-sm);padding:8px;background:var(--paper)}
+.lbanner{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:var(--espresso,#4A3426);color:#fff;border-radius:14px;padding:12px 16px;margin:0 0 16px}
+.lbanner .lbn{font:700 13px/1 Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase;background:#F9F6F0;color:#4A3426;border-radius:999px;padding:6px 12px}
+.lbanner b{font:700 20px/1.2 'Playfair Display',serif}.lbanner .lbr{font-size:13px;opacity:.85}
+.starnote{display:grid;gap:2px;background:#FFF6DC;border:1px dashed #D9A93B;border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:14px}
+.starnote b{color:#7A4E12}.starnote .ru{color:#8a7a6c}
+.blog .blogimg{width:100%;max-height:260px;object-fit:cover;border-radius:12px;display:block;margin-bottom:10px}
+.blog-h{display:flex;align-items:center;gap:10px}.blog-h .av{width:32px;height:32px;border-radius:999px;background:#3E6A8A;color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}
+.blog-t{font:700 20px/1.3 'Playfair Display',serif;margin:8px 0}
+.bold-ph{color:#3E6A8A}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pjob{margin:0;background:#fff;border:1px solid var(--line,#e6ddd0);border-radius:12px;padding:8px}
+.pjob img,.pjob .noimg{width:100%;aspect-ratio:10/7;object-fit:cover;border-radius:10px;display:block;background:#f1ebe2}
+.pjob .noimg{display:grid;place-items:center;font-size:32px}
+.pjob .opts{margin-top:8px}
+@media (max-width:560px){.pgrid{grid-template-columns:1fr}}
+.tplayer{border-left:4px solid #3E6A8A}
+.scriptbox .dlg p{margin:0 0 6px}
+.mail .mailhead{font-size:13.5px;border-bottom:1px solid var(--line,#e6ddd0);padding-bottom:6px;margin-bottom:8px}
+.future{border:2px solid #7c6bd6;background:#f6f4ff}
+.vocgaps .story2{white-space:pre-line;line-height:2.1}
+.rec{border-left:4px solid #3E6A8A}
+.rec .rec-h{display:block;font-family:'Playfair Display',serif;font-size:18px;margin-bottom:6px}
+.rec audio{display:block;width:100%;max-width:420px;margin:8px 0 0}
+.rec audio[hidden],.rec a[hidden]{display:none}
+.recstop{background:#A4483A!important;border-color:#A4483A!important;color:#fff!important}
+a.btn{text-decoration:none}
+.tplayer audio{display:block;width:100%;max-width:520px;margin:8px 0 4px}
+.pjob .jobem{display:grid!important;place-items:center;aspect-ratio:16/7!important;font-size:64px!important;line-height:1;background:#F9F6F0!important;border-radius:10px;letter-spacing:6px}
 </style>
 <script>
 /* =========================================================
@@ -1082,11 +1151,18 @@ function refresh() {
 }
 
 /* ---------- layout ---------- */
+/* Key art: resolve to a real, built-in SVG before rendering; never emit an empty sticker. */
+function keyArtName(k) {
+  if (typeof k.art === "string" && Object.prototype.hasOwnProperty.call(ART, k.art) && ART[k.art].trim()) return k.art;
+  const label = String(k.tag || "") + " " + String(k.title || "");
+  const rules = [[/listen|audio|pronunciation/i,"sound"],[/read|story|article/i,"book"],[/grammar|vocab|word|lexis|form|rule/i,"blocks"],[/speak|talk|role|discuss/i,"bubbles"],[/warm|start|lead.in/i,"heart"],[/write|review|practice|home/i,"star"]];
+  return (rules.find(([r]) => r.test(label)) || [null,"star"])[1];
+}
 function section(k, i) {
   if (i) $("#lesson").append(h("div", { class: "divider", "aria-hidden": "true", html: art("star") }));
   const s = h("section", { class: "key", id: k.id },
     h("div", { class: "key-head" },
-      h("div", { class: "left" }, h("span", { class: "sticker", html: art(k.art) }),
+      h("div", { class: "left" }, h("span", { class: "sticker", html: art(keyArtName(k)) }),
         h("div", { class: "txt" }, h("span", { class: "pill keytag" }, k.tag), h("h2", { class: "section-title", html: k.title }), ruLine(k.ru))),
       h("span", { class: "count", id: "count-" + k.id })));
   $("#lesson").append(s);
@@ -1177,29 +1253,104 @@ function sorter(key, items, bins, cfg) {
   return h("div", { class: "card" }, pool, grid, msg);
 }
 /* typed gaps inside text: parts = [before, hint, answers, after] */
+/* Self-check v1.1 — Learn from mistakes (Adults/Teens). */
+const UE_MISTAKES = new Map();
+let UE_MISTAKE_PANEL = null, UE_SELF_SEQ = 0, UE_PG_SEQ = 0;
+function ueMistakeRecord(id, data) {
+  const old=UE_MISTAKES.get(id);
+  const item=Object.assign({},old||{},data,{id});
+  if(old) item.original=old.original;
+  UE_MISTAKES.set(id,item); uePaintMistakes(); return item;
+}
+function uePaintMistakes(){
+  if(!UE_MISTAKE_PANEL)return;
+  const {panel,summary,body}=UE_MISTAKE_PANEL, items=[...UE_MISTAKES.values()];
+  panel.hidden=!items.length;
+  summary.textContent="🧠 Mistake Bank · Банк ошибок — "+items.filter(x=>!x.corrected).length+" to review / "+items.length;
+  body.replaceChildren(...items.map(x=>h("details",{class:"ue-mistake-item"},
+    h("summary",null,(x.corrected?"✓ Corrected · ":"↻ To review · ")+x.label),
+    h("p",{class:"small muted"},x.section),h("p",null,"Your first answer: ",x.original),
+    h("details",{class:"ue-mistake-model"},h("summary",null,"👀 Show model answer"),h("div",{class:"model"},(x.models||[]).join(" / ")||"Compare with the writing checklist.")),
+    x.corrected?h("p",null,"Your correction: ",x.corrected):null,
+    x.target?h("a",{href:"#"+x.target},"↗ Return to exercise · Вернуться к заданию"):h("p",{class:"small muted"},"Repeat in the practice generator or review the model above. · Повтори в тренажёре или сверься с образцом."))));
+}
+function useMistakeBank(){
+  const summary=h("summary"),body=h("div",{class:"ue-mistake-body"});
+  const panel=h("details",{class:"card ue-mistake-bank",hidden:true},summary,h("p",{class:"small muted"},"Review your own mistakes. The model is one possible answer. · Повтори то, что сам отметил для практики."),body);
+  $("#lesson").append(panel); UE_MISTAKE_PANEL={panel,summary,body};uePaintMistakes();
+}
+function uePracticeMistakes(){return [...UE_MISTAKES.values()].filter(x=>x.practice);}
+function ueRestorePracticeMistakes(items){if(Array.isArray(items))items.forEach(x=>{if(x&&x.practice&&typeof x.id==="string")ueMistakeRecord(x.id,x);});}
+function ueFocusAnswer(el){if(typeof AUTOSAVE!=="undefined"&&AUTOSAVE.replaying)return;el.focus();}
+function ueSizeAnswer(inp, models, inline){
+  inp.classList.add("ue-answer");
+  if(inline){const len=Math.max(8,...models.map(x=>String(x).length));inp.classList.add("ue-answer-inline");inp.style.setProperty("--ue-answer-width",Math.min(36,Math.max(10,len+3))+"ch");}
+  else inp.classList.add("ue-answer-wide");
+}
+function ueSelfCheck(inp, models, sectionName, label, opts) {
+  opts = opts || {};
+  const list = (Array.isArray(models) ? models : [models]).filter(x => x != null && String(x).trim()).map(String);
+  const id="ue-self-"+(++UE_SELF_SEQ); if(!inp.id)inp.id=id;
+  ueSizeAnswer(inp,list,!!opts.inline);
+  let status="", opened=false, assessedText="", original="", corrected="", stage="initial";
+  const model=h("div",{class:"model ue-self-model",hidden:true},h("small",null,"Model answer · Образец"),...list.map(x=>h("div",null,x)),opts.why?h("p",{class:"small"},opts.why):null,!list.length?h("p",null,"Compare your text with the checklist. · Сверься с критериями."):null);
+  const show=h("button",{class:"btn ghost small",type:"button","aria-expanded":"false"},"👀 Show model answer · Показать образец");
+  const yes=h("button",{class:"btn ghost small",type:"button","aria-pressed":"false"},"✓ My answer is correct");
+  const no=h("button",{class:"btn ghost small",type:"button","aria-pressed":"false"},"↻ Needs practice");
+  const msg=h("span",{class:"small muted",role:"status"});
+  const actions=h("div",{class:"row-actions",hidden:true},yes,no);
+  const tryBtn=h("button",{class:"btn small",type:"button"},"✍️ Try again · Исправить");
+  const later=h("button",{class:"btn ghost small",type:"button"},"Review later · Повторить позже");
+  const notice=h("div",{class:"ue-self-notice",hidden:true},h("b",null,"💡 Notice & correct"),h("p",null,"Compare your answer with the model. Notice the spelling, grammar or meaning. · Сравни и обрати внимание на отличие."),h("div",{class:"row-actions"},tryBtn,later));
+  const retry=h("textarea",{rows:inp.tagName==="TEXTAREA"?Math.max(2,Number(inp.rows)||2):2,class:"ue-answer ue-answer-wide",placeholder:"Write your corrected answer…","aria-label":"Corrected answer · Исправленный ответ"});
+  const confirm=h("button",{class:"btn small",type:"button"},"✓ I've corrected my answer");
+  const defer=h("button",{class:"btn ghost small",type:"button"},"Review later · Повторить позже");
+  const retryBox=h("div",{class:"ue-self-retry",hidden:true},h("b",null,"Rewrite your answer · Исправь ответ"),retry,h("div",{class:"row-actions"},confirm,defer));
+  const reopen=h("button",{class:"btn ghost small",type:"button",hidden:true},"↻ Try again · Исправить");
+  function saveMistake(){if(original)ueMistakeRecord(id,{section:String(sectionName||"Self-check"),label:String(label||"Written answer"),original,models:list,corrected,target:inp.id});}
+  function paint(){
+    show.setAttribute("aria-expanded",String(opened));model.hidden=!opened;actions.hidden=!opened||stage==="notice"||stage==="retry"||stage==="later"||stage==="corrected";
+    show.textContent=opened?"Hide model answer · Скрыть образец":"👀 Show model answer · Показать образец";
+    [yes,no].forEach((b,i)=>{const on=status===(i?"needs practice":"correct");b.setAttribute("aria-pressed",String(on));b.classList.toggle("ue-self-selected",on);b.disabled=!inp.value.trim();});
+    notice.hidden=stage!=="notice";retryBox.hidden=stage!=="retry";reopen.hidden=stage!=="later";confirm.disabled=!retry.value.trim();
+    msg.textContent=stage==="corrected"?"✓ Corrected · Исправлено (самопроверка)":stage==="later"?"↻ Saved in Mistake Bank · В банк ошибок":stage==="notice"||stage==="retry"?"↻ Your progress is saved · Задание засчитано":status==="correct"?"✓ Self-checked · Верно":"";
+  }
+  function begin(){stage="retry";opened=false;paint();ueFocusAnswer(retry);}
+  function postpone(){stage="later";opened=false;saveMistake();paint();refresh();}
+  show.addEventListener("click",()=>{opened=!opened;paint();});
+  yes.addEventListener("click",()=>{if(!opened||!inp.value.trim())return;status="correct";assessedText=inp.value;stage="initial";if(original){corrected=inp.value;stage="corrected";saveMistake();}paint();refresh();});
+  no.addEventListener("click",()=>{if(!opened||!inp.value.trim())return;status="needs practice";assessedText=inp.value;if(!original)original=inp.value;corrected="";stage="notice";saveMistake();paint();refresh();});
+  tryBtn.addEventListener("click",begin);reopen.addEventListener("click",begin);later.addEventListener("click",postpone);defer.addEventListener("click",postpone);
+  retry.addEventListener("input",paint);
+  confirm.addEventListener("click",()=>{if(stage!=="retry"||!retry.value.trim())return;corrected=retry.value;status="corrected";stage="corrected";saveMistake();paint();refresh();});
+  inp.addEventListener("input",()=>{if(status&&inp.value!==assessedText){status="";stage="initial";corrected="";retry.value="";saveMistake();}paint();refresh();});
+  const control=h("div",{class:"ue-selfcheck"},show,model,actions,notice,retryBox,reopen,msg);
+  TEXT_FIELDS.push({section:sectionName,label,el:{get value(){return inp.value.trim()||original?(original?"First answer: "+original+" | Current answer: "+inp.value+" | Correction: "+(corrected||"—"):inp.value)+" [Self-check: "+(status||"not yet checked")+"]":"";}}});
+  paint();return {control,done:()=>!!status,status:()=>status};
+}
+function selfCheckList(key, items, name, cfg) {
+  cfg=cfg||{};const states=[];
+  const list=h("div",{class:"list"},...items.map((it,i)=>{
+    const inp=h("textarea",{rows:2,class:"ue-answer-wide",placeholder:cfg.ph||"Type your answer…","aria-label":it.q});
+    const a=Array.isArray(it.a)?it.a:expandAlt(String(it.a||""));
+    const s=ueSelfCheck(inp,a,name,it.q,{why:it.why});states.push(s);
+    return h("div",{class:"q"},h("span",{class:"qnum"},String(i+1)),h("div",{class:"body"},h("div",{class:"qtext big"},it.q,it.g?h("span",{class:"newg"}," 🆕 ",it.g):null),inp,it.hint?h("details",{class:"bookdet"},h("summary",null,"💡 Hint"),h("p",null,it.hint)):null,s.control));
+  }));
+  task(key,items.length,()=>states.filter(s=>s.done()).length);
+  REPORT.push(()=>["== "+name.toUpperCase()+" — self-check: "+states.filter(s=>s.done()).length+" / "+items.length+" ==",...states.map((s,i)=>(i+1)+". "+items[i].q+" · "+(s.status()||"not yet checked"))]);
+  return h("div",{class:"card"},list);
+}
 function typedGaps(key, parts, name, cfg) {
-  const st = parts.map(() => ({ done: false, tries: [] }));
-  const nodes = [];
-  parts.forEach(([before, hint, ans, after], i) => {
-    const accepted = ans.split("|").map(norm);
-    const inp = h("input", { type: "text", class: "gap2", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": hint, placeholder: hint });
-    const check = () => {
-      const v = norm(inp.value); if (!v || st[i].done) return;
-      st[i].tries.push(inp.value.trim());
-      if (accepted.includes(v)) { st[i].done = true; inp.className = "gap2 ok"; inp.readOnly = true; soundOk(); }
-      else { inp.className = "gap2 no"; shake(inp); soundNo(); toast("Not quite — try again"); }
-      refresh();
-    };
-    inp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); check(); } });
-    inp.addEventListener("change", check);
-    inp.addEventListener("input", () => { if (!st[i].done) inp.className = "gap2"; });
-    nodes.push(before ? before + " " : "", h("sup", { class: "hint-v" }, String(i + 1)), inp, h("span", { class: "hint-v" }, "(" + hint + ") "), after + " ");
+  const states=[],nodes=[],reviews=[];
+  parts.forEach(([before,hint,ans,after],i)=>{
+    const inp=h("input",{type:"text",class:"gap2",autocomplete:"off","aria-label":hint,placeholder:hint});
+    const s=ueSelfCheck(inp,String(ans).split("|"),name,(i+1)+". "+before+" ___ "+after,{inline:true});states.push(s);
+    nodes.push(before?before+" ":"",h("sup",{class:"hint-v"},String(i+1)),inp,h("span",{class:"hint-v"},"("+hint+") "),after+" ");
+    reviews.push(h("div",{class:"ue-self-gap"},h("b",null,String(i+1)+" · "+hint),s.control));
   });
-  task(key, parts.length, () => st.filter(x => x.done).length);
-  REPORT.push(() => ["== " + name.toUpperCase() + " — first try: " + st.filter(x => x.done && x.tries.length === 1).length + " / " + parts.length + " ==",
-    ...parts.map((p, i) => (i + 1) + ". " + p[1] + " → " + (st[i].done ? st[i].tries[st[i].tries.length - 1] : "(not finished)") + (st[i].tries.length > 1 ? "   [mistakes: " + st[i].tries.slice(0, st[i].done ? -1 : undefined).join(" | ") + "]" : ""))]);
-  return h("div", { class: "card" }, cfg && cfg.title ? h("h4", { style: "font:700 20px/28px var(--f-display);margin:0 0 6px" }, cfg.title) : null,
-    h("div", { class: "story2" }, ...nodes), h("p", { class: "small muted", style: "margin:8px 0 0" }, "Type the form and press Enter or go to the next gap. · ", h("span", { lang: "ru" }, "gap — пропуск")));
+  task(key,parts.length,()=>states.filter(s=>s.done()).length);
+  REPORT.push(()=>["== "+name.toUpperCase()+" — self-check: "+states.filter(s=>s.done()).length+" / "+parts.length+" =="]);
+  return h("div",{class:"card"},cfg&&cfg.title?h("h4",null,cfg.title):null,h("div",{class:"story2"},...nodes),h("p",{class:"small muted"},"Fill the gaps, then compare below. · Заполни пропуски и сравни с образцом."),h("div",{class:"ue-self-gaps"},...reviews));
 }
 
 
@@ -1313,18 +1464,7 @@ function sorterC(key, items, bins, name) {
   return h("div", { class: "card" }, pool, h("div", { class: "binsN", style: "grid-template-columns:repeat(" + bins.length + ",minmax(0,1fr))" }, ...tg.map(b => b.el)), msg);
 }
 function typedForms(key) {
-  const st = FORMS.map(() => ({ done: false, tries: [] }));
-  const grid = h("div", { class: "forms" }, ...FORMS.map(([b, ans], i) => {
-    const acc = ans.split("|").map(norm); const inp = h("input", { type: "text", class: "gap2", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": b });
-    const check = () => { const v = norm(inp.value); if (!v || st[i].done) return; st[i].tries.push(inp.value.trim());
-      if (acc.includes(v)) { st[i].done = true; inp.className = "gap2 ok"; inp.readOnly = true; soundOk(); if (st[i].tries.length === 1) award(1, inp); }
-      else { inp.className = "gap2 no"; shake(inp); soundNo(); toast("Not quite — try again"); } upd(); };
-    inp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); check(); } }); inp.addEventListener("change", check);
-    return h("div", { class: "form" }, h("b", null, b), h("span", null, "→"), inp);
-  }));
-  task(key, FORMS.length, () => st.filter(x => x.done).length);
-  REPORT.push(() => ["== KEY 05 · A · FORMS — first try: " + st.filter(x => x.done && x.tries.length === 1).length + " / " + FORMS.length + " ==", ...FORMS.map(([b, a], i) => st[i].tries.length > 1 ? b + " → " + a.split("|")[0] + "   [mistakes: " + st[i].tries.slice(0, st[i].done ? -1 : undefined).join(" | ") + "]" : null).filter(Boolean)]);
-  return h("div", { class: "card" }, grid, h("p", { class: "small muted", style: "margin:8px 0 0" }, "Type and press Enter."));
+  return selfCheckList(key,FORMS.map(([q,a])=>({q,a:String(a).split("|")})),"Forms",{ph:"Type the form…"});
 }
 function builderC(key, items, name) {
   const g = h("div", { class: "grid" }); const st = items.map(() => ({ done: false, tries: [] }));
@@ -1494,45 +1634,7 @@ function ruenLev(a, b) {
   for (let i = 1; i <= a.length; i++) { const cur = [i]; for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; }
   return prev[b.length];
 }
-function ruEn(key, items, name, cfg) {
-  cfg = cfg || {};
-  const st = items.map(() => ({ done: false, shown: false, self: false, note: "", tries: [] }));
-  const list = h("div", { class: "list" }, ...items.map((it, i) => {
-    const raw = expandAlt(it.a), acc = raw.map(ruenSoft), accNA = acc.map(ruenNoArt);
-    const inp = h("input", { type: "text", class: "gap2 wide", autocomplete: "off", autocapitalize: "off", spellcheck: "false", placeholder: cfg.ph || "Type in English…" });
-    const msg = h("span", { class: "fbm" }), hint = h("div", { class: "hint", hidden: true }), why = h("div", { class: "whyok", hidden: true }, "💡 ", it.why);
-    const showB = h("button", { class: "abtn keep", type: "button", hidden: true }, "👀 Show the answer");
-    const selfB = h("button", { class: "abtn keep", type: "button", hidden: true }, "✋ My answer is correct too — Val will check");
-    const nice = s => s.replace(/^./, c => c.toUpperCase()) + (/^(do|does|did|are|is|am|was|were|have|has|can|will|how|why|what|where|when|who)\b/.test(s) ? "?" : ".");
-    const finish = (kind, best) => { st[i].done = true; st[i].shown = kind === "shown"; st[i].self = kind === "self"; inp.readOnly = true;
-      inp.className = "gap2 wide " + (kind === "shown" ? "shown" : "ok"); why.hidden = false; hint.hidden = true; showB.hidden = true; selfB.hidden = true;
-      if (kind === "shown") inp.value = nice(raw[0]);
-      if (kind === "near") { st[i].note = "typo"; msg.className = "fbm ok"; msg.textContent = "✓ Almost! Check the spelling: " + nice(raw[best]); }
-      else if (kind === "art") { st[i].note = "articles"; msg.className = "fbm ok"; msg.textContent = "✓ Good! Check a / an / the: " + nice(raw[best]); }
-      else if (kind === "self") { msg.className = "fbm ok"; msg.textContent = "✓ OK — Val will check your answer. Another possible answer: " + nice(raw[0]); }
-      else if (kind === "ok") say(msg, true); };
-    const check = () => { if (st[i].done || !inp.value.trim()) return; st[i].tries.push(inp.value.trim());
-      const v = variantsOf(inp.value).map(ruenSoft);
-      if (v.some(x => acc.includes(x))) { finish("ok"); soundOk(); refresh(); return; }
-      let best = -1, bd = 99; acc.forEach((a, k) => { const d = Math.min(...v.map(x => ruenLev(x, a))); if (d < bd) { bd = d; best = k; } });
-      if (bd <= (acc[best].length > 14 ? 2 : 1)) { finish("near", best); soundOk(); refresh(); return; }
-      const ai = accNA.indexOf(ruenNoArt(v[0])); if (ai >= 0) { finish("art", ai); soundOk(); refresh(); return; }
-      inp.className = "gap2 wide no"; shake(inp); soundNo(); say(msg, false); const n = st[i].tries.length;
-      if (n >= 2) { hint.hidden = false; selfB.hidden = false; hint.textContent = it.hint ? "💡 Hint: " + it.hint : BEDO(it.why) === "do" ? "💡 Hint: there IS an action verb → do / does (+ verb without -s in − and ?)" : "💡 Hint: NO action verb here → am / is / are"; }
-      if (n >= 3) showB.hidden = false;
-      refresh(); };
-    inp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); check(); } });
-    const chk = h("button", { class: "btn small", type: "button", html: ICON.check + "Check" }); chk.addEventListener("click", check);
-    showB.addEventListener("click", () => { if (st[i].done) return; finish("shown"); refresh(); });
-    selfB.addEventListener("click", () => { if (st[i].done) return; finish("self"); soundOk(); refresh(); });
-    return h("div", { class: "q" }, h("span", { class: "qnum" }, String(i + 1)), h("div", { class: "body" }, h("div", { class: "qtext big" }, it.q, it.g ? h("span", { class: "newg" }, " 🆕 ", it.g) : null), h("div", { class: "row-actions" }, inp, chk), msg, hint, why, selfB, showB));
-  }));
-  task(key, items.length, () => st.filter(x => x.done).length);
-  REPORT.push(() => ["== " + name.toUpperCase() + " — first try: " + st.filter(x => x.done && !x.shown && !x.self && x.tries.length === 1).length + " / " + items.length + (st.some(x => x.shown) ? ", answers shown: " + st.filter(x => x.shown).length : "") + (st.some(x => x.self) ? ", to check: " + st.filter(x => x.self).length : "") + " ==",
-    ...items.map((it, i) => st[i].self ? "  ✋ CHECK: " + it.q + " → student: “" + st[i].tries[st[i].tries.length - 1] + "” (key: " + expandAlt(it.a)[0] + ")   [tries: " + st[i].tries.join(" | ") + "]"
-      : (st[i].tries.length > 1 || st[i].shown || st[i].note) ? "  " + it.q + " → " + expandAlt(it.a)[0] + (st[i].shown ? "  (answer shown)" : "") + (st[i].note ? "  (" + st[i].note + ": “" + st[i].tries[st[i].tries.length - 1] + "”)" : "") + (st[i].tries.length > 1 ? "   [mistakes: " + st[i].tries.slice(0, st[i].done && !st[i].shown ? -1 : undefined).join(" | ") + "]" : "") : null).filter(Boolean)]);
-  return h("div", { class: "card" }, list, h("p", { class: "small muted", style: "margin:8px 0 0" }, "Type and press Enter. Short forms and numbers are OK (I'm / I am, 16 / sixteen); small typos are accepted. After 2 tries you get a hint and can say “my answer is correct too” — Val will check it. After 3 — the answer. · Сокращения и цифры можно, мелкие опечатки засчитываются. После 2 попыток — подсказка и кнопка «мой ответ тоже верный» (Вэл проверит), после 3 — ответ."));
-}
+function ruEn(key,items,name,cfg) { return selfCheckList(key,items,name,cfg); }
 function sayParts(parts, rate) {
   if (!CAN_SPEAK) return;
   try { speechSynthesis.cancel(); parts.forEach(t => { const u = new SpeechSynthesisUtterance(t); if (VOICE) { u.voice = VOICE; u.lang = VOICE.lang; } else u.lang = LESSON.voice; u.rate = rate || 0.9; speechSynthesis.speak(u); }); } catch (e) {}
@@ -1578,7 +1680,7 @@ const UEVisual = (() => {
     im.src=item.src; return n('div','uev-media',im);
   }
   function tile(item,i) { return n('article','uev-tile '+tone(item.tone,i),media(item),n('div','uev-tilebody',n('h4','uev-label',item.title),item.text?n('p','',item.text):null,item.ru?hidden('🇷🇺',item.ru):null)); }
-  function tiles(items,options={}){return root('div','uev-block',options.title?head(options.title,options.emoji):null,n('div','uev-grid',items.map(tile)));}
+  function tiles(items,options={}){const grid=n('div','uev-grid',items.map(tile)); if([2,3,4].includes(options.columns)) grid.classList.add('uev-cols-'+options.columns); if(options.layout==='compact') grid.classList.add('uev-grid-compact'); return root('div','uev-block',options.title?head(options.title,options.emoji):null,grid);}
   function compare(items,options={}){return tiles(items,{...options});}
   function table(headers,rows,options={}) {
     const th=(txt,scope)=>{const x=n('th','',txt);x.scope=scope;return x;};
@@ -1586,13 +1688,34 @@ const UEVisual = (() => {
     const wrap=n('div','uev-tablewrap',t);wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label',options.title||options.caption||'Reference table');return root('div','uev-block',options.title?head(options.title,options.emoji):null,wrap,options.note?n('p','uev-note',options.note):null);
   }
   function dialogue(turns,options={}){return root('div','uev-block',options.title?head(options.title,options.emoji):null,n('div','uev-dialogue',turns.map((t,i)=>n('div','uev-bubble '+tone(t.tone,i%2),n('div','uev-speaker',emoji(t.emoji),t.speaker),n('p','uev-text',t.text),t.ru?hidden('🇷🇺',t.ru):null,t.audio||null))));}
-  function article(item){return root('article','uev-article '+tone(item.tone),n('div','uev-articlehead',item.src||item.emoji?media(item):null,n('div','',item.kicker?n('div','uev-kicker',item.kicker):null,head(item.title))),item.audio||null,n('div','uev-articlebody',(item.paragraphs||[]).map(p=>n('p','uev-text',p))),item.ru?hidden('🇷🇺',item.ru):null);}
+  function article(item){return root('article','uev-article '+tone(item.tone)+(item.layout==='editorial'&&(item.src||item.emoji)?' uev-editorial':''),n('div','uev-articlehead',item.src||item.emoji?media(item):null,n('div','',item.kicker?n('div','uev-kicker',item.kicker):null,head(item.title))),item.audio||null,n('div','uev-articlebody',(item.paragraphs||[]).map(p=>n('p','uev-text',p))),item.ru?hidden('🇷🇺',item.ru):null);}
   function steps(items,options={}){return root('div','uev-block',options.title?head(options.title,options.emoji):null,n('ol','uev-steps',items.map((t,i)=>n('li',tone(t.tone,i),n('span','uev-num',i+1),emoji(t.emoji),n('strong','',t.title),t.text?n('span','uev-small',t.text):null))));}
   function timeline(items,options={}){return root('div','uev-block',options.title?head(options.title,options.emoji):null,n('ol','uev-timeline',items.map((t,i)=>n('li',tone(t.tone,i),n('span','uev-time',t.when),n('div','',n('strong','',emoji(t.emoji),t.title),t.text?n('p','',t.text):null)))));}
   function callout({title,text,emoji:icon,tone:t,ru}){return root('aside','uev-callout '+tone(t),head(title,icon),n('p','',text),ru?hidden('🇷🇺',ru):null);}
   function banner({title,text,emoji:icon}){return root('div','uev-banner',head(title,icon),text?n('p','',text):null);}
   function support({title='Language support',language=[],questions=[],ideas=[]}){return root('div','uev-support',head(title,'💬'),n('div','uev-chips',language.map(x=>n('span','uev-chip',x))),questions.length?n('ul','uev-questions',questions.map(q=>n('li','',q))):null,ideas.length?hidden('💡 Need an idea?',n('div','uev-chips',ideas.map(x=>n('span','uev-chip',x)))):null);}
-  return Object.freeze({version:'1.0',tiles,compare,table,dialogue,article,steps,timeline,callout,banner,support});
+  // Visual Composition 1.3: additional reference-only DOM nodes. No answer controls or state.
+  function emphasis(text,kind='marker') {
+    const tag={marker:'mark',underline:'u',strong:'strong',italic:'em'}[kind]||'mark';
+    return n(tag,'uev-emphasis uev-em-'+(Object.hasOwn({marker:1,underline:1,strong:1,italic:1},kind)?kind:'marker'),text);
+  }
+  function ribbon(items,options={}) {
+    return root('div','uev-block uev-route',options.title?head(options.title,options.emoji):null,
+      n('ol','uev-routegrid',items.map((t,i)=>n('li',tone(t.tone,i),emoji(t.emoji||String(i+1)),n('div','',n('strong','',t.title),t.text?n('small','',t.text):null)))));
+  }
+  function formula(parts,options={}) {
+    return root('div','uev-block',options.title?head(options.title,options.emoji):null,
+      n('div','uev-formula',parts.map((part,i)=>n('span','uev-formulapart '+tone(part.tone,i),part.label?n('small','',part.label):null,n('strong','',part.text)))),
+      options.note?n('p','uev-note',options.note):null);
+  }
+  function quote({text,source,emoji:icon,tone:t}) {
+    return root('figure','uev-quote '+tone(t),n('blockquote','',icon?emoji(icon):null,n('span','',text)),source?n('figcaption','',source):null);
+  }
+  function layout(items,options={}) {
+    const mode=['equal','wide-left','wide-right'].includes(options.mode)?options.mode:'equal';
+    return root('div','uev-layout uev-layout-'+mode,items);
+  }
+  return Object.freeze({version:'1.3',tiles,compare,table,dialogue,article,steps,timeline,callout,banner,support,emphasis,ribbon,formula,quote,layout});
 })();
 
 /* VLS 1.1 presentation only — semantic heading anchors, no interactive controls. */
@@ -1626,6 +1749,53 @@ function decorate(){
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",decorate,{once:true});else decorate();
 })();
 
+/* Kids-style emoji and illustrated semantic key anchors, 2026-12-06. */
+(function(){
+"use strict";
+const pictures={"warmup":"data:image/jpeg;base64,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","vocabulary":"data:image/jpeg;base64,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","grammar":"data:image/jpeg;base64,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","listening":"data:image/jpeg;base64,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","speaking":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAB7AHsDASIAAhEBAxEB/8QAHAAAAQUBAQEAAAAAAAAAAAAABQABAwQGAgcI/8QANxAAAQMCBAQEBAUCBwAAAAAAAQACAwQRBRIhMQZBUXETMmGBFCJSoQcjQpGSFSQ0U2JyorHw/8QAGgEAAgMBAQAAAAAAAAAAAAAAAwQAAgUBBv/EACURAAIDAAICAQUAAwAAAAAAAAABAgMRBBIhMQUTIkFRYQYUM//aAAwDAQACEQMRAD8A+5kr2SSTHosK90tAVHLNHCbSXBQ6esfK6zRlA+6FO3qMUUOx/wAL0lXDH+pp7G6pPrpnDQtH+1Vna7pkrO5yY/DjRi9GkfJJbxHvfbbM4myidDE614gbepUpTKnZ6G6L9EYja3ygt7Eq3HWVMbr+K5/o83CgSU7ST3SOEGsaCMOI3d+c1oHVqvNeyQZmOBQBSRyPjN2uIR43C1vFjJfaHElUpqwSuyPFj16q3yTMGpLTOsrdbxjkJk90ysUEo5ZWwx5nKTYXQqsqBO8Nb5W7HqhWz6oYopdj/hFNM6aUuceyjSSSbk5GxGMYLIjZinTEANzE2A5lc+ND/ms/kFVp/onl+ju101k6Vx1U8kxjWSsn3FxsuS9gNi9oPddUJNeiYPZPayQ121SuFXyvDJg4JBuERpaoPAY8/N1Q1OCQbhFqljA21KxYw6kuIZBLCHj3C7TsXpjyg4PGVq2Xw6fKN3aIUrNbJmqSMwIbp2VZKWy7PDW4tbjBNiQ7EcXhoQGMIkldyGuXvbZdYniAoKdrsuaR/kby7rJFznuLnuLj1KvCvTRqpUnr9FmqxGsqyfFndlP6RoFVzO+t37pFMmlFIdUEliRNDU1MMgfFUStcOYcUYpMedcR1TQXHRsgGgPV3ogQXQXJQi/ZWVCkgrXV1a+pMFRIASL5WH5T6hUiANQ4g9yuWuM8LaUuPiAHwXnkfp91BHOJG3uLjQjoVv8RwnX9qzBWdWeixDU1UEmeKolb6BxsUYosdDpslcwNaRpIwbH1CBghOQiXcWu5ZNC0kbZrg5twQQdiE6A4JWkPNLK/5Tq2/L0R5eV5nGfHs6/gqi1QzeHPlJ0civugIJBuNwjUUglhbIOYUonvsz+XX1egMnO97wQQXusfcp7HooqVxdSjRWOiU3yaEFkUjH41UfE4icriWM+UDoqDQSbAEqWq/xsvo8hWcDmpGY9C2rc0McCBcgAu5DVaUVi01I5CHZr0Uixx5EJvDcORWn4rqqGlpqeBzom1j5AGR3AOW2ptv0VvBJqKTAG1cRi8MNvK9xBLCN8x5WU0V/wB6X0lYo+GzGje3Pey6AIFyDY7HqiPD9Zg9TxI7543Que/4bM4WcQdO6u8X1lFEaWma+I1bnklrSMwbY6kDloFZBXyZfWVPV+QAb3BGhBuCqNRII8UkAIaJPzB35q6HFBcXky4tAy4ByarU+KTla4/wPZHwFo5Ba11Ln9ShkU1rahXGOJC2JRwQksLTXEOuDYjmFsKaUy0rHuNyWi6xYK0eBzGWlew6hhAusf5eCdHb86BDIN1ZgxF1PAIWmKzSdzrv3VUc0OncW1LwPqJXmqpdWxfkrtFaXYWlkZYRYgkWKlDlJVRGKreNw45h76qIKkk+wauWxTMZicToMWqIz5S8ubfoQENqKaKpgfDM0FrhY3AP/aP8RZPi4bEZ8pzWOvpdBlpQexNmmX2pgukwPD8PkkkpYiHvNy5zi4/uVzWYJh1dKJailaXgg5m6Xttfr7orYJZQrYMOxN6UJMPpZKcwPga6IgjIRoo8OwWhoJnSUsIjLjdxuST7lE7BLbZdKuSZICACSbBYeWvNZxBJIHhzGnK0g3RPiviCPCsPFLC4PqZ2mzWu1a3qR/7YrK4beOPxTuSvQ/C8Zpu2QO2SUPJsYX3sisTtEHpNiUWi8oT017Rm2PfJYDwBclaXhlodg3xOoEry4A9OqzDWCR7GvNmuNiegW5ghZT08UMTbMjYGNHoFhfM2daVD9gm0WAq7qWSV5kbG4gncBTgkIvS0xjpGNN77n3N15yqOtinJkoxWkOIQ7TC/QqgjkjA+ItPMIM4WJFtkS2GPSvFnsep53xFxBhkPEs1NNVNbMLNbAxjpZTb/AEMBP2UFJJidZKfC4cxdkDW5jNPE2EDs1zg8n0DV6IWkE5SW36Lo6jVcVzia0eR0jmHn0cschc1jw5zfMObe45KSxPIrY1mEYZiI/vaKGV42kLbP/kNR+6HP4Qw6UgMrMUp2jZsVY+33JRFyl+QkeVF+zPPIZE6R5ysbq5x0A7rO1vENdVUlVHwdgtRj9XA1xe+Af27LWuPENg92vkZcreN4A4XEgfWUM2JOabj+o1MtS3+L3Fv2Wgihip4WwU8TIYWizYomhrGjoANArLlqLTzTj5aXpHypRR4hU4m+pxWaQ1jnfmsk0LD0IOy1VNFfKy4A6r3PE+HMBxx4di+E0tU4aB72We3s8Wd90Fk/DLho2FO/EaZg/RFVOI/5XXpKv8ko6KLi44Unye6xoyNI0CHNmBbuTfQBd0eMx4jjEeGYJRVeKSi/xMtI1roaWwvZ8pIZm2GUEn0stfB+GvCzdK6GsxRmhEeIVcksdxzyXDfstJBS09HRx0lHTxU9PGLRwwsDGMHQNGg9kpyvnoP/AJR8i3bWYR/j00BdWUFZTZfM58Jc3+Tbj7rXYPiNNiOExyU8wlDPkc5pvYjl3RO5A0JHYqN13G7iSdrlZnJ575UEpRxornklgiM87Yxz3KOh1hZUcPhyRGRwIedLFXECmOGVyrFKWI65KnWwhzfFaNRuriW41RJx7IXqm4S7IBFqbL3V+ppCCXxDTmFTOmhCQlCS9mxXcrV49keyQNk7ua5VfGBcHJumSSXMIK9l1m7rlJd8NEOs5CRdfkuUlOpB7qWngdO+2zeZSp6Z85DgDk+q2iKxxtjYGtFkxXATv5CinFPydsansk1Om4rDMb3yJJJJdZxPB7KCelZMPpd1CmTndVktWMLCbg+yA81M+I6i46jZV7I7uqlWxnw5OUXCXnSs0dq5Lk8YNsnyqvM9zdnEKDxZPrKB0Yz9RF/KmsFSbLJmHzlFaFrX3zi9rbqyq047lFayJsT3+Rj3dhdW48PBv4rnemUq+xjWgWACSYhTgjfypN5HwO1jWtytAa0cgnsEkkbBNvRWskkkukP/2Q=="};
+function kind(t){
+ t=String(t||"").toLowerCase();
+ if(/warm.up|winter mood|small talk|lead.in|icebreaker/.test(t))return "warmup";
+ if(/listen|audio|pronunciation/.test(t))return "listening";
+ if(/grammar|location|where does|preposition|form|rule/.test(t))return "grammar";
+ if(/vocab|word|decoration challenge|lexis|match/.test(t))return "vocabulary";
+ if(/speak|role.play|talk|design|this or that|discussion|conversation|present|reflect/.test(t))return "speaking";
+ return "";
+}
+function decorate(){
+ document.querySelectorAll("#lesson .key-head").forEach(head=>{
+   const circle=head.querySelector(".sticker");
+   if(!circle||head.classList.contains("winter-key-illustrated")||head.classList.contains("ue-key-art"))return;
+   const category=kind((head.querySelector(".keytag")?.textContent||"")+" "+(head.querySelector(".section-title")?.textContent||""));
+   if(!category)return;
+   const image=document.createElement("img"); image.src=pictures[category]; image.alt="";image.setAttribute("aria-hidden","true");
+   image.className="ue-key-art-img";
+   const apply=()=>{if(image.naturalWidth>0){circle.replaceChildren(image);head.classList.add("ue-key-art");}};
+   if(image.complete)apply();else image.addEventListener("load",apply,{once:true});
+ });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",decorate,{once:true});else decorate();
+})();
+
+/* Key-thumbnail guard: a real DOM icon, never a parent-dependent CSS pseudo-element. */
+(function(){
+  function fill(){document.querySelectorAll('#lesson .key-head').forEach(head=>{
+    const circle=head.querySelector('.sticker'); if(!circle)return;
+    const fallback=()=>{
+      const label=head.textContent.toLowerCase();
+      const rules=[[/listen|audio|pronunciation/,'🎧'],[/read|story|article/,'📖'],[/grammar|form|rule/,'📐'],[/vocab|word|lexis/,'🧩'],[/speak|talk|role|discuss/,'💬'],[/airport|travel/,'✈️'],[/write/,'✍️'],[/review|exit/,'🌟']];
+      const symbol=rules.find(([re])=>re.test(label))?.[1]||'🔑';
+      const icon=document.createElement('span');icon.className='uev-key-fallback';icon.setAttribute('aria-hidden','true');icon.textContent=symbol;
+      head.classList.remove('ue-key-art');circle.replaceChildren(icon);
+    };
+    const image=circle.querySelector('img');
+    if(image){if(image.complete && !image.naturalWidth)fallback();else if(!image.complete)image.addEventListener('error',fallback,{once:true});return;}
+    if(circle.querySelector('svg path,svg circle,svg rect,svg polygon,svg line,svg polyline,svg ellipse,svg text,svg use')||circle.textContent.trim())return;
+    fallback();
+  });}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fill,{once:true});else fill();
+})();
+
 /* ===== LESSON START ===== */
 /* generic helpers */
 const words = t => (t.match(/[A-Za-z'’-]+/g) || []).length;
@@ -1642,12 +1812,12 @@ function tfList(key, items, name) {
   return h("div", { class: "card" }, list);
 }
 function writeBox(key, section, label, checks, ph, model, rows) {
-  const ta = h("textarea", { rows: rows || 8, placeholder: ph }), box = h("div", { class: "checks" }), cnt = h("span", { class: "small muted" });
-  const draw = () => { box.innerHTML = ""; checks.forEach(([l, f]) => { const on = f(ta.value); box.append(h("span", { class: "ck" + (on ? " on" : "") }, h("span", { class: "m" }, on ? "✓" : ""), l)); }); cnt.textContent = "Words: " + words(ta.value); };
-  ta.addEventListener("input", () => { draw(); refresh(); }); draw();
-  TEXT_FIELDS.push({ section, label, el: ta });
-  task(key, 1, () => checks.every(([, f]) => f(ta.value)) ? 1 : 0);
-  return h("div", { class: "card" }, model ? h("details", { class: "bookdet" }, h("summary", null, "👀 Model"), h("p", { class: "story-t" }, model, " ", listenBtn(model))) : null, ta, h("div", { class: "row-actions" }, cnt), box);
+  const ta=h("textarea",{rows:rows||8,placeholder:ph}),cnt=h("span",{class:"small muted"});
+  const checklist=h("div",{class:"checks"},...checks.map(([l])=>{const b=h("button",{class:"btn ghost small",type:"button","aria-pressed":"false"},l);b.addEventListener("click",()=>{const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",String(on));b.classList.toggle("ue-self-selected",on);});return b;}));
+  const s=ueSelfCheck(ta,model?[model]:[],section,label);
+  ta.addEventListener("input",()=>{cnt.textContent="Words: "+words(ta.value);});cnt.textContent="Words: 0";
+  task(key,1,()=>s.done()?1:0);
+  return h("div",{class:"card"},ta,h("div",{class:"row-actions"},cnt),h("p",{class:"small muted"},"Your checklist · Отметь критерии самостоятельно"),checklist,s.control);
 }
 function missionCard(M) {
   return h("div", { class: "mission" },
@@ -1771,7 +1941,7 @@ next(1);s.append(picture(PIC.trees,'Pink cherry blossoms in Japan, Speakout A2 p
 next(2);title(s,'Ex 2A','Springwatch in Japan','Read the BBC programme information and answer the questions.','Прочитайте информацию о передаче и ответьте на вопросы.');s.append(article('Springwatch in Japan','Speakout A2 · p. 44',[READING],PIC.picnic,'People in a park during cherry blossom season'));quiz(s,k,[Q('What is sakura?',['A Japanese city','Cherry blossoms','A festival in winter'],'Cherry blossoms','Что такое сакура?'),Q('Where in Japan does it start?',['In the south','In the north','In the centre'],'In the south','Где начинается?')],'Ex 2A');title(s,'Ex 2B','Predict','At sakura time, what three things do you think people do?','Предположите три занятия людей во время цветения сакуры.');speakCard(s,k,[S('What three things do people do at sakura time?','Что люди делают во время цветения?',['I think people …','Maybe they …','They can …'],['Do they …?'],['parks','family','food','photos'])],'Ex 2B');
 next(3);title(s,'Ex 3A','First listening','Listen to the BBC documentary script. Check your ideas in Ex 2B.','Послушайте скрипт BBC и проверьте предположения.');s.append(audioCard('BBC Documentary · 4D · Ex 3A–B',BBC));quiz(s,k,[Q('Main idea',['How to grow cherry trees','When to visit Japan and what to do at sakura time','Winter sports in Japan'],'When to visit Japan and what to do at sakura time')],'Gist');s.append(noteFields('Ex 3A',[['Which of your ideas did you hear?','Какие идеи услышали?','…']]));title(s,'Ex 3B','Listen again','Choose the words and phrases you hear.','Послушайте ещё раз и выберите услышанные слова.');quiz(s,k,[Q('… a pink wave of colour travels from south to north, over … kilometres.',['3,000','13,000'],'3,000'),Q('One is the weather forecast and the other is the … forecast.',['tourist','cherry blossom'],'cherry blossom'),Q('… some women wear … clothes.',['Japanese','traditional'],'traditional'),Q('People buy cherry blossom tea, cherry blossom cakes and cherry blossom … .',['rice','sweets'],'sweets'),Q('Go out early, and find a good place to sit and … the blossoms.',['take photos of','enjoy'],'enjoy'),Q('The blossoms open, and then, about a … later, they begin to fall.',['week','month'],'week')],'Ex 3B');title(s,'Ex 3C','Discuss','Would you like to visit Japan at this time? What’s your favourite season? Why?','Хотели бы посетить Японию в это время? Какое любимое время года и почему?');speakCard(s,k,[S('Would you like to visit Japan at this time? Why/Why not?','Хотели бы посетить Японию? Почему?',['I’d like to … because …','I wouldn’t like to …'],['What would you like to see?'],['flowers','crowds','food']),S('What’s your favourite season? Why?','Какое любимое время года? Почему?',['My favourite season is … because …','I enjoy …'],['What do you do in …?'],['weather','holidays','nature'])],'Ex 3C');s.append(pron('blossom','ˈblɒsəm','цветок / цветение','Ударение на первый слог.','read'));
 next(4);title(s,'Ex 4A','Notice the language','Read the sentences (1–4). Choose the correct words to complete the rules.','Прочитайте предложения и выберите правило.');s.append(UEVisual.dialogue([{speaker:'1',text:'You should stay for a week or two.'},{speaker:'2',text:'You shouldn’t start the day too late.'},{speaker:'3',text:'Go out early, and find a good place to sit.'},{speaker:'4',text:'You should bring some warm clothes.'}]));quiz(s,k,[Q('a Use should for something that is …',['necessary','a good idea'],'a good idea','should — необходимость или совет?'),Q('b Use shouldn’t for something that is …',['a bad idea','not necessary'],'a bad idea'),Q('c Use the imperative (Go) for an …',['answer','instruction'],'instruction'),Q('CCQ: You should stay for a week. Is it a rule?',['Yes','No'],'No')],'Ex 4A');s.append(rules(),pron('should','ʃʊd','следует','l не произносится; короткий /ʊ/.','show',[["shouldn't",'ˈʃʊdnt']]));
-next(5);title(s,'GB 1','Ask the TravelWizard','Complete the conversation with should or shouldn’t and the words in the box.','Дополните диалог should / shouldn’t и словами из рамки.');s.append(UEVisual.callout({title:'Word box',emoji:'💬',text:'bring · go (×2) · spend'}));quiz(s,k,[Q('Wolfe37: We want to travel to Japan in January. 1 ___ we 2 ___ warm clothes?',['Should / bring','Shouldn’t / spend','Should / go'],'Should / bring'),Q('TravelWizard: Yes, you 3 ___. It’s cold then.',['shouldn’t','should'],'should'),Q('Wolfe37: Oh, so maybe we 4 ___ go in January.',['shouldn’t','should'],'shouldn’t'),Q('TravelWizard: No, you 5 ___. You should 6 ___ in spring.',['should / bring','shouldn’t / go','shouldn’t / spend'],'shouldn’t / go'),Q('Wolfe37: OK. 7 ___ we 8 ___ to Kyoto?',['Should / spend','Shouldn’t / bring','Should / go'],'Should / go'),Q('TravelWizard: Yes, you 9 ___. It’s a beautiful city.',['should','shouldn’t'],'should'),Q('Wolfe37: How many days 10 ___ we 11 ___ there?',['shouldn’t / bring','should / spend','should / go'],'should / spend'),Q('TravelWizard: Two or three. You 12 ___ go for only one day. There’s a lot to see.',['should','shouldn’t'],'shouldn’t')],'Grammar Bank 1');title(s,'GB 2','Signs and rules','Look at the pictures and correct the sentences. Use the imperative form.','Посмотрите на знаки и исправьте предложения, используя imperative.');const signs=[['No walk on the grass.','Don’t walk on the grass.'],['Not pick the flowers.','Don’t pick the flowers.'],['Please rubbish in the bin.','Please put rubbish in the bin.'],['In storms, use not mobile phones.','In storms, don’t use mobile phones.'],['Walking this way.','Walk this way.'],['Dangerous hills! No climb.','Dangerous hills! Don’t climb.'],['You go right.','Go right.'],['Please no feed the monkeys.','Please don’t feed the monkeys.']];s.append(UEVisual.tiles(signs.map(([q,a],i)=>({src:PIC['sign'+(i+1)],alt:'Sign '+(i+1),title:(i+1)+'. '+q,text:i===0?a:'Correct the sentence'}))));s.append(ruEn(k,signs.slice(1).map(([q,a])=>({q,a:a.toLowerCase().replace(/[.!]$/,''),why:'Imperative: base verb / Don’t + base verb.',hint:'Use the imperative.'})),'Grammar Bank 2'));
+next(5);title(s,'GB 1','Ask the TravelWizard','Complete the conversation with should or shouldn’t and the words in the box.','Дополните диалог should / shouldn’t и словами из рамки.');s.append(UEVisual.callout({title:'Word box',emoji:'💬',text:'bring · go (×2) · spend'}));quiz(s,k,[Q('Wolfe37: We want to travel to Japan in January. 1 ___ we 2 ___ warm clothes?',['Should / bring','Shouldn’t / spend','Should / go'],'Should / bring'),Q('TravelWizard: Yes, you 3 ___. It’s cold then.',['shouldn’t','should'],'should'),Q('Wolfe37: Oh, so maybe we 4 ___ go in January.',['shouldn’t','should'],'shouldn’t'),Q('TravelWizard: No, you 5 ___. You should 6 ___ in spring.',['should / bring','shouldn’t / go','shouldn’t / spend'],'shouldn’t / go'),Q('Wolfe37: OK. 7 ___ we 8 ___ to Kyoto?',['Should / spend','Shouldn’t / bring','Should / go'],'Should / go'),Q('TravelWizard: Yes, you 9 ___. It’s a beautiful city.',['should','shouldn’t'],'should'),Q('Wolfe37: How many days 10 ___ we 11 ___ there?',['shouldn’t / bring','should / spend','should / go'],'should / spend'),Q('TravelWizard: Two or three. You 12 ___ go for only one day. There’s a lot to see.',['should','shouldn’t'],'shouldn’t')],'Grammar Bank 1');title(s,'GB 2','Signs and rules','Look at the pictures and correct the sentences. Use the imperative form.','Посмотрите на знаки и исправьте предложения, используя imperative.');const signs=[['No walk on the grass.','Don’t walk on the grass.'],['Not pick the flowers.','Don’t pick the flowers.'],['Please rubbish in the bin.','Please put rubbish in the bin.'],['In storms, use not mobile phones.','In storms, don’t use mobile phones.'],['Walking this way.','Walk this way.'],['Dangerous hills! No climb.','Dangerous hills! Don’t climb.'],['You go right.','Go right.'],['Please no feed the monkeys.','Please don’t feed the monkeys.']];s.append(UEVisual.tiles(signs.map(([q,a],i)=>({src:PIC['sign'+(i+1)],alt:'Sign '+(i+1),title:(i+1)+'. '+q,text:i===0?a:'Correct the sentence'}))));s.append(ruEn(k,signs.slice(1).map(([q,a])=>({q,a:a,why:'Imperative: base verb / Don’t + base verb.',hint:'Use the imperative.'})),'Grammar Bank 2'));
 next(6);s.append(UEVisual.tiles([{emoji:'🗾',title:'A tourist in Japan'},{emoji:'🌸',title:'Sakura season'},{emoji:'🧥',title:'What to bring'}]));title(s,'Output','Be a travel adviser','Give at least four pieces of advice. Use should, shouldn’t and imperatives.','Дайте минимум четыре совета. Используйте все три конструкции.');speakCard(s,k,[S('Your friend wants to visit Japan at sakura time. Give advice.','Друг хочет увидеть сакуру. Дайте советы.',['You should + verb …','You shouldn’t + verb …','Verb … / Don’t + verb …','because …'],['When should I come?','How long should I stay?','What should I bring?'],['season','forecast','parks','clothes','time'])],'Travel adviser');s.append(recorder('4D_travel_advice'));
 next(7);wrap(s,k,'Give one positive tip, one negative tip and one instruction without reading the rules.','Дайте положительный совет, отрицательный совет и инструкцию без правил.',['You should …','You shouldn’t …','Don’t …']);
 root.append(UEVisual.banner({title:'Lesson 2 · The best time to visit',text:'Listening → key phrases → speaking → email',emoji:'🧳'}));
@@ -1782,7 +1952,7 @@ next(11);s.append(UEVisual.table(['Function','Key phrase'],[['Best time','You sh
 next(12);title(s,'Ex 6A','Choose a place you know','Make notes to answer the questions in Ex 5A.','Выберите знакомое место и запишите идеи для вопросов из Ex 5A.');s.append(noteFields('Ex 6A',[['Place','Место','…'],['When should I visit?','Когда приехать?','…'],['What can I do there?','Что делать?','…'],['What clothes should I bring?','Что взять?','…']]));title(s,'Ex 6B','Take turns','Ask and answer the questions in Ex 5A. Then ask one more question.','Задайте вопросы и ответьте по очереди. Затем задайте ещё один вопрос.');s.append(UEVisual.steps([{emoji:'📝',title:'Prepare notes'},{emoji:'🗣️',title:'Tourist asks'},{emoji:'🔄',title:'Swap roles'},{emoji:'❓',title:'One more question'}]));speakCard(s,k,[S('You are a local. Recommend the best time to visit your place. Answer the tourist’s three questions.','Вы местный житель. Ответьте на три вопроса туриста.',['You should come in …','It’s … at this time.','You can …','You should bring … because …'],['When should I visit?','What can I do there?','What clothes should I bring?'],['season','weather','sights','food','clothes']),S('Swap roles. Ask your teacher about a different place and ask one more question.','Поменяйтесь ролями. Спросите учителя о другом месте, задайте ещё один вопрос.',['Should I …?','How long should I …?','What can I …?'],['Where should I stay?','How long should I stay?'],['hotel','transport','food'])],'Ex 6B');s.append(recorder('4D_best_time_to_visit'));
 next(13);title(s,'Ex 7A','Read the emails','When does Vicente say is the best month to travel? Why?','Когда, по мнению Vicente, лучше путешествовать? Почему?');s.append(article('Matt → Vicente','Email 1 · Speakout A2 p. 45',MATT),article('Vicente → Matt','Email 2 · Speakout A2 p. 45',VICENTE));quiz(s,k,[Q('When does Vicente recommend travelling?',['October','March','April'],'April'),Q('Why?',['There are fewer tourists and the autumn leaves are beautiful.','The weather is always hot.','There are more tourists.'],'There are fewer tourists and the autumn leaves are beautiful.')],'Ex 7A');s.append(UEVisual.steps([{emoji:'👋',title:'Greeting',text:'Hi … / It’s good to hear from you.'},{emoji:'📅',title:'Best time + reason',text:'I think you should come in … because …'},{emoji:'🏞️',title:'Things to do',text:'You can visit …'},{emoji:'🧥',title:'Clothes',text:'You should bring …'},{emoji:'✉️',title:'Closing',text:'Best wishes, …'}],{title:'Email structure'}));
 next(14);title(s,'Ex 7B','Write a reply','Write a reply to the questions in Matt’s email about your city or region.','Напишите ответ на вопросы Matt о вашем городе или регионе.');s.append(UEVisual.support({language:['Hi Matt,','It’s good to hear from you.','I think you should come in … because …','You can …','You should bring …','Best wishes, …'],questions:['When is the best time to come?','What are some good things to do?','What clothes should I bring?'],ideas:['season','weather','park','museum','local food','clothes']}));s.append(writeBox(k,'Ex 7B','My email to Matt',[['At least 35 words',t=>words(t)>=35],['Greeting and closing',t=>/\b(hi|hello|dear)\b/i.test(t)&&/\b(best wishes|regards|take care|see you)\b/i.test(t)],['Advice with should',t=>/\bshould\b/i.test(t)],['A reason with because',t=>/\bbecause\b/i.test(t)]],'Hi Matt, …',VICENTE.join('\n'),9));s.append(h('p',{class:'small muted'},'Teacher check: answers all 3 questions; clear advice; correct should + verb. · Учитель проверяет содержание, а не только наличие слов.'));title(s,'Ex 7C','Compare replies','Read your teacher’s reply. What advice do you think is really useful?','Прочитайте ответ учителя. Какой совет действительно полезен?');speakCard(s,k,[S('Which advice is really useful? Why?','Какой совет полезен и почему?',['I think … is useful because …','You should …'],['Why is it useful?'],['weather','timing','clothes','activities'])],'Ex 7C');
-next(15);wrap(s,k,'Tell a tourist when to visit, what to do and what to bring.','Расскажите туристу, когда приехать, что делать и что взять.',['You should …','You can …','because …']);practiceGen(s,{key:k,name:'Optional retrieval practice',size:5,words:VOCAB.slice(0,14).map(([w,ru])=>({w,ru})),sentences:[{q:'You ___ bring warm clothes.',options:['should','should to'],answer:'should'},{order:'When should I visit?'},{q:'___ walk on the grass.',options:['Don’t','Not'],answer:'Don’t'}]});glossAll(root);checkYourself(CAN_DO);}
+next(15);wrap(s,k,'Tell a tourist when to visit, what to do and what to bring.','Расскажите туристу, когда приехать, что делать и что взять.',['You should …','You can …','because …']);practiceGen(s,{key:k,name:'Optional retrieval practice',size:5,words:VOCAB.map(([w,ru])=>({w,ru})),sentences:[{q:'You ___ bring warm clothes.',options:['should','should to'],answer:'should'},{order:'When should I visit?'},{q:'___ walk on the grass.',options:['Don’t','Not'],answer:'Don’t'},{q:'You ___ start the day too late.',options:['shouldn’t','should to'],answer:'shouldn’t'},{order:'What clothes should I bring?'},{q:'Please ___ rubbish in the bin.',options:['put','puts'],answer:'put'},{order:'You should bring some warm clothes.'}]});glossAll(root);checkYourself(CAN_DO);}
 
 /* ===== LESSON END ===== */
 function saveAnswers() {
@@ -2039,7 +2209,7 @@ function asFields() { return [...document.querySelectorAll("#studentName, #lesso
 function asWrite() {
   if (AUTOSAVE.replaying || AUTOSAVE.off || !AUTOSAVE.key) return false;
   let ok = false;
-  try { const j = JSON.stringify({ sig: AUTOSAVE.sig, at: Date.now(), log: AUTOSAVE.log }); localStorage.setItem(AUTOSAVE.key, j); ok = localStorage.getItem(AUTOSAVE.key) === j; } catch (e) {}
+  try { const j = JSON.stringify({ sig: AUTOSAVE.sig, at: Date.now(), log: AUTOSAVE.log, practiceMistakes: uePracticeMistakes() }); localStorage.setItem(AUTOSAVE.key, j); ok = localStorage.getItem(AUTOSAVE.key) === j; } catch (e) {}
   try { if (typeof window.ueOnSaved === "function") window.ueOnSaved(ok); } catch (e) {}
   return ok;
 }
@@ -2066,9 +2236,9 @@ function useAutosave() {
   AUTOSAVE.key = "ue-save:" + (LESSON.fileName || location.pathname);
   AUTOSAVE.sig = asScope().length + "/" + asFields().length + "/" + TASKS.reduce((n, t) => n + t.total, 0);
   let saved = null; try { saved = JSON.parse(localStorage.getItem(AUTOSAVE.key) || "null"); } catch (e) {}
-  if (saved && saved.sig === AUTOSAVE.sig && saved.log && saved.log.length) {
+  if (saved && saved.sig === AUTOSAVE.sig && saved.log && (saved.log.length || (saved.practiceMistakes||[]).length)) {
     AUTOSAVE.log = saved.log.slice();
-    const n = asReplay(saved.log); refresh();
+    const n = asReplay(saved.log); ueRestorePracticeMistakes(saved.practiceMistakes); refresh();
     if (n) {
       const bar = h("div", { class: "asbar", role: "status" }, h("span", null, "💾 Welcome back! Your answers are restored. · С возвращением! Ответы восстановлены."),
         h("button", { class: "btn ghost small", type: "button", onclick: () => { if (!confirmAgain.armed) { confirmAgain.armed = true; confirmAgain.textContent = "Sure? Tap again · Точно? Нажми ещё раз"; return; } AUTOSAVE.off = true; try { localStorage.removeItem(AUTOSAVE.key); localStorage.removeItem("ue-sid:" + (LESSON.fileName || location.pathname)); } catch (e) {} location.reload(); } }, "↺ Start again · Начать заново"),
@@ -2198,7 +2368,7 @@ function confetti() {
 
 /* =========================================================
    🎲 PRACTICE GENERATOR · all kits (kids / teens / adults) · since 2026-11-13 (NEW lessons only)
-   Endless rounds of vocabulary + grammar practice, spelling first.
+   Smart Variety v2.0 · shuffled unique source pool across rounds and modes (in-memory session).
    Usage (kids, in BUILD()):  practiceGen(PANEL.x.body, { id:"gen", … })   // coin after the first finished round (reg it!)
    Usage (teens / adults):     practiceGen(hostElement, { key:"k3", name:"KEY 03 · PRACTICE", … })  // progress 1 task, report lines
    Options:
@@ -2235,6 +2405,7 @@ function confetti() {
 .pg-act{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px}`; document.head.appendChild(s); })();
 
 function practiceGen(parent,o){
+  const generatorId=++UE_PG_SEQ;
   const el=(t,c,html)=>{ const e=document.createElement(t); if(c) e.className=c; if(html!=null) e.innerHTML=html; return e; };
   const chime=k=>{ try{ if(typeof window.chime==="function") window.chime(k); else if(k==="no"||k==="bad"){ if(typeof soundNo==="function") soundNo(); } else if(typeof soundOk==="function") soundOk(); }catch(e){} };
   const shake=n=>{ n.classList.remove("shake"); void n.offsetWidth; n.classList.add("shake"); };
@@ -2243,18 +2414,23 @@ function practiceGen(parent,o){
   if(!KIDS&&o&&o.key&&typeof task==="function") task(o.key,1,()=>rounds>0?1:0);
   if(!KIDS&&typeof REPORT!=="undefined") REPORT.push(()=>["== "+((o&&o.name)||"PRACTICE GENERATOR")+" — rounds: "+rounds+(MIS.length?", mistakes: "+MIS.length:"")+" ==",...MIS.slice(-12).map(m=>"  ✗ "+m)]);
   o=Object.assign({size:8,sentences:[],words:[]},o||{});
-  const W=o.words.filter(x=>x&&x.w), SENT=o.sentences||[];
+  const rawW=o.words||[], rawS=o.sentences||[];
   let seed=(Date.now()%2147483647)||7; const rnd=()=>{ seed=(seed*48271)%2147483647; return seed/2147483647; };
   const shuffle=a=>{ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(rnd()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
   const norm=v=>String(v||"").trim().toLowerCase().replace(/[’`]/g,"'").replace(/\s+/g," ").replace(/[.!?]$/,"");
   const isWord=w=>/^[a-z' -]+$/i.test(w);
+  const unique=(xs,key)=>{const m=new Map(); for(const x of xs){const k=key(x); if(k&&!m.has(k))m.set(k,x);} return [...m.values()];};
+  const sentenceKey=s=>"s:"+norm(s.order || String(s.q||"").replace(/…|_{2,}/, typeof s.answer==="number"?(s.options||[])[s.answer]:s.answer));
+  const W=unique(rawW.filter(x=>x&&typeof x.w==="string"&&norm(x.w)),x=>norm(x.w));
+  const SENT=unique(rawS.filter(x=>x&&(typeof x.order==="string"&&x.order.trim()||typeof x.q==="string"&&Array.isArray(x.options)&&x.options.length>1&&(typeof x.answer==="number"?x.options[x.answer]!=null:x.options.includes(x.answer)))),sentenceKey);
+  const seen=new Set(); let previousId=null, runToken=0, baseCount=0, advancing=false;
   const TYPES={ listen:"🎧 Listen and write", gaps:"🔤 Missing letters", scramble:"🧩 Unscramble", ru:"🇷🇺 → 🇬🇧 Write in English", pic:"👀 Look and choose", spell:"✅ Correct spelling", gram:"✍️ Grammar", order:"🧩 Word order" };
   const MODES=[["mix","🎲 Mix",["listen","gaps","scramble","ru","pic","spell","gram","order"]],["spellm","🔤 Spelling",["listen","gaps","scramble","spell"]],["wordsm","👀 Words",["ru","pic","spell"]]].concat(SENT.length?[["gramm","✍️ Grammar",["gram","order"]]]:[]);
-  let mode="mix", round=0, best=0;
+  let mode="mix", round=0, best=0, bestBySize={};
   const card=el("div","pg uet"); parent.appendChild(card);
   card.appendChild(el("p","pg-h","🎲 Practice generator · Тренажёр"));
-  card.appendChild(el("p","pg-ru","Каждый раунд — новые задания на слова урока. Ошибся — слово вернётся в конце раунда. Нажимай «🎲 New round» сколько хочешь!"));
-  const mg=el("div","pg-modes"); MODES.forEach(([k,lab])=>{ const b=el("button","pg-chip"+(k===mode?" on":""),lab); b.type="button"; b.dataset.ue="skip"; b.onclick=()=>{ mode=k; mg.querySelectorAll(".pg-chip").forEach(x=>x.classList.toggle("on",x===b)); start(); }; mg.appendChild(b); }); card.appendChild(mg);
+  card.appendChild(el("p","pg-ru","Новые задания без случайных дублей до исчерпания доступного банка. Ошибки повторяются отдельно в конце раунда. Смена режима сохраняет историю; небольшой банк означает более короткий раунд."));
+  const mg=el("div","pg-modes"); MODES.forEach(([k,lab])=>{ const b=el("button","pg-chip"+(k===mode?" on":""),lab); b.type="button"; b.dataset.ue="skip"; b.onclick=()=>{ if(mode===k)return; mode=k; mg.querySelectorAll(".pg-chip").forEach(x=>x.classList.toggle("on",x===b)); start(); }; mg.appendChild(b); }); card.appendChild(mg);
   const top=el("div","pg-top"), dots=el("div","pg-dots"), box=el("div","pg-box"), fb=el("div","pg-fb"); card.append(top,dots,box,fb);
   let Q=[], qi=0, score=0, res=[], again=[];
   function misspell(w){ const out=new Set(), L=w.split(""), V="aeiou";
@@ -2265,33 +2441,56 @@ function practiceGen(parent,o){
       else if(V.includes(a[i])){ a[i]=V[(V.indexOf(a[i])+1+Math.floor(rnd()*4))%5]; }
       const s=a.join(""); if(s!==w) out.add(s); }
     return [...out]; }
-  function build(){ const types=MODES.find(m=>m[0]===mode)[2].filter(t=>(t!=="gram"&&t!=="order")||SENT.length).filter(t=>t!=="pic"||W.some(x=>x.pic));
-    const items=[]; let ws=shuffle(W), ss=shuffle(SENT), tt=shuffle(types);
-    for(let i=0;i<o.size;i++){ let t=tt[i%tt.length];
-      if(t==="gram"||t==="order"){ const cand=ss.filter(s=>t==="gram"?s.q:s.order); if(!cand.length){ t="listen"; } else { items.push({t,s:cand[i%cand.length]}); continue; } }
-      if(!ws.length) ws=shuffle(W); let w=ws.pop();
-      if(t==="scramble"&&(!isWord(w.w)||/\s/.test(w.w)||w.w.length<3||w.w.length>10)) t="gaps";
-      if(t==="pic"&&!w.pic){ const pw=W.filter(x=>x.pic); w=pw[Math.floor(rnd()*pw.length)]; }
-      items.push({t,w}); }
-    return items; }
-  function start(){ round++; Q=build(); qi=0; score=0; res=Q.map(()=>""); again=[]; fb.textContent=""; show(); }
-  function paintTop(){ top.innerHTML=`<span>Round ${round}${best?` · best ${best}/${o.size}`:""}</span><span>${Math.min(qi+1,Q.length)} / ${Q.length}</span>`; dots.innerHTML=Q.map((_,i)=>`<i class="${res[i]}${i===qi?" now":""}"></i>`).join(""); }
-  function next(okFirst){ if(qi<o.size) res[qi]=okFirst?"ok":"no"; if(okFirst&&qi<o.size) score++; if(!okFirst&&qi<o.size) again.push(Q[qi]); qi++;
-    if(qi===o.size&&again.length){ Q=Q.concat(again.map(x=>Object.assign({},x,{again:1}))); res=res.concat(again.map(()=>"")); }
-    setTimeout(()=>{ fb.textContent=""; show(); },650); }
-  function finish(){ best=Math.max(best,score); paintTop(); box.innerHTML=`<div class="pg-end">Round ${round} finished!<br><b>${score} / ${o.size}</b><br>${score===o.size?"🌟 Perfect!":score>=o.size-2?"👍 Great!":"💪 Try another round!"}</div>`;
+  function build(){
+    const types=MODES.find(m=>m[0]===mode)[2];
+    const pool=[...W.map(w=>({id:"w:"+norm(w.w),w,types:types.filter(t=>["listen","spell"].includes(t)||t==="gaps"&&/[a-z].*[a-z]/i.test(w.w)||t==="scramble"&&isWord(w.w)&&!/[\s'-]/.test(w.w)&&w.w.length>=3&&w.w.length<=10||t==="ru"&&w.ru||t==="pic"&&w.pic)})),
+      ...SENT.map(s=>({id:sentenceKey(s),s,types:types.filter(t=>t==="gram"&&s.q||t==="order"&&s.order)}))].filter(x=>x.types.length);
+    const count=Math.min(Math.max(1,Math.floor(Number(o.size)||8)),pool.length), items=[], used=new Set(), planned=new Set(seen), tt=shuffle(types);
+    for(let i=0;i<count;i++){
+      let fresh=pool.filter(x=>!used.has(x.id)&&!planned.has(x.id)), reset=null;
+      // Exhaust the selected mode's compatible pool before starting another cycle.
+      if(!fresh.length){reset=pool.map(x=>x.id);reset.forEach(id=>planned.delete(id));fresh=pool.filter(x=>!used.has(x.id));}
+      const last=items.length?items[items.length-1].id:previousId;
+      if(fresh.some(x=>x.id!==last))fresh=fresh.filter(x=>x.id!==last);
+      const wanted=tt[i%tt.length], preferred=fresh.filter(x=>x.types.includes(wanted));
+      const x=shuffle(preferred.length?preferred:fresh)[0]; if(!x)break;
+      const t=x.types.includes(wanted)?wanted:shuffle(x.types)[0];
+      items.push({t,w:x.w,s:x.s,id:x.id,reset}); used.add(x.id);planned.add(x.id);
+    }
+    return items;
+  }
+  function start(){runToken++;advancing=false;round++;Q=build();baseCount=Q.length;qi=0;score=0;res=Q.map(()=>"");again=[];fb.textContent="";best=bestBySize[baseCount]||0;
+    if(!baseCount){top.textContent="";dots.textContent="";box.textContent="No practice items in this mode. Choose another mode. · В этом режиме нет заданий.";return;}show();}
+  function paintTop(){ top.innerHTML=`<span>Round ${round}${best?` · best ${best}/${baseCount}`:""}</span><span>${Math.min(qi+1,Q.length)} / ${Q.length}</span>`; dots.innerHTML=Q.map((_,i)=>`<i class="${res[i]}${i===qi?" now":""}"></i>`).join(""); }
+  function next(okFirst,selfAssessed){ if(advancing)return; advancing=true; const token=runToken; if(qi<baseCount) res[qi]=okFirst?"ok":selfAssessed?"review":"no"; if(okFirst&&qi<baseCount) score++; if(!okFirst&&qi<baseCount) again.push(Q[qi]); qi++;
+    if(qi===baseCount&&again.length){ Q=Q.concat(again.map(x=>Object.assign({},x,{again:1}))); res=res.concat(again.map(()=>"")); }
+    setTimeout(()=>{ if(token!==runToken)return;advancing=false;fb.textContent=""; show(); },650); }
+  function finish(){ best=Math.max(best,score);bestBySize[baseCount]=best; paintTop(); box.innerHTML=`<div class="pg-end">Round ${round} finished!<br><b>${score} / ${baseCount}</b><br>${score===baseCount?"🌟 Perfect!":score>=baseCount-2?"👍 Great!":"💪 Try another round!"}</div>`;
     const act=el("div","pg-act"), nb=el("button","pg-btn","🎲 New round"); nb.type="button"; nb.dataset.ue="skip"; nb.onclick=start; act.appendChild(nb); box.appendChild(act);
     chime("badge"); rounds++; try{ localStorage.setItem(SK,rounds); }catch(e){} if(KIDS&&o.id&&!done.has(o.id)) award(o.id,nb); else if(!KIDS){ try{ refresh(); }catch(e){} } }
-  function input(ans,onOk,label,w){ const row=el("div","pg-in"), inp=el("input"), ck=el("button","pg-btn","Check ✓"); inp.type="text"; inp.autocomplete="off"; inp.spellcheck=false; inp.setAttribute("autocapitalize","off"); inp.placeholder="write here"; ck.type="button"; ck.dataset.ue="skip"; row.append(inp,ck); box.appendChild(row);
-    let tries=0; const go=()=>{ if(inp.disabled) return; if(norm(inp.value)===norm(ans)){ inp.disabled=true; ck.disabled=true; good(ans,tries===0); } else { tries++; ueWrong("pg-"+label,inp.value,ans,label); shake(inp); chime("bad");
-      if(tries>=2){ inp.disabled=true; ck.disabled=true; fb.className="pg-fb no"; fb.textContent="✗ "+ans+" — запомни!"; speakW(ans); setTimeout(()=>next(false),900); } else { fb.className="pg-fb no"; fb.textContent="✗ Try again!"+(w&&w.ru&&label!=="ru"?" 💡 "+w.ru:" 💡 "+ans[0]+"…"); } } };
-    ck.onclick=go; inp.onkeydown=e=>{ if(e.key==="Enter") go(); }; setTimeout(()=>{ try{ inp.focus({preventScroll:true}); }catch(e){} },50); }
+  function input(ans,onOk,label,w){
+    const row=el("div","pg-in"), inp=el("input"), reveal=el("button","pg-btn","👀 Show model answer");
+    inp.type="text";inp.autocomplete="off";inp.placeholder="Write your answer…";inp.setAttribute("aria-label","Your answer");reveal.type="button";reveal.dataset.ue="skip";reveal.setAttribute("aria-expanded","false");row.append(inp,reveal);box.appendChild(row);
+    const model=el("div","model"),actions=el("div","pg-act"),yes=el("button","pg-btn","✓ My answer is correct"),no=el("button","pg-btn","↻ Needs practice");
+    const note=el("div","ue-self-notice"),retryBox=el("div","ue-self-retry"),retry=el("textarea","ue-answer ue-answer-wide"),tryBtn=el("button","pg-btn","✍️ Try again"),later=el("button","pg-btn","Review later"),confirm=el("button","pg-btn","✓ I've corrected my answer"),defer=el("button","pg-btn","Review later");
+    note.append(el("p","","💡 Notice & correct · Сравни с образцом и исправь ответ."),tryBtn,later);retry.rows=2;retry.placeholder="Write your corrected answer…";retry.setAttribute("aria-label","Corrected answer");retryBox.append(retry,confirm,defer);note.hidden=retryBox.hidden=true;
+    model.textContent=ans;model.hidden=true;actions.hidden=true;[yes,no,tryBtn,later,confirm,defer].forEach(b=>{b.type="button";b.dataset.ue="skip";});actions.append(yes,no);box.append(model,actions,note,retryBox);
+    const source=Q[qi], id="pg-"+generatorId+"-"+source.id;let marked=false;
+    function record(c){ueMistakeRecord(id,{section:o.name||"Practice Generator",label:TYPES[label]+(w&&w.ru?" · "+w.ru:""),original:inp.value,models:[ans],corrected:c,practice:true});if(typeof window.ueSaveNow==="function")window.ueSaveNow();}
+    function paint(){yes.disabled=no.disabled=!inp.value.trim();confirm.disabled=!retry.value.trim();}inp.addEventListener("input",paint);retry.addEventListener("input",paint);paint();
+    reveal.onclick=()=>{model.hidden=!model.hidden;actions.hidden=model.hidden||marked;reveal.setAttribute("aria-expanded",String(!model.hidden));reveal.textContent=model.hidden?"👀 Show model answer":"Hide model answer";paint();};
+    yes.onclick=()=>{if(advancing||marked||model.hidden||!inp.value.trim())return;marked=true; if(UE_MISTAKES.has(id))record(inp.value);fb.textContent="✓ Self-checked";next(true,true);};
+    no.onclick=()=>{if(advancing||marked||model.hidden||!inp.value.trim())return;marked=true;inp.disabled=true;actions.hidden=true;note.hidden=false;record("");};
+    tryBtn.onclick=()=>{note.hidden=true;retryBox.hidden=false;model.hidden=true;reveal.textContent="👀 Show model answer";reveal.setAttribute("aria-expanded","false");retry.focus();};
+    function finishCorrection(c){if(advancing||!marked)return;record(c);fb.textContent=c?"✓ Corrected · Исправлено":"↻ Saved in Mistake Bank";next(false,true);}
+    confirm.onclick=()=>{if(retry.value.trim())finishCorrection(retry.value);};later.onclick=defer.onclick=()=>finishCorrection("");
+  }
   function speakW(t){ try{ speak(t); }catch(e){} }
   function good(ans,first){ chime("ok"); fb.className="pg-fb ok"; fb.textContent="✓ "+ans; speakW(ans); next(first); }
   function opts(list,ans,label){ const g=el("div","pg-opts"); let tries=0; list.forEach(x=>{ const b=el("button","",x); b.type="button"; b.dataset.ue="skip"; b.onclick=()=>{ if(g.dataset.done) return; if(x===ans){ g.dataset.done=1; b.classList.add("ok"); good(ans,tries===0); } else { tries++; b.classList.add("no"); b.disabled=true; shake(b); chime("bad"); ueWrong("pg-"+label,x,ans,label); } }; g.appendChild(b); }); box.appendChild(g); }
   function tiles(parts,ans,label,joiner){ const a=el("div","pg-ans"), t=el("div","pg-tiles"); box.append(a,t); let k=0, err=0; let order=shuffle(parts.map((_,i)=>i)); if(parts.length>1&&order.every((v,i)=>v===i)) order=order.reverse();
-    order.forEach(i=>{ const b=el("button","",parts[i]); b.type="button"; b.dataset.ue="skip"; b.onclick=()=>{ if(parts[i]===parts[k]){ b.classList.add("used"); a.appendChild(el("span","",parts[i])); k++; if(k===parts.length) good(ans,err===0); } else { err++; shake(b); chime("bad"); if(err===1) ueWrong("pg-"+label,parts[i],ans,label); } }; t.appendChild(b); }); }
-  function show(){ if(qi>=Q.length) return finish(); paintTop(); const it=Q[qi]; box.innerHTML=`<p class="pg-lab">${TYPES[it.t]}${it.again?" · again":""}</p>`; const w=it.w;
+    order.forEach(i=>{ const b=el("button","",parts[i]); b.type="button"; b.dataset.ue="skip"; b.onclick=()=>{ if(advancing||b.classList.contains("used"))return; if(parts[i]===parts[k]){ b.classList.add("used"); a.appendChild(el("span","",parts[i])); k++; if(k===parts.length) good(ans,err===0); } else { err++; shake(b); chime("bad"); if(err===1) ueWrong("pg-"+label,parts[i],ans,label); } }; t.appendChild(b); }); }
+  function show(){ if(qi>=Q.length) return finish(); paintTop(); const it=Q[qi]; if(!it.again){if(it.reset)it.reset.forEach(id=>seen.delete(id));seen.add(it.id);previousId=it.id;} box.innerHTML=`<p class="pg-lab">${TYPES[it.t]}${it.again?" · again":""}</p>`; const w=it.w;
     const say=t=>{ const b=el("button","pg-btn pg-big","🔊"); b.type="button"; b.dataset.ue="skip"; b.setAttribute("aria-label","Listen"); b.onclick=()=>speakW(t); return b; };
     if(it.t==="listen"){ box.appendChild(say(w.w)); box.appendChild(el("p","pg-ru","Нажми 🔊, послушай и напиши слово.")); input(w.w,null,"listen",w); }
     else if(it.t==="gaps"){ const L=w.w.split(""), idx=L.map((c,i)=>i).filter(i=>i>0&&/[a-z]/i.test(L[i])); const n=Math.max(1,Math.round(idx.length*0.45)); const hide=new Set(shuffle(idx).slice(0,n));
@@ -2303,6 +2502,7 @@ function practiceGen(parent,o){
     else if(it.t==="gram"){ const s=it.s, ga=typeof s.answer==="number"?s.options[s.answer]:s.answer; box.appendChild(el("div","pg-prompt pg-rup gl",s.q)); const full=s.q.replace(/…|_{2,}/,ga); opts(shuffle(s.options.slice()),ga,"gram"); box.dataset.full=full; }
     else if(it.t==="order"){ const s=it.s; box.appendChild(el("p","pg-ru","Собери предложение.")); tiles(s.order.split(" "),s.order,"order"); }
   }
+  TEXT_FIELDS.push({section:o.name||"Practice Generator",label:"Self-assessed corrections · Самопроверка",el:{get value(){return uePracticeMistakes().filter(x=>x.id.startsWith("pg-"+generatorId+"-")).map(x=>x.label+": "+x.original+" | Model: "+x.models.join(" / ")+" | Correction: "+(x.corrected||"to review")).join("\n");}}});
   start();
   return card; }
 
@@ -2650,6 +2850,7 @@ function uetPronInit() {
   document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("uet-ps")) { e.preventDefault(); act(e.target); } });
 }
 
+useMistakeBank();
 useReportCard();
 useReview();
 useTools();
