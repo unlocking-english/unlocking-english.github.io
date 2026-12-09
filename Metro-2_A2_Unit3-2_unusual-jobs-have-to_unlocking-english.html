@@ -402,6 +402,92 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--coffee);bo
   .picq .pq{padding:var(--space-3)}
 }
 </style>
+<style id="metro32-restored-color">:root{--m32-peach:#F9E9DC;--m32-blue:#E1EDF7;--m32-green:#E4EFDF;--m32-lilac:#EEE5F4;--m32-yellow:#FFF1CB}
+/* Metro 3.2: restore the approved colourful visual treatment.
+   Existing lesson structure, JS, glossary and seasonal engine are untouched. */
+#lesson .uev {
+  --uev-peach:var(--m32-peach);--uev-blue:var(--m32-blue);
+  --uev-green:var(--m32-green);--uev-lilac:var(--m32-lilac);
+  --uev-yellow:var(--m32-yellow);--uev-ink:var(--ink);
+}
+#lesson .uev-peach{--uev-color:var(--m32-peach)}
+#lesson .uev-blue{--uev-color:var(--m32-blue)}
+#lesson .uev-green{--uev-color:var(--m32-green)}
+#lesson .uev-lilac{--uev-color:var(--m32-lilac)}
+#lesson .uev-yellow{--uev-color:var(--m32-yellow)}
+#heroPics .hpe{font-size:32px;width:62px;height:62px;background:var(--m32-peach);border:1px solid var(--line)}
+#heroPics .hpe:nth-child(2n){background:var(--m32-blue)}
+#heroPics .hpe:nth-child(3n){background:var(--m32-yellow)}
+#lesson .key-head .sticker{position:relative;background:linear-gradient(145deg,var(--paper),var(--mist));box-shadow:0 4px 0 var(--line)}
+#lesson .key-head .sticker::after{content:"⭐";position:absolute;right:-8px;bottom:-7px;display:grid;place-items:center;width:34px;height:34px;font-size:22px;background:var(--paper);border:1px solid var(--line);border-radius:50%;pointer-events:none}
+#lesson #k1 .sticker::after{content:"💬"}
+#lesson #k2 .sticker::after{content:"🔎"}
+#lesson #k3 .sticker::after{content:"📖"}
+#lesson #k4 .sticker::after{content:"🧩"}
+#lesson #k5 .sticker::after{content:"✏️"}
+#lesson #k6 .sticker::after{content:"🏠"}
+#lesson #k7 .sticker::after{content:"🎤"}
+#lesson #k8 .sticker::after{content:"🏆"}
+#lesson .stage{border-radius:14px;background:linear-gradient(90deg,var(--sand),var(--mist));padding:10px 14px}
+#lesson .uev-grid{gap:12px}
+#lesson .uev-tile{background:var(--uev-color,var(--m32-peach));border:1px solid var(--line);border-radius:16px;padding:18px 10px;gap:9px;box-shadow:var(--shadow-card);color:var(--ink)}
+#lesson .uev-tile .uev-media{background:transparent;min-height:55px}
+#lesson .uev-tile .uev-media .uev-emoji{font-size:48px}
+#lesson .uev-tile .uev-label{font:600 15px/1.45 var(--f-sans);color:var(--ink)}
+#lesson #k7 .uev-tile{min-height:148px;justify-content:center}
+#lesson #k7 .uev-tile .uev-emoji{font-size:62px}
+#lesson #k2 .uev-tile{padding:9px}
+#lesson #k2 .uev-tile .uev-img{aspect-ratio:4/3;object-fit:cover;max-height:none}
+#lesson .uev-article{background:var(--paper);border:1px solid var(--line);border-left:5px solid #C6A289;box-shadow:var(--shadow-card);border-radius:16px;overflow:visible}
+#lesson .uev-article.uev-blue{border-left-color:#8EB6D0}
+#lesson .uev-article.uev-yellow{border-left-color:#DBB864}
+#lesson .uev-articlehead{background:var(--uev-color,var(--m32-peach));border-radius:12px;padding:12px 15px}
+#lesson .uev-editorial{display:block;padding:24px}
+#lesson .uev-editorial>.uev-articlehead{flex-direction:row;align-items:center;min-height:0;margin-bottom:16px;gap:16px}
+#lesson .uev-editorial>.uev-articlehead .uev-media{flex:0 0 108px;width:108px;min-height:0}
+#lesson .uev-editorial>.uev-articlehead .uev-img{width:108px;height:86px;object-fit:cover;border-radius:10px}
+#lesson .uev-editorial>.uev-articlehead .uev-title{font:600 28px/34px var(--f-display)}
+#lesson .uev-articlebody{max-width:78ch}
+#lesson .uev-articlebody p{font-size:16px;line-height:1.85;font-weight:500;margin:16px 0}
+#lesson .uev-articlebody p:last-child{background:var(--besh);padding:14px 16px;border-radius:10px;margin-bottom:0}
+#lesson .uev-bubble{background:var(--m32-blue);border-radius:16px;padding:12px 16px;max-width:88%}
+#lesson .uev-bubble:nth-child(odd){background:var(--m32-peach);justify-self:end}
+#lesson .uev-bubble:nth-child(even){background:var(--m32-blue);justify-self:start}
+#lesson .uev-speaker{color:var(--espresso);font-size:13px}
+#lesson .m32-reference{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--denim);border-radius:16px;padding:20px;margin:16px 0;box-shadow:var(--shadow-card)}
+#lesson .m32-reference .uev-title{font:600 24px/30px var(--f-display)}
+#lesson .m32-reference .uev-tile.uev-green{background:var(--m32-green)}
+#lesson .m32-reference .uev-tile.uev-blue{background:var(--m32-blue)}
+#lesson .m32-reference .uev-tile{padding:15px;text-align:left}
+#lesson .m32-reference .uev-tile .uev-media{min-height:30px;justify-content:start}
+#lesson .m32-reference .uev-tile .uev-emoji{font-size:28px}
+#lesson .m32-reference .uev-table{font-size:14px;line-height:1.55}
+#lesson .m32-reference .uev-table thead th{background:var(--sand)}
+#lesson .m32-reference .uev-table tbody tr:nth-child(1){background:var(--m32-green)}
+#lesson .m32-reference .uev-table tbody tr:nth-child(2){background:var(--m32-blue)}
+#lesson .m32-reference .uev-table tbody tr:nth-child(3){background:var(--m32-lilac)}
+#lesson .m32-reference .uev-table tbody th{background:transparent}
+#lesson .m32-reference .uev-table strong{color:var(--espresso);font-weight:800;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--hazelnut)}
+#lesson .uev-formulapart{background:var(--uev-color,var(--m32-blue))}
+#lesson .uev-note,#lesson .uev-callout.uev-yellow{background:var(--m32-yellow)}
+#lesson .uev-steps li,#lesson .uev-routegrid li{background:var(--uev-color,var(--m32-blue));border:1px solid var(--line)}
+#lesson .uev-steps .uev-emoji{font-size:32px}
+#lesson #k5 .isent{padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--besh);margin-bottom:9px}
+#lesson #k5 .isent:nth-child(even){background:var(--mist)}
+@media(max-width:620px){
+ #heroPics .hpe{font-size:25px;width:47px;height:47px}
+ #lesson .uev-tile{padding:12px 8px}
+ #lesson .uev-tile .uev-media .uev-emoji{font-size:36px}
+ #lesson #k7 .uev-tile .uev-emoji{font-size:44px}
+ #lesson .uev-editorial{padding:16px}
+ #lesson .uev-editorial>.uev-articlehead{gap:10px;padding:10px}
+ #lesson .uev-editorial>.uev-articlehead .uev-media{flex-basis:76px;width:76px}
+ #lesson .uev-editorial>.uev-articlehead .uev-img{width:76px;height:66px}
+ #lesson .uev-editorial>.uev-articlehead .uev-title{font-size:23px;line-height:1.25}
+ #lesson .m32-reference{padding:12px}
+ #lesson .m32-reference .uev-table th,#lesson .m32-reference .uev-table td{padding:8px;font-size:12px}
+}
+</style>
 </head>
 <body>
 <div class="topbar" aria-hidden="true"><div id="topbar"></div></div>
