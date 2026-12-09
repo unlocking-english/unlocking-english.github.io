@@ -1,5 +1,7 @@
 {
  "fix": {
+  "Kids-Box-2_Unit7_at-the-farm.html": {"dir":"Kid's Box","level":"Kid's Box 2","type":"lessons","title":"Unit 7 · At the Farm","unit":{"k":7,"label":"Unit 7"}},
+  "Kids-Box-2_Unit7_at-the-farm-homework.html": {"dir":"Kid's Box","level":"Kid's Box 2","type":"homework","title":"Unit 7 · At the Farm · Homework","unit":{"k":7,"label":"Unit 7"}},
   "Spotlight-4_Unit6A-6B_make-a-meal-of-it-shopping-prices.html": {"dir":"Spotlight","level":"Spotlight 4","type":"lessons","title":"Unit 6A–6B · Make a meal of it! · Shopping & prices","routeLesson":"3|Units 5–6"},
   "Spotlight-5_Unit4A_my-family.html": {"dir":"Spotlight","level":"Spotlight 5","type":"lessons","title":"4a · My family!","routeLesson":"4|4a"},
     "Speakout-A2plus_Unit2B_oops-air-travel-airport_lesson1_unlocking-english.html": {"dir":"Speakout","level":"A2+","type":"lessons","title":"Unit 2B · Oops! · Lesson 1 · Air travel & airport","routeLesson":"2|2B"},
