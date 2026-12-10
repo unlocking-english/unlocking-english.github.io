@@ -1,5 +1,19 @@
 {
   "fix": {
+    "Get-Involved-B1_Unit3_modal-verbs_unlocking-english.html": {
+      "dir": "Get Involved",
+      "level": "B1",
+      "type": "lessons",
+      "title": "Unit 3 · Modal verbs",
+      "routeLesson": "3|3·G1"
+    },
+    "Get-Involved-B1_Unit3_modal-verbs-homework_unlocking-english.html": {
+      "dir": "Get Involved",
+      "level": "B1",
+      "type": "homework",
+      "title": "Unit 3 · Modal verbs · Homework",
+      "routeLesson": "3|3·G1"
+    },
     "Speakout-A2_Unit4D_sakura-time-homework_unlocking-english.html": {"dir":"Speakout","level":"A2","type":"homework","title":"4D · Sakura time · Homework","routeLesson":"4|4D"},
     "Speakout-A2_Unit4D_sakura-time_unlocking-english.html": {"dir":"Speakout","level":"A2","type":"lessons","title":"4D · Sakura time","routeLesson":"4|4D"},
   "Metro-2_A2_Unit3-2_unusual-jobs-have-to_unlocking-english.html": {"dir":"Metro","level":"Metro 2","type":"lessons","title":"3.2 · Is that REALLY a job? / have to / don't have to","routeLesson":"3|3.2"},
