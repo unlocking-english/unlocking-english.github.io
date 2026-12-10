@@ -2786,45 +2786,60 @@ useMotivation();
 <style id="ue-panorama-style">
 /* Local view layer only; the original lesson engine and activity DOM remain intact. */
 html.ue-pano,html.ue-pano body{height:100%;overflow:hidden;overscroll-behavior:none;scroll-behavior:auto}
-.ue-pano body{background:var(--besh);background-image:none}
-.ue-pano #ue-pano-viewport{position:fixed;inset:64px 0 76px;overflow:hidden;overflow:clip;touch-action:none;isolation:isolate;background-color:var(--besh);background-image:radial-gradient(var(--hazelnut) 0.8px,transparent 0.8px);background-size:22px 22px;cursor:grab}
+.ue-pano body{background-color:var(--besh)}
+.ue-pano #ue-pano-viewport{position:fixed;top:86px;left:0;right:0;bottom:76px;overflow:hidden;overflow:clip;touch-action:none;isolation:isolate;background-color:var(--besh);background-image:inherit;background-size:inherit;background-position:inherit;background-repeat:inherit;background-attachment:scroll;cursor:grab}
 .ue-pano #ue-pano-viewport.grabbing,.ue-pano #ue-pano-viewport.grabbing *{cursor:grabbing!important;user-select:none!important}
 .ue-pano #ue-pano-viewport.hand-mode,.ue-pano #ue-pano-viewport.hand-mode *{cursor:grab!important}
-#ue-pano-stage{position:absolute;top:0;left:0;transform-origin:0 0;width:max-content;will-change:transform;display:flex;align-items:flex-start;gap:32px;padding:42px 48px 54px;cursor:default}
+#ue-pano-stage{position:absolute;top:0;left:0;transform-origin:0 0;width:max-content;will-change:transform;display:flex;align-items:flex-start;gap:48px;padding:46px 52px 58px;cursor:default}
 .ue-pano #ue-pano-stage>.wrap{max-width:none;margin:0;padding:0;flex:none}
-.ue-pano #ue-pano-stage>header.wrap{width:690px}
-.ue-pano #ue-pano-stage>header .hero{grid-template-columns:1fr;margin:0;padding:32px;gap:22px}
-.ue-pano #ue-pano-stage>header .hero-side{order:initial;align-items:stretch}
-.ue-pano #ue-pano-stage>header .logo-box img{width:240px}
+.ue-pano #ue-pano-stage>header.wrap{width:800px}
+.ue-pano #ue-pano-stage>header .hero{grid-template-columns:minmax(0,1fr);margin:0;padding:34px 36px 30px;gap:30px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow-card)}
+.ue-pano #ue-pano-stage>header .hero>div:first-child{min-width:0}
+.ue-pano #ue-pano-stage>header .hero-side{display:grid;grid-template-columns:minmax(290px,1fr) minmax(0,1fr);grid-template-rows:auto auto;column-gap:24px;row-gap:12px;align-items:center;width:100%;min-width:0;order:initial}
+.ue-pano #ue-pano-stage>header .hero-side .logo-box{grid-column:1;grid-row:1;justify-self:center;align-self:end}
+.ue-pano #ue-pano-stage>header .hero-side .vktop{grid-column:1;grid-row:2;justify-self:center;align-self:start;margin-top:0;white-space:nowrap}
+.ue-pano #ue-pano-stage>header .hero-side .name-box{grid-column:2;grid-row:1 / span 2;min-width:0;align-self:center}
+.ue-pano #ue-pano-stage>header .logo-box img{width:280px;max-width:100%;height:auto}
 .ue-pano #ue-pano-stage>header .hero .title{font-size:48px;line-height:1.12}
-.ue-pano #lesson{display:grid;grid-template-columns:repeat(6,900px) 740px;align-items:start;gap:32px;max-width:none!important;width:max-content;position:relative}
+.ue-pano #ue-pano-stage>header .hero .subtitle{max-width:760px}
+.ue-pano .pano-overview-card{margin-top:8px;background:rgba(242,238,233,.92);border:1px solid rgba(111,88,69,.12);border-radius:30px;padding:34px 36px 28px;box-shadow:0 14px 34px rgba(74,52,38,.06);max-width:920px}
+.ue-pano .pano-overview-head{margin:0 0 28px;font:600 22px/1.2 var(--f-display);letter-spacing:.3px;text-transform:uppercase;color:var(--coffee)}
+.ue-pano .pano-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 38px}
+.ue-pano .pano-overview-item{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0;text-decoration:none;color:inherit;padding:0;border:0;background:none}
+.ue-pano .pano-overview-item:hover .pano-overview-label{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.ue-pano .pano-overview-key{font:700 11px/1 var(--f-sans);letter-spacing:1.6px;text-transform:uppercase;color:var(--hazelnut)}
+.ue-pano .pano-overview-label{font:600 21px/1.2 var(--f-display);color:var(--ink)}
+.ue-pano .pano-overview-bars{display:flex;flex-direction:column;gap:9px;width:100%;max-width:260px}
+.ue-pano .pano-overview-bars span{display:block;height:18px;border-radius:6px;background:#e8eff5}
+.ue-pano .pano-overview-bars span:nth-child(2){height:10px;width:78%;background:#d8c9bd}
+.ue-pano .pano-overview-bars span:nth-child(3){height:8px;width:92%;background:#e5dfd6}
+.ue-pano .pano-overview-note{margin:26px 0 0;font:500 16px/1.45 var(--f-sans);color:var(--muted)}
+/* Independent columns: each lower key follows its own upper key, not the tallest item in a shared row. */
+.ue-pano #lesson{display:grid;grid-template-columns:2496px;align-items:start;gap:24px;max-width:none!important;width:2496px;position:relative}
 .ue-pano #lesson>.divider{display:none}
-.ue-pano #lesson>.key,.ue-pano .pano-summary{min-width:0;margin:0!important;padding:25px;background:color-mix(in srgb,var(--paper) 69%,var(--besh));border:1px solid var(--line);border-radius:28px;box-shadow:0 6px 22px rgba(74,52,38,.10);scroll-margin:0}
-.ue-pano #lesson>.key .card{box-shadow:0 2px 9px rgba(74,52,38,.06)}
-.ue-pano #lesson>#k1{grid-column:1;grid-row:1}
-.ue-pano #lesson>#k2{grid-column:2;grid-row:1}
-.ue-pano #lesson>#k3{grid-column:3;grid-row:1}
-.ue-pano #lesson>#k4{grid-column:4;grid-row:1}
-.ue-pano #lesson>#k5{grid-column:5;grid-row:1}
-.ue-pano #lesson>#k6{grid-column:6;grid-row:1}
-.ue-pano #lesson>.pano-summary{grid-column:7;grid-row:1;display:flex;flex-direction:column;gap:20px}
+.ue-pano #lesson .pano-keyfield{display:block;width:2496px;position:relative;padding:0;margin:0;--pano-col:800px;--pano-gutter:48px;--pano-vgap:48px}
+.ue-pano #lesson .pano-keyfield>.key,.ue-pano #lesson .pano-keyfield>.pano-summary,.ue-pano #lesson .pano-keyfield>.pano-end{min-width:0;width:var(--pano-col);margin:0!important;padding:0;background:none;border:0;border-radius:0;box-shadow:none;scroll-margin:0;position:absolute!important;transform:none;display:block}
+.ue-pano #lesson .pano-keyfield>.pano-summary{display:flex;flex-direction:column;gap:20px}
 .ue-pano .pano-summary>.key,.ue-pano .pano-summary>.ue-mistake-bank{margin:0!important}
-.ue-pano #lesson>.asbar{grid-column:1/-1;grid-row:2;max-width:880px}
-.ue-pano #lesson>.uet-bar,.ue-pano #lesson>.bank{grid-column:1/-1;grid-row:auto;max-width:880px}
+.ue-pano #lesson .pano-keyfield>.key::before,.ue-pano #lesson .pano-keyfield>.pano-summary::before{content:none}
+.ue-pano #lesson>.asbar,.ue-pano #lesson>.uet-bar,.ue-pano #lesson>.bank{grid-column:1/-1;max-width:940px}
 .ue-pano #lesson .key-head{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:20px}
 .ue-pano #lesson .key-head .sticker{width:72px;height:72px}
 .ue-pano #lesson .section-title{font-size:33px;line-height:1.2}
 .ue-pano #ue-pano-stage .pano-frame{min-width:0;position:relative}
 .pano-frame-label{display:block;font-size:13px;line-height:18px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--coffee);margin:0 0 12px}
-.ue-pano #ue-pano-stage>.pano-end{width:650px;flex:none}
+.ue-pano #ue-pano-stage .pano-end{width:800px;flex:none}
 .ue-pano .pano-end>.wrap{max-width:none;padding:0;margin:0}
 .ue-pano .pano-end .final{margin:0}
 .ue-pano .pano-end .footer{margin-top:24px;border-radius:24px;padding:24px}
 .ue-pano .pano-end .footer .wrap{padding:0}
-.ue-pano nav.ribbon{position:fixed!important;top:3px;left:0;right:0;margin:0;z-index:80;display:flex;align-items:center;min-height:58px;padding:0 14px;gap:10px;box-shadow:0 2px 14px rgba(74,52,38,.08)}
-.ue-pano nav.ribbon #ribbon{margin:0;padding:10px 0;max-width:none;flex:1;min-width:0;scrollbar-width:none;overflow-x:auto}
+.ue-pano nav.ribbon{position:fixed!important;top:3px;left:0;right:0;margin:0;z-index:80;display:flex;align-items:flex-start;flex-wrap:wrap;min-height:58px;padding:8px 14px 10px;gap:10px;box-shadow:0 2px 14px rgba(74,52,38,.08)}
+.ue-pano nav.ribbon #ribbon{margin:0;padding:4px 0;max-width:none;flex:1;min-width:0;display:flex;align-items:center;align-content:flex-start;gap:8px;flex-wrap:wrap;scrollbar-width:none;overflow:visible}
 .ue-pano nav.ribbon #ribbon::-webkit-scrollbar{display:none}
+.ue-pano nav.ribbon #ribbon.has-timer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ue-pano nav.ribbon .keypill{flex:none}
 .ue-pano nav.ribbon .keypill.pano-current{border-color:var(--coffee);box-shadow:inset 0 -2px var(--coffee)}
+.ue-pano nav.ribbon .lt-timer{position:static!important;right:auto!important;margin-left:auto;flex:0 0 auto;box-shadow:none;background:var(--paper)}
 .pano-brand{white-space:nowrap;display:flex;flex-direction:column;font-size:11px;font-weight:700;color:var(--coffee);line-height:1.35;letter-spacing:.7px}
 .pano-brand strong{font:700 17px/1.2 var(--f-display);color:var(--ink);letter-spacing:0}
 #ue-pano-tools{position:fixed;z-index:76;bottom:15px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:5px;padding:7px;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lift);max-width:calc(100vw - 28px);white-space:nowrap}
@@ -2839,8 +2854,17 @@ html.ue-pano,html.ue-pano body{height:100%;overflow:hidden;overscroll-behavior:n
 #ue-pano-stage button,#ue-pano-stage a,#ue-pano-stage summary{cursor:pointer}
 #ue-pano-stage input,#ue-pano-stage textarea{cursor:text}
 #ue-pano-stage .pano-target-focus{outline:3px solid var(--hazelnut);outline-offset:5px}
-@media(max-width:840px){.pano-brand{display:none}.ue-pano nav.ribbon{padding:0 8px}#ue-pano-map{right:12px;width:148px;bottom:90px}#ue-pano-map svg{height:56px}#ue-pano-hint{display:none}#ue-pano-tools button{padding:0 7px}#ue-pano-tools .pano-wide-label{display:none}#ue-pano-tools{bottom:12px} .ue-pano #ue-pano-viewport{inset:62px 0 70px}.ue-pano .uet-save{bottom:66px!important}.ue-pano .coinhud{bottom:118px!important}}
+@media(max-width:1200px){.ue-pano nav.ribbon .lt-timer{margin-left:0}}
+
+@media(max-width:840px){.pano-brand{display:none}.ue-pano nav.ribbon{padding:8px 8px 10px}.ue-pano nav.ribbon #ribbon{gap:6px}#ue-pano-map{right:12px;width:148px;bottom:90px}#ue-pano-map svg{height:56px}#ue-pano-hint{display:none}#ue-pano-tools button{padding:0 7px}#ue-pano-tools .pano-wide-label{display:none}#ue-pano-tools{bottom:12px}.ue-pano #ue-pano-viewport{bottom:70px}.ue-pano .uet-save{bottom:66px!important}.ue-pano .coinhud{bottom:118px!important}}
 @media(max-width:540px){#ue-pano-map{display:none}#ue-pano-tools{gap:1px;padding:4px}#ue-pano-tools button{min-width:30px;padding:0 5px}#ue-pano-tools .pano-sep{margin:0}#ue-pano-scale{min-width:37px}}
+
+/* Compact four-column panorama. The lower route also uses the space below the intro. */
+.ue-pano #lesson .pano-keyfield>#k6{width:calc(var(--pano-col)*2 + var(--pano-gutter))}
+.ue-pano #lesson .pano-keyfield>#k6>.card>.list,
+.ue-pano #lesson .pano-keyfield>#k6>.ue-speaking-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.ue-pano #lesson .pano-keyfield>#k6>.card>.list>.q,
+.ue-pano #lesson .pano-keyfield>#k6>.ue-speaking-list>.card{min-width:0;margin:0}
 </style>
 <script id="ue-panorama-view">
 (function(){
@@ -2857,9 +2881,26 @@ function init(){
  const summary=make('div','pano-summary pano-frame');summary.id='pano-summary';
  const wrapLabel=make('div','pano-frame-label','Reflection · Wrap up');summary.append(wrapLabel);
  [...lesson.children].filter(e=>e.id==='checkSec'||e.id==='review'||e.classList.contains('ue-mistake-bank')).forEach(e=>summary.append(e));lesson.append(summary);
+ const keyCards=[...lesson.querySelectorAll(':scope > section.key[id^="k"]')];
+ const keyField=make('div','pano-keyfield');keyField.setAttribute('aria-label','Lesson route');
+ keyCards.forEach(card=>keyField.append(card));keyField.append(summary);lesson.append(keyField);
  const end=make('div','pano-end pano-frame');end.id='pano-finish';end.append(make('div','pano-frame-label','Finish · Progress & report'),final.parentElement,foot);
  head.id='pano-intro';head.classList.add('pano-frame');head.prepend(make('div','pano-frame-label','Start here · Lesson map'));
- body.insertBefore(viewport,nav);stage.append(head,lesson,end);
+ const hero=head.querySelector('.hero')||head;
+ const overview=make('section','pano-overview-card');overview.setAttribute('aria-label','Lesson overview');
+ overview.append(make('h2','pano-overview-head','Modal verbs · Lesson map'));
+ const overviewGrid=make('div','pano-overview-grid');
+ keyCards.forEach((card,idx)=>{
+   const item=make('a','pano-overview-item');item.href='#'+card.id;
+   const title=(card.querySelector('.section-title')?.textContent||('Key '+(idx+1))).trim();
+   item.append(make('span','pano-overview-key','Key '+String(idx+1).padStart(2,'0')),make('strong','pano-overview-label',title));
+   const bars=make('div','pano-overview-bars');bars.setAttribute('aria-hidden','true');bars.append(make('span'),make('span'),make('span'));item.append(bars);
+   overviewGrid.append(item);
+ });
+ overview.append(overviewGrid,make('p','pano-overview-note','Click any key to jump into the lesson. Use zoom to move around the board.'));
+ const subtitle=hero.querySelector('.subtitle,.hero-subtitle,.desc');
+ if(subtitle) subtitle.insertAdjacentElement('afterend',overview); else hero.append(overview);
+ body.insertBefore(viewport,nav);stage.append(head,lesson);keyField.append(end);
  const brand=make('div','pano-brand');brand.append(make('span','','GET INVOLVED! · B1'),make('strong','','Modal verbs'));nav.prepend(brand);
  root.classList.add('ue-pano');
  const tool=make('div');tool.id='ue-pano-tools';tool.setAttribute('role','toolbar');tool.setAttribute('aria-label','Board navigation');
@@ -2868,12 +2909,34 @@ function init(){
  const hint=make('div','','Колёсико — масштаб · перетаскивай фон или включи ✋ · клавиши ← →');hint.id='ue-pano-hint';
  const pct=make('span');pct.id='ue-pano-scale';pct.setAttribute('aria-live','polite');
  body.append(tool,map,hint);
- const frames=[head,...[...lesson.querySelectorAll(':scope > section.key')],summary,end];
+ const frames=[head,...keyCards,summary,end];
  const keyFrames=frames.filter(e=>/^k\d+$/.test(e.id));
+ // The header keeps its original DOM position and storage scope. Its column is reused below.
+ function layoutColumns(){
+   const cs=getComputedStyle(keyField),w=parseFloat(cs.getPropertyValue('--pano-col'))||800,g=parseFloat(cs.getPropertyValue('--pano-gutter'))||48,v=parseFloat(cs.getPropertyValue('--pano-vgap'))||48;
+   const pitch=w+g;
+   const introBottom=Math.max(0,head.offsetTop+head.offsetHeight-lesson.offsetTop-keyField.offsetTop);
+   let height=0;
+   function place(frame,col,top){
+     frame.style.left=((col-1)*pitch)+'px';frame.style.top=Math.round(top)+'px';
+     const bottom=top+frame.offsetHeight;height=Math.max(height,bottom);return bottom+v;
+   }
+   // Top: intro | 01 | 02 | 03. The next row starts immediately below each column.
+   const a=place(keyCards[0],1,0),b=place(keyCards[1],2,0),c=place(keyCards[2],3,0);
+   const d=place(keyCards[3],0,introBottom+v),e=place(keyCards[4],1,a);
+   // Wide speaking block occupies the two left columns, with its questions in two columns.
+   place(keyCards[5],0,Math.max(d,e));
+   // Reflection and final report fill the space below grammar instead of extending speaking.
+   place(summary,2,b);place(end,3,c);
+   const next=Math.ceil(height)+'px';if(keyField.style.height!==next)keyField.style.height=next;
+ }
+ layoutColumns();
+
  const frameNames=['Start','Warm up','Present','Past','Music','Puzzle','Speaking','Review','Finish'];
  const svgEl=(tag,attrs)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));return e;};
  let z=1,x=0,y=0,fitMode=true,hand=false,space=false,active=-1,drag=null,pointers=new Map(),pinch=null,mapGeometry=null;
  const dims=()=>({w:viewport.clientWidth,h:viewport.clientHeight,bw:stage.offsetWidth,bh:stage.offsetHeight});
+ function syncViewportInset(){const navH=Math.ceil(nav.getBoundingClientRect().height||74);viewport.style.top=(navH+10)+'px';}
  const fitScale=()=>{const {w,h,bw,bh}=dims();return Math.min(1,(w-42)/Math.max(1,bw),(h-32)/Math.max(1,bh));};
  function clamp(){const {w,h,bw,bh}=dims(),pad=45; x=bw*z<=w-2*pad?(w-bw*z)/2:Math.max(w-bw*z-pad,Math.min(pad,x));y=bh*z<=h-2*pad?(h-bh*z)/2:Math.max(h-bh*z-pad,Math.min(pad,y));}
  function rect(e){const a=e.getBoundingClientRect(),b=stage.getBoundingClientRect();return {x:(a.left-b.left)/z,y:(a.top-b.top)/z,w:a.width/z,h:a.height/z};}
@@ -2882,7 +2945,7 @@ function init(){
  function fit(){fitMode=true;active=-1;z=Math.max(.02,fitScale());x=(viewport.clientWidth-stage.offsetWidth*z)/2;y=(viewport.clientHeight-stage.offsetHeight*z)/2;paint();}
  function zoom(next,ax=viewport.clientWidth/2,ay=viewport.clientHeight/2){fitMode=false;active=-1;const old=z;z=Math.max(Math.min(.1,fitScale()),Math.min(2.8,next));x=ax-(ax-x)*z/old;y=ay-(ay-y)*z/old;paint();}
  function focusFrame(el,whole=false){if(!el)return;fitMode=false;active=frames.indexOf(el);const r=rect(el),{w,h}=dims();z=Math.max(Math.min(.1,fitScale()),Math.min(1.6,(w-80)/Math.max(r.w,100),whole?(h-60)/Math.max(r.h,100):1.6));x=(w-r.w*z)/2-r.x*z;y=24-r.y*z;if(whole&&r.h*z<h-60)y=(h-r.h*z)/2-r.y*z;paint();}
- function go(delta){let i=active;if(i<0){const center=(viewport.clientWidth/2-x)/z;i=frames.reduce((best,f,k)=>Math.abs(rect(f).x+rect(f).w/2-center)<Math.abs(rect(frames[best]).x+rect(frames[best]).w/2-center)?k:best,0);}focusFrame(frames[Math.max(0,Math.min(frames.length-1,i+delta))]);}
+ function go(delta){if(fitMode){focusFrame(delta>0?frames[0]:frames[frames.length-1]);return;}let i=active;if(i<0){const cx=(viewport.clientWidth/2-x)/z,cy=(viewport.clientHeight/2-y)/z;const dist=f=>{const r=rect(f);return Math.hypot(r.x+r.w/2-cx,r.y+r.h/2-cy);};i=frames.reduce((best,f,k)=>dist(f)<dist(frames[best])?k:best,0);}focusFrame(frames[Math.max(0,Math.min(frames.length-1,i+delta))]);}
  function focusTarget(el){if(!el||!stage.contains(el))return;const r=rect(el),{w,h}=dims();fitMode=false;active=frames.findIndex(f=>f.contains(el));z=Math.max(.35,Math.min(1.4,z<.55?Math.min(1.15,(w-60)/Math.max(300,r.w)):z));x=(w-r.w*z)/2-r.x*z;y=Math.min(h/2-r.h*z/2,64)-r.y*z;paint();}
  function button(label,title,action){const b=make('button','',label);b.type='button';b.dataset.ue='skip';b.title=title;b.setAttribute('aria-label',title);b.addEventListener('click',action);tool.append(b);return b;}
  function sep(){tool.append(make('span','pano-sep'));}
@@ -2900,8 +2963,8 @@ function init(){
  document.addEventListener('keydown',e=>{if(e.target.closest?.('input,textarea,select,button,[contenteditable=true]')||document.querySelector('.rep-wrap:not([hidden]),.tp-wrap:not([hidden]),.uet-panel.open'))return;if(e.code==='Space'){space=true;viewport.classList.add('hand-mode');e.preventDefault();}else if(e.key==='+'||e.key==='='){e.preventDefault();zoom(z*1.25);}else if(e.key==='-'){e.preventDefault();zoom(z/1.25);}else if(e.key==='0'){e.preventDefault();fit();}else if(e.key==='ArrowLeft'){e.preventDefault();go(-1);}else if(e.key==='ArrowRight'){e.preventDefault();go(1);}else if(e.key.toLowerCase()==='h'){hb.click();}});document.addEventListener('keyup',e=>{if(e.code==='Space'){space=false;viewport.classList.toggle('hand-mode',hand);}});window.addEventListener('blur',()=>{space=false;viewport.classList.toggle('hand-mode',hand);});
  // Tab navigation and programmatic focus remain usable while the board is transformed.
  stage.addEventListener('focusin',e=>{const r=e.target.getBoundingClientRect(),v=viewport.getBoundingClientRect();if(r.left<v.left+4||r.right>v.right-4||r.top<v.top+4||r.bottom>v.bottom-4){if(r.width<v.width&&r.height<v.height){x+=(r.left<v.left? v.left+18-r.left:r.right>v.right?v.right-18-r.right:0);y+=(r.top<v.top?v.top+18-r.top:r.bottom>v.bottom?v.bottom-18-r.bottom:0);paint();}else focusTarget(e.target);}});
- window.addEventListener('resize',()=>fitMode?fit():paint());if(window.ResizeObserver){const ro=new ResizeObserver(()=>fitMode?fit():paint());ro.observe(stage);ro.observe(viewport);}
- fit();if(document.fonts?.ready)document.fonts.ready.then(()=>{if(fitMode)fit();});const hash=decodeURIComponent(location.hash.slice(1));if(hash){const target=document.getElementById(hash);if(target&&stage.contains(target)){if(frames.includes(target))focusFrame(target);else focusTarget(target);}}
+ window.addEventListener('resize',()=>{layoutColumns();syncViewportInset();fitMode?fit():paint();});if(window.ResizeObserver){const ro=new ResizeObserver(()=>{layoutColumns();syncViewportInset();fitMode?fit():paint();});ro.observe(stage);ro.observe(viewport);ro.observe(nav);frames.forEach(f=>ro.observe(f));} 
+ syncViewportInset();fit();if(document.fonts?.ready)document.fonts.ready.then(()=>{layoutColumns();syncViewportInset();if(fitMode)fit();else paint();});const hash=decodeURIComponent(location.hash.slice(1));if(hash){const target=document.getElementById(hash);if(target&&stage.contains(target)){if(frames.includes(target))focusFrame(target);else focusTarget(target);}}
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
