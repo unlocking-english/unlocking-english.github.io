@@ -21,12 +21,48 @@
       "title": "Unit 3 · Modal verbs · Homework",
       "routeLesson": "3|3·G1"
     },
-    "Speakout-A2_Unit4D_sakura-time-homework_unlocking-english.html": {"dir":"Speakout","level":"A2","type":"homework","title":"4D · Sakura time · Homework","routeLesson":"4|4D"},
-    "Speakout-A2_Unit4D_sakura-time_unlocking-english.html": {"dir":"Speakout","level":"A2","type":"lessons","title":"4D · Sakura time","routeLesson":"4|4D"},
-  "Metro-2_A2_Unit3-2_unusual-jobs-have-to_unlocking-english.html": {"dir":"Metro","level":"Metro 2","type":"lessons","title":"3.2 · Is that REALLY a job? / have to / don't have to","routeLesson":"3|3.2"},
-  "Metro-3_B1_Unit7-2_what-would-you-do_unlocking-english.html": {"dir":"Metro","level":"Metro 3","type":"lessons","title":"7.2 · What would you do?","routeLesson":"7|7.2"},
-  "Metro-3_B1_Unit7-2_what-would-you-do-homework-1_unlocking-english.html": {"dir":"Metro","level":"Metro 3","type":"homework","title":"7.2 · Homework 1 · Reading","routeLesson":"7|7.2"},
-  "Metro-3_B1_Unit7-2_what-would-you-do-homework-2_unlocking-english.html": {"dir":"Metro","level":"Metro 3","type":"homework","title":"7.2 · Homework 2 · Grammar","routeLesson":"7|7.2"},
+    "Speakout-A2_Unit4D_sakura-time-homework_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "A2",
+      "type": "homework",
+      "title": "4D · Sakura time · Homework",
+      "routeLesson": "4|4D"
+    },
+    "Speakout-A2_Unit4D_sakura-time_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "A2",
+      "type": "lessons",
+      "title": "4D · Sakura time",
+      "routeLesson": "4|4D"
+    },
+    "Metro-2_A2_Unit3-2_unusual-jobs-have-to_unlocking-english.html": {
+      "dir": "Metro",
+      "level": "Metro 2",
+      "type": "lessons",
+      "title": "3.2 · Is that REALLY a job? / have to / don't have to",
+      "routeLesson": "3|3.2"
+    },
+    "Metro-3_B1_Unit7-2_what-would-you-do_unlocking-english.html": {
+      "dir": "Metro",
+      "level": "Metro 3",
+      "type": "lessons",
+      "title": "7.2 · What would you do?",
+      "routeLesson": "7|7.2"
+    },
+    "Metro-3_B1_Unit7-2_what-would-you-do-homework-1_unlocking-english.html": {
+      "dir": "Metro",
+      "level": "Metro 3",
+      "type": "homework",
+      "title": "7.2 · Homework 1 · Reading",
+      "routeLesson": "7|7.2"
+    },
+    "Metro-3_B1_Unit7-2_what-would-you-do-homework-2_unlocking-english.html": {
+      "dir": "Metro",
+      "level": "Metro 3",
+      "type": "homework",
+      "title": "7.2 · Homework 2 · Grammar",
+      "routeLesson": "7|7.2"
+    },
     "Kids-Box-2_Unit7_at-the-farm.html": {
       "dir": "Kid's Box",
       "level": "Kid's Box 2",
@@ -500,6 +536,27 @@
       "type": "lessons",
       "title": "My way",
       "routeLesson": "6|6B"
+    },
+    "Speakout-B2P_Unit3C_carrot-or-stick_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "B2+",
+      "type": "lessons",
+      "title": "Carrot or stick? · Lessons 1 & 2",
+      "routeLesson": "3|3C"
+    },
+    "Speakout-B2P_Unit3C_carrot-or-stick-homework-1_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "B2+",
+      "type": "homework",
+      "title": "Carrot or stick? · Homework 1",
+      "routeLesson": "3|3C"
+    },
+    "Speakout-B2P_Unit3C_carrot-or-stick-homework-2_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "B2+",
+      "type": "homework",
+      "title": "Carrot or stick? · Homework 2",
+      "routeLesson": "3|3C"
     }
   },
   "hide": [
