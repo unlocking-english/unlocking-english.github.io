@@ -188,7 +188,11 @@
       "level": "A2+"
     },
     "Speakout_Unit2A+_to-the-rescue_past-simple-continuous_unlocking-english.html": {
-      "level": "A2+"
+      "dir": "Speakout",
+      "level": "A2+",
+      "type": "lessons",
+      "title": "2A · To the rescue!",
+      "routeLesson": "2|2A"
     },
     "Speakout_trial-test_placement-test1_unlocking-english.html": {
       "level": "Placement test"
