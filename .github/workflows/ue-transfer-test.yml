@@ -1,0 +1,32 @@
+name: UE transfer rescue
+on:
+  push:
+    branches: ['ue-transfer-rescue-20261211-1420']
+permissions:
+  contents: write
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Assemble and verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat .ue-transfer-rescue/part-01 .ue-transfer-rescue/part-02 > "$RUNNER_TEMP/rescue.html"
+          cp .ue-transfer-rescue/catalog.json "$RUNNER_TEMP/catalog.json"
+          test "$(wc -c < "$RUNNER_TEMP/rescue.html")" -eq 1468032
+          test "$(sha256sum "$RUNNER_TEMP/rescue.html" | cut -d ' ' -f 1)" = 90bc0660a54572b3f49a7fbc1f68e3722828d91fcf4f589d35495995e8287187
+          test "$(git hash-object "$RUNNER_TEMP/rescue.html")" = 67172b38db9345a5070f02e7bf8e99b3e9d18301
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = a181f5455051b43e19f00bfe04ee0d488d8964b9
+          git checkout --detach a181f5455051b43e19f00bfe04ee0d488d8964b9
+          cp "$RUNNER_TEMP/rescue.html" 'Speakout_Unit2A+_to-the-rescue_past-simple-continuous_unlocking-english.html'
+          cp "$RUNNER_TEMP/catalog.json" catalog.json
+          git add -- 'Speakout_Unit2A+_to-the-rescue_past-simple-continuous_unlocking-english.html' catalog.json
+          test "$(git diff --cached --name-only | sort)" = "$(printf '%s\n' 'Speakout_Unit2A+_to-the-rescue_past-simple-continuous_unlocking-english.html' catalog.json | sort)"
+          test "$(git rev-parse ':Speakout_Unit2A+_to-the-rescue_past-simple-continuous_unlocking-english.html')" = 67172b38db9345a5070f02e7bf8e99b3e9d18301
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Migrate To the rescue to current Adults Kit"
+          git push origin HEAD:refs/heads/ue-result-rescue-20261211-1420
