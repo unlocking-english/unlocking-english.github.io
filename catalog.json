@@ -577,6 +577,20 @@
         "k": 899,
         "label": "Final Challenge · Warm-up"
       }
+    },
+    "Topics-Kids_Theme_magical-christmas-express.html": {
+      "dir": "Topics Kids",
+      "level": "A1",
+      "type": "lessons",
+      "title": "The Magical Christmas Express",
+      "topic": "Christmas & New Year"
+    },
+    "Topics-Kids_Theme_magical-christmas-express-homework.html": {
+      "dir": "Topics Kids",
+      "level": "A1",
+      "type": "homework",
+      "title": "Christmas Express: The Return Journey",
+      "topic": "Christmas & New Year"
     }
   },
   "hide": [
