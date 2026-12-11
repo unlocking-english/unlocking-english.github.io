@@ -557,6 +557,16 @@
       "type": "homework",
       "title": "Carrot or stick? · Homework 2",
       "routeLesson": "3|3C"
+    },
+    "British-Bulldog-5-6_Prep_final-challenge-2026.html": {
+      "dir": "British Bulldog",
+      "level": "British Bulldog 5–6",
+      "type": "lessons",
+      "title": "Final Challenge 2026 · 45 questions",
+      "unit": {
+        "k": 900,
+        "label": "Final Challenge"
+      }
     }
   },
   "hide": [
