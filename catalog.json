@@ -595,6 +595,20 @@
       "type": "homework",
       "title": "New Year Express: The Return Journey",
       "topic": "Christmas & New Year"
+    },
+    "Speakout-A2plus_Review5_things-money-happiness_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "A2+",
+      "type": "lessons",
+      "title": "Unit 5 Review · Things, money & happiness",
+      "routeLesson": "5|5R"
+    },
+    "Speakout-A2plus_Review5_things-money-happiness-homework_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "A2+",
+      "type": "homework",
+      "title": "Unit 5 Review · Things, money & happiness · Homework",
+      "routeLesson": "5|5R"
     }
   },
   "hide": [
