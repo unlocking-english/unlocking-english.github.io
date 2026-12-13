@@ -609,6 +609,20 @@
       "type": "homework",
       "title": "Unit 5 Review · Things, money & happiness · Homework",
       "routeLesson": "5|5R"
+    },
+    "Topics-Teens_A1_winter-survival-challenge_unlocking-english.html": {
+      "dir": "Topics Teens",
+      "level": "A1",
+      "type": "lessons",
+      "title": "Winter Survival Challenge",
+      "topic": "Winter activities & weather"
+    },
+    "Topics-Teens_A1_winter-survival-challenge-homework_unlocking-english.html": {
+      "dir": "Topics Teens",
+      "level": "A1",
+      "type": "homework",
+      "title": "Winter Survival: Day 3",
+      "topic": "Winter activities & weather"
     }
   },
   "hide": [
