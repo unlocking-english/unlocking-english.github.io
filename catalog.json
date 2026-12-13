@@ -658,6 +658,13 @@
       "type": "homework",
       "title": "Unit 2 Review · Homework",
       "routeLesson": "2|2R"
+    },
+    "Speakout-A2_Unit2_review_v2_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "A2",
+      "type": "lessons",
+      "title": "Unit 2 Review · Challenge (V2)",
+      "routeLesson": "2|2R"
     }
   },
   "hide": [
