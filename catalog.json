@@ -1,6 +1,12 @@
 {
   "fix": {
-    "GoGetter-3_Unit2-7_language-revision_unlocking-english.html": {"dir":"Go Getter","level":"Go Getter 3","type":"lessons","title":"Shopping · Language Revision","routeLesson":"2|2.7"},
+    "GoGetter-3_Unit2-7_language-revision_unlocking-english.html": {
+      "dir": "Go Getter",
+      "level": "Go Getter 3",
+      "type": "lessons",
+      "title": "Shopping · Language Revision",
+      "routeLesson": "2|2.7"
+    },
     "Get-Involved-B1_Unit3_modal-verbs-panorama_unlocking-english.html": {
       "dir": "Get Involved",
       "level": "B1",
@@ -624,6 +630,20 @@
       "type": "homework",
       "title": "Winter Survival: Day 3 · Kids Kit edition",
       "topic": "Winter activities & weather"
+    },
+    "Topics-Kids_Theme_winter-decorations.html": {
+      "dir": "Topics Kids",
+      "level": "A1",
+      "type": "lessons",
+      "title": "Decorate Your Dream Winter Room",
+      "topic": "Winter Decorations"
+    },
+    "Topics-Kids_Theme_winter-decorations-homework.html": {
+      "dir": "Topics Kids",
+      "level": "A1",
+      "type": "homework",
+      "title": "My Winter Room · Homework",
+      "topic": "Winter Decorations"
     }
   },
   "hide": [
