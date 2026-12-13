@@ -1987,9 +1987,9 @@ function pron(s,w,ipa,ru,tip,mode='show'){s.append(pronTipEl({w,ipa,ru,tip,mode}
 const LESSON={
   eyebrow:'Lesson v2 · Speakout A2 · Unit 2 Review · stronger speaking version',
   titleHTML:'Food, habits & <em>robot waiters</em> · Challenge version',
-  description:'A richer, more visual revision lesson with stronger speaking tasks for a confident student.',
-  descriptionRu:'Более насыщенный и визуальный урок-повторение с более сильными speaking tasks для уверенной ученицы.',
-  duration:'70 min',
+  description:'A 60-minute speaking challenge: fast revision, a real restaurant decision and time to defend your opinions.',
+  descriptionRu:'60 минут: быстрое повторение, обсуждение и выбор ресторана с аргументами.',
+  duration:'60 min',
   accent:'Give opinions, compare choices and defend your ideas.',
   fileName:"Speakout-A2_Unit2_review_v2",
   send:false,
@@ -2047,182 +2047,57 @@ const QUESTION_ENDS=[
   ['go','shopping with friends or alone?']
 ];
 
-const TEACHER={
-  minutes:70,
-  why:'Challenge version for a stronger student: more visuals, more open speaking, same Unit 2 language base.',
-  goals:['Give and defend opinions.','Ask follow-up questions naturally.','Recycle Unit 2 language in communicative tasks.'],
-  ru:{
-    why:'Версия для сильной ученицы: больше визуала, больше открытого speaking, но та же языковая база Unit 2.',
-    goals:['Выражать и защищать мнение.','Естественно задавать уточняющие вопросы.','Повторять язык Unit 2 в коммуникативных заданиях.'],
-    points:[
-      'Не застревать на механике: после короткой проверки всегда переходить к персонализации.',
-      'Сильной ученице давать право выбора и просить reason + example.',
-      'Если всё идёт легко, сокращать closed practice и расширять финальный speaking.'
-    ]
-  },
-  plan:[
-    ['Warm-up',8,'Elicit opinions.','React and compare.','Lead-in','k1'],
-    ['Grammar refresh',10,'Check quickly, personalise.','Sort / choose / explain.','C/U + some/any','k2'],
-    ['Habits',9,'Dictate and compare.','Write and personalise.','Frequency','k3'],
-    ['Preferences',9,'Push for reasons.','Rank and discuss.','-ing + opinions','k4'],
-    ['Vocabulary challenge',10,'Game + interview.','Guess / ask / answer.','Food + questions','k5'],
-    ['Robot waiters',10,'Gist + reaction.','Read / complete / evaluate.','Reading','k6'],
-    ['Final task',9,'Role-play and extend.','Decide and justify.','Communicative speaking','k7'],
-    ['Feedback',5,'Reformulate errors.','Self-assess.','Wrap-up','k8']
-  ]
-};
-
+const TEACHER={minutes:60,why:'Prioritise real interaction rather than completing every book item.',goals:['Use Unit 2 grammar in conversation.','Ask at least four questions and two follow-ups.','Agree on a café and order within a budget.'],ru:{why:'Короткое повторение и реальное общение. Не тратить время на заполнение всех упражнений.',goals:['Использовать грамматику Unit 2 в разговоре.','Задать 4 вопроса и 2 уточняющих.','Согласовать кафе и заказ в рамках бюджета.'],points:['Резервные задания не обязательны и не влияют на открытие ключей.','Не требовать развёрнутого объяснения каждого правила.','Во время дискуссии записывать ошибки, исправлять после задания.','R2.01 — авторские предложения; R2.02 — браузерная озвучка текста.']},plan:[['Hot takes',5,'Choose two topics; ask why.','Compare and justify.','Lead-in','k1'],['Grammar refresh',5,'Spot-check six words; challenge the list.','Sort and negotiate.','C/U + some/any','k2'],['Habits',7,'Play two lines; ask follow-ups.','Listen and compare habits.','Frequency','k3'],['Ranking',8,'Disagree with one choice.','Rank, give reasons and examples.','Preferences','k4'],['Vocabulary',7,'Three quick prompts, mini interview.','Retrieve words, ask questions.','Collocations','k5'],['Robot waiters',12,'Set gist, then stakeholder discussion.','Read, find evidence, discuss.','Reading + speaking','k6'],['Café decision',12,'Take role B; negotiate, introduce surprise.','Choose, compromise, order.','Speaking','k7'],['Feedback',4,'Elicit two corrections.','Reformulate and self-assess.','Wrap-up','k8']]};
+function reserve(s,title,...content){s.append(h('details',{class:'bookdet'},h('summary',null,'⭐ Optional · '+title+' · Резерв'),...content));}
 function build(){
-  headerStd([[70,'Minutes'],[8,'Keys'],[3,'Challenge tasks']],['🥑','☕','🤖','💬']);
-  $('#lesson').append(missionCard(MISSION));
-  banks();
-
-  let s=section(KEYS[0],0);
-  s.append(UEVisual.banner({title:'Hot takes · Быстрые мнения',emoji:'🔥',text:'Answer fast, then explain your choice.'}));
-  s.append(UEVisual.compare([
-    {emoji:'🥐',title:'Breakfast at home',text:'calm and cosy',tone:'peach'},
-    {emoji:'☕',title:'Coffee with friends',text:'social and fun',tone:'blue'},
-    {emoji:'🛍️',title:'Shopping weekend',text:'busy and active',tone:'green'},
-    {emoji:'🤖',title:'Robot café',text:'strange but interesting',tone:'lilac'}
-  ],{columns:4,title:'Choose your vibe'}));
-  instr(s,'Lead-in','This or that','Choose quickly, then give a reason and one example.','Выбери быстро, потом объясни почему и приведи пример.');
-  s.append(talkCards('k1',[
-    cue('What is your ideal weekend breakfast?','Какой у тебя идеальный завтрак на выходных?',['My ideal breakfast is…','I usually have…','Because…'],['At home or in a café?','Sweet or savoury?'],['avocado toast','coffee','eggs','fruit']),
-    cue('Which is better: meeting friends for coffee or staying at home?','Что лучше: встретиться на кофе с друзьями или остаться дома?',['I prefer…','For me,… is better because…'],['Why?','How often?'],['quiet','fun','cheap','relaxing']),
-    cue('Would you try a robot restaurant?','Ты бы попробовала ресторан с роботами?',['Yes, definitely.','Maybe, but…','No, because…'],['What would you order?','Who would you go with?'],['fun','weird','fast service','selfie'])
-  ],'Warm-up opinions'));
-
-  s=section(KEYS[1],1);
-  s.append(UEVisual.callout({title:'Fast grammar refresh',emoji:'📐',text:'Strong student mode: check fast, then explain your choice in your own words.',tone:'yellow'}));
-  instr(s,'1A','Sort the food','Which words are countable and which are uncountable?','Какие слова исчисляемые, а какие неисчисляемые?');
-  s.append(sortFood('k2'));
-  s.append(UEVisual.table(['Countable basket','Uncountable basket'],[
-    ['an onion, a pear, some prawns','some butter, some oil, some broccoli'],
-    ['a cucumber, a lemon','some yoghurt, some lemonade']
-  ],{title:'Shopping baskets',note:'With stronger students, ask “Why?” after each answer.'}));
-  instr(s,'1B','Choose quickly','Choose the correct form, then explain the grammar.','Выбери форму и кратко объясни правило.');
-  s.append(choiceList('k2',GRAM.slice(0,4),13,'Countable / uncountable review'));
-  s.append(UEVisual.support({
-    title:'Mini speaking extension',
-    language:['We need some…','Let’s buy a/an…','We don’t need any…'],
-    questions:['What do we need for a healthy breakfast?','What do we need for a movie night?'],
-    ideas:['fruit','snacks','salad','drinks']
-  }));
-  s.append(talkCards('k2',[
-    cue('Make a shopping list for a healthy breakfast.','Составь список покупок для полезного завтрака.',['We need some…','We also need a/an…','We don’t need any…'],['Why?','What do you usually eat?'],['yoghurt','fruit','eggs','juice']),
-    cue('Make a shopping list for a movie night.','Составь список покупок для вечера кино.',['Let’s buy…','We need some…','Maybe not…'],['Sweet or salty?','For how many people?'],['snacks','lemonade','fruit','sandwiches'])
-  ],'Shopping lists'));
-
-  s=section(KEYS[2],2);
-  s.append(UEVisual.timeline([
-    {when:'Morning',title:'check messages',emoji:'📱'},
-    {when:'Afternoon',title:'meet friends',emoji:'☕'},
-    {when:'Evening',title:'watch TV',emoji:'📺'},
-    {when:'Night',title:'go to bed late',emoji:'🌙'}
-  ],{title:'A day in habits'}));
-  instr(s,'2A','Listen and write','Listen to the four replacement sentences and write them.','Послушай четыре заменённых предложения и запиши их.');
-  DIC.forEach((line,i)=>{
-    s.append(h('div',{class:'card'},
-      h('b',null,'Sentence '+(i+1)),
-      listenBtn(line,' Listen'),
-      selfCheckList('k3',[{q:'Write what you hear.',a:line}], 'Dictation '+(i+1))
-    ));
-  });
-  s.append(h('details',{class:'bookdet'},h('summary',null,'📜 Script'),...DIC.map(t=>h('p',null,t))));
-  instr(s,'2B','Make it true','Change the sentences so they are true for you.','Измени предложения так, чтобы они были правдой про тебя.');
-  s.append(choiceList('k3',GRAM.slice(4),17,'Frequency and verb pattern review'));
-  s.append(talkCards('k3',[
-    cue('Compare your habits with the speaker.','Сравни свои привычки с привычками в предложениях.',['I usually…','I sometimes…','I never…','We both…','The difference is…'],['Which habit is similar?','Which habit is different?'],['messages','TV','bedtime','coffee'])
-  ],'Compare habits'));
-
-  s=section(KEYS[3],3);
-  s.append(UEVisual.ribbon([
-    {emoji:'1️⃣',title:'Choose'},
-    {emoji:'2️⃣',title:'Rank'},
-    {emoji:'3️⃣',title:'Defend your choice'}
-  ],{title:'Speaking challenge'}));
-  s.append(UEVisual.quote({text:'A stronger answer = opinion + reason + example.',source:'Val’s speaking rule',emoji:'💬',tone:'green'}));
-  instr(s,'3','Rank the activities','Which activities are best for you? Put them in order and explain.','Какие занятия для тебя самые лучшие? Расположи по порядку и объясни.');
-  s.append(UEVisual.compare([
-    {emoji:'📺',title:'watching TV',tone:'blue'},
-    {emoji:'☕',title:'meeting friends for coffee',tone:'peach'},
-    {emoji:'🛍️',title:'going shopping',tone:'yellow'},
-    {emoji:'🎉',title:'going to parties',tone:'lilac'}
-  ],{columns:4,title:'Rank these activities'}));
-  s.append(talkCards('k4',[
-    cue('Which activity do you enjoy most?','Какое занятие тебе нравится больше всего?',['I enjoy… the most because…','For example,…'],['When do you do it?','Who with?'],['TV','friends','shopping','parties']),
-    cue('Which activity do you dislike and why?','Какое занятие тебе не нравится и почему?',['I don’t like… because…','It depends on…'],['Why not?','Do you ever do it anyway?'],['crowded places','boring programmes','too expensive','too noisy']),
-    cue('What makes a weekend fun for you?','Что делает выходные классными для тебя?',['For me, a fun weekend includes…','I love + -ing…'],['What is your perfect Saturday?'],['rest','friends','food','music'])
-  ],'Preferences and ranking'));
-
-  s=section(KEYS[4],4);
-  s.append(UEVisual.layout([
-    UEVisual.tiles([{emoji:'🥬',title:'Food initials',text:'think fast',tone:'green'},{emoji:'❓',title:'Question endings',text:'match and ask',tone:'yellow'}],{columns:2}),
-    UEVisual.callout({title:'Game mode',emoji:'🎮',text:'Try to answer fast without translation first.',tone:'lilac'})
-  ],{mode:'equal'}));
-  instr(s,'4A','Food initials','Name a food or drink that starts with these letters. Other answers are possible.','Назови продукт или напиток. Возможны разные ответы.');
-  s.append(selfCheckList('k5',MORE.map(([w],i)=>({q:['ce','av','gr','la','mu','no','su','le','sa','st'][i]+'…',a:[w],why:'Other correct food/drink answers are possible.'})),'Food initials'));
-  instr(s,'4B','Guessing game','Play the first-letter game with your partner.','Сыграй в игру с первой буквой.');
-  s.append(UEVisual.dialogue([{speaker:'A',text:'r'},{speaker:'B',text:'One more letter, please.'},{speaker:'A',text:'r-i'},{speaker:'B',text:'Rice?'},{speaker:'A',text:'Yes!'}],{title:'Model'}));
-  s.append(talkCards('k5',[
-    cue('Play three rounds of the guessing game.','Сыграй три раунда в угадайку.',['One more letter, please.','Is it…?','Yes!','No, try again.'],['Food or drink?','Countable or uncountable?'],['rice','salmon','steak','sugar'])
-  ],'Food guessing'));
-  instr(s,'5A–B','Question challenge','Match the endings and then use the questions in a mini interview.','Соедини окончания, затем используй вопросы в мини-интервью.');
-  s.append(mcqList('k5',QUESTION_ENDS.map(([start,end])=>({prompt:'Do you '+start+'…',options:QUESTION_ENDS.map(x=>x[1]),answer:end})),29,'Question collocations'));
-  s.append(talkCards('k5',[
-    cue('Interview your partner using 5A questions.','Проведи интервью, используя вопросы из 5A.',['Do you…?','I usually…','I sometimes…'],['Where?','What time?','Why?','Who with?'],['weekend','phone','friends','shopping'])
-  ],'Mini interview'));
-
-  s=section(KEYS[5],5);
-  s.append(UEVisual.article({title:'Robot waiters',kicker:'Speakout A2 · Review text',emoji:'🤖',layout:'editorial',paragraphs:['Would you like a robot to bring your food? Read the text and decide.','Before you read: do you think robot waiters are cool, useful or a bit scary?'],tone:'blue'}));
-  instr(s,'6A','Read and complete','Complete the missing words in the text.','Вставь пропущенные слова в текст.');
-  s.append(typedGaps('k6',GAPS,'Robot waiters v2',{title:'Robot waiters · complete the article'}));
-  s.append(tfList('k6',[
-    ['The waiter in the story is a human.',false,'The waiter is a robot.'],
-    ['The writer orders steak, potatoes and salad.',true,'These are the main course, side dish and salad.'],
-    ['All customers love robot waiters.',false,'Some love them and some hate them.'],
-    ['One problem is that robots are not very friendly.',true,'The text says they never smile.']
-  ],'Robot waiters true / false'));
-  instr(s,'6B','Listen and react','Listen to the article and say what you think.','Послушай текст и скажи, что ты думаешь.');
-  s.append(h('div',{class:'card'},listenBtn(ARTICLE.join(' '),' Listen to article'),h('details',{class:'bookdet'},h('summary',null,'📜 Script'),...ARTICLE.map(t=>h('p',null,t)))));
-  s.append(talkCards('k6',[
-    cue('Would robot waiters improve a restaurant?','Сделали бы официанты-роботы ресторан лучше?',['I think they would…','I’m not sure because…','They could…'],['What are the плюсы / минусы?','Would you go there twice?'],['fast','fun','impersonal','cheap']),
-    cue('What is more important in a restaurant: speed or friendliness?','Что важнее в ресторане: скорость или дружелюбие?',['For me, … is more important because…'],['Can a robot be friendly?'],['service','smile','time','experience'])
-  ],'Reaction to the text'));
-
-  s=section(KEYS[6],6);
-  s.append(UEVisual.compare([
-    {emoji:'🥗',title:'Healthy café',text:'quiet, fresh food, tea',tone:'green'},
-    {emoji:'☕',title:'Coffee place',text:'desserts, friends, music',tone:'peach'},
-    {emoji:'🤖',title:'Robot restaurant',text:'fast service, unusual experience',tone:'lilac'}
-  ],{columns:3,title:'Choose where to go this weekend'}));
-  s.append(UEVisual.support({
-    title:'Decision language',
-    language:['Let’s choose…','I’d rather go to…','The best option is…','It sounds more…','I disagree because…','What if we…?'],
-    questions:['Why is it the best option?','What would you order?','Who would enjoy it?'],
-    ideas:['healthy food','good coffee','fun experience','quiet place']
-  }));
-  instr(s,'Final task','Weekend café decision','You and your partner must choose one place for the weekend and agree on what to order.','Вы с партнёром должны выбрать одно место на выходные и договориться, что заказать.');
-  s.append(talkCards('k7',[
-    cue('Decide where to go this weekend and what to order.','Решите, куда пойти на выходных и что заказать.',['Let’s go to…','I’d order…','We need…','I’d rather…','That sounds…'],['Why there?','What would you eat/drink?','Who is this place good for?'],['salad','steak','coffee','dessert','friends'])
-  ],'Final decision task'));
-  s.append(recorder('Unit2_Challenge_Interview'));
-  s.append(UEVisual.callout({title:'Goal',emoji:'🏁',text:'Make a real decision: place + food + reason + one disagreement + one compromise.',tone:'yellow'}));
-
-  s=section(KEYS[7],7);
-  s.append(UEVisual.steps([
-    {emoji:'💬',title:'Say one thing you learned',text:'new word / idea / phrase'},
-    {emoji:'✨',title:'Say one thing you can say better now',text:'improved sentence'},
-    {emoji:'🎯',title:'Say one real fact about you',text:'use Unit 2 language'}
-  ],{title:'One-minute wrap-up'}));
-  instr(s,'Review','Reflect and wrap up','Give one improved sentence and one real sentence about your life.','Скажи одну улучшенную фразу и одну настоящую фразу о своей жизни.');
-  s.append(talkCards('k8',[
-    cue('What can you say better now?','Что теперь ты можешь сказать лучше?',['I can say…','A better sentence is…','Now I know that…'],['Can you give another example?'],['some / any','usually','enjoy + -ing','restaurant']),
-    cue('What was the most interesting part of the lesson?','Что было самым интересным в уроке?',['The most interesting part was… because…'],['Why?','Would you like more tasks like this?'],['robot waiters','ranking','shopping lists','interview'])
-  ],'Reflection'));
-
-  glossAll($('#lesson'));
-  checkYourself(CAN_DO);
+ headerStd([[60,'Minutes'],[8,'Keys'],[12,'Min final task']],['🥑','☕','🤖','💬']);$('#lesson').append(missionCard(MISSION));banks();
+ let s=section(KEYS[0],0);
+ s.append(UEVisual.compare([{emoji:'🥐',title:'Breakfast at home',text:'calm and cosy',tone:'peach'},{emoji:'☕',title:'Coffee with friends',text:'social and fun',tone:'blue'},{emoji:'🛍️',title:'Shopping weekend',text:'busy and active',tone:'green'},{emoji:'🤖',title:'Robot café',text:'strange but interesting',tone:'lilac'}],{columns:4,title:'Choose your weekend vibe'}));
+ instr(s,'5 min','Hot takes','Choose two pictures. Tell your partner which you prefer and why. Ask them to choose, too.','Выбери два варианта, объясни предпочтение и спроси собеседника.');
+ s.append(talkCards('k1',[cue('Which two would you choose for a perfect weekend? Why?','Какие два варианта ты выберешь для идеальных выходных? Почему?',['I prefer… because…','I usually…','For example,…'],['What about you?','How often?','Who with?'],['cosy','friends','quiet','fun','unusual'])],'Weekend hot takes'));
+ s=section(KEYS[1],1);
+ instr(s,'5 min','Shopping challenge','Sort six foods quickly. Then plan snacks for two friends who are coming over.','Быстро распредели шесть продуктов. Затем обсуди угощения для двух друзей.');
+ s.append(sortFood('k2',FOOD.filter(([w])=>['onion','broccoli','butter','cucumber','prawn','lemonade'].includes(w))));
+ s.append(UEVisual.tiles([{emoji:'🍿',title:'Movie night',text:'Two friends. One hates sweet food.',tone:'peach'},{emoji:'🥗',title:'Healthy breakfast',text:'Two friends. One doesn’t eat meat.',tone:'green'}],{columns:2,title:'Choose one situation'}));
+ s.append(talkCards('k2',[cue('Agree on five things to buy and one thing not to buy. Explain your choices.','Согласуйте пять покупок и один продукт, который не нужен.', ['We need some…','Let’s buy a/an…','We don’t need any…'],['Do we have any…?','What about…?','Why not?'],['fruit','yoghurt','prawns','lemonade','cucumber'])],'Shopping decision'));
+ reserve(s,'Extra grammar',UEVisual.table(['Countable','Uncountable'],[['an onion / some pears','some butter / some broccoli'],['Do you have any beans?','Do you have any oil?']]),h('p',null,'Say three more examples with a/an, some and any.'));
+ s=section(KEYS[2],2);
+ s.append(UEVisual.timeline([{when:'Morning',title:'check messages',emoji:'📱'},{when:'Afternoon',title:'meet friends',emoji:'☕'},{when:'Evening',title:'watch TV',emoji:'📺'},{when:'Night',title:'go to bed late',emoji:'🌙'}],{title:'A day in habits'}));
+ instr(s,'7 min','Listen & compare','Listen to two original replacement sentences for R2.01. Write them, then compare with your own habits.','Послушай два авторских предложения вместо R2.01, запиши и сравни со своими привычками.');
+ DIC.slice(0,2).forEach((line,i)=>s.append(h('div',{class:'card'},h('b',null,'Sentence '+(i+1)),listenBtn(line,' Listen'),selfCheckList('k3',[{q:'Write what you hear.',a:line}],'Dictation '+(i+1)))));
+ s.append(h('details',{class:'bookdet'},h('summary',null,'📜 Script'),...DIC.slice(0,2).map(t=>h('p',null,t))));
+ s.append(talkCards('k3',[cue('Tell your partner two true habits and one surprising habit. Find one thing you have in common and one difference.','Расскажи две обычные и одну неожиданную привычку. Найдите сходство и различие.',['I usually…','I hardly ever…','We both…','I…, but you…'],['How often?','What time?','Why?'],['messages','TV','bedtime','coffee'])],'Habit swap'));
+ reserve(s,'Two extra listening lines',...DIC.slice(2).map(t=>h('div',null,listenBtn(t,' Listen'),h('details',null,h('summary',null,'Script'),h('p',null,t)))));
+ s=section(KEYS[3],3);
+ s.append(UEVisual.compare([{emoji:'📺',title:'watching TV',tone:'blue'},{emoji:'☕',title:'meeting friends for coffee',tone:'peach'},{emoji:'🛍️',title:'going shopping',tone:'yellow'},{emoji:'🎉',title:'going to parties',tone:'lilac'}],{columns:4,title:'Rank these activities'}));
+ s.append(UEVisual.formula([{label:'Opinion',text:'I enjoy…'},{label:'Reason',text:'because…'},{label:'Example',text:'For example,…'}]));
+ instr(s,'8 min','Rank & defend','Rank all four activities from best to worst. Compare your ranking with your partner. Defend one choice they disagree with.','Расположи занятия от лучшего к худшему. Сравни с собеседником и защити выбор, с которым он не согласен.');
+ s.append(talkCards('k4',[cue('Which activity is number one and which is last? Give reasons and an example.','Что на первом и последнем месте? Объясни почему и приведи пример.',['I enjoy… the most because…','I don’t like + -ing…','It depends on…'],['When do you do it?','Who with?','Why not?'],['relaxing','expensive','crowded','boring']),cue('Your partner has a different ranking. Can you persuade them to try your favourite activity?','У партнёра другой рейтинг. Убеди его попробовать твоё любимое занятие.',['Why don’t we…?','I see your point, but…','We could…'],['What if…?','Would you like to…?'],['music','friends','food','free time'])],'Rank and defend'));
+ s=section(KEYS[4],4);
+ s.append(UEVisual.ribbon([{emoji:'🥬',title:'Recall 3 foods'},{emoji:'❓',title:'Ask 4 questions'},{emoji:'💬',title:'Add 2 follow-ups'}],{title:'Quick vocabulary challenge'}));
+ instr(s,'7 min','Guess & interview','Say three foods beginning with av-, mu-, or sa-. Then ask four questions using the verb prompts. Add two follow-ups.','Назови три продукта на av-, mu-, sa-. Затем задай четыре вопроса с опорой на глаголы и два уточняющих.');
+ s.append(UEVisual.tiles([{emoji:'🌙',title:'go to bed',text:'late?'},{emoji:'📱',title:'check',text:'your messages?'},{emoji:'☕',title:'meet',text:'friends for coffee?'},{emoji:'🎉',title:'go to',text:'parties?'},{emoji:'💻',title:'spend',text:'time online?'},{emoji:'🛍️',title:'go',text:'shopping?'}],{columns:3,layout:'compact'}));
+ s.append(talkCards('k5',[cue('Interview your partner. Ask four different questions and two follow-ups. Report one surprising answer.','Задай 4 разных вопроса, 2 уточнения и расскажи один неожиданный ответ.',['Do you ever…?','How often do you…?','You said that…'],['Where?','What time?','Who with?','Why?'],['weekend','phone','friends','shopping'])],'Mini interview'));
+ reserve(s,'Extra food initials',h('p',null,'ce… · gr… · la… · no… · su… · le… · st…'),h('p',null,'Take turns guessing. Ask “One more letter, please.”'));
+ s=section(KEYS[5],5);
+ instr(s,'12 min','Robot waiters','Before reading: who might love robot waiters and who might dislike them? Read the whole article and check.','До чтения предположи, кому нравятся роботы и кому нет. Прочитай текст и проверь.');
+ s.append(UEVisual.article({title:'Robot waiters',kicker:'Speakout A2 · Review · p. 26',emoji:'🤖',layout:'editorial',paragraphs:ARTICLE.map(t=>gloss(t)),tone:'blue'}));
+ s.append(mcqList('k6',[{prompt:'What is the main idea?',options:['How to build a robot','Different opinions about robot waiters','How to cook a steak'],answer:'Different opinions about robot waiters'}],9,'Reading gist'));
+ s.append(UEVisual.compare([{emoji:'👩‍💼',title:'Restaurant owner',text:'What changes for the business?',tone:'green'},{emoji:'🧑‍🍳',title:'Human waiter',text:'What might happen to their job?',tone:'peach'},{emoji:'🧑',title:'Customer',text:'What is good or bad about the experience?',tone:'blue'}],{columns:3,title:'Three points of view'}));
+ s.append(talkCards('k6',[cue('Find one reason in the text for each person’s opinion. Who do you agree with most?','Найди в тексте аргумент каждого персонажа. С кем согласна больше всего?',['The owner thinks…','The waiter is worried about…','Some customers…','I agree with… because…'],['Where does the text say that?','Would you go there twice?'],['more customers','jobs','selfie','friendly service']),cue('Imagine you own a café. Would you hire a robot or a human? Defend your choice and respond to your partner’s objection.','Представь, что у тебя кафе. Выбери робота или человека и ответь на возражение.',['I’d choose… because…','That’s true, but…','For me, … is more important.'],['What about cost?','Can a robot be friendly?'],['speed','money','experience','smile'])],'Robot café debate'));
+ reserve(s,'Listen again · browser voice (not R2.02)',listenBtn(ARTICLE.join(' '),' Listen to article'),h('details',null,h('summary',null,'Script'),...ARTICLE.map(t=>h('p',null,t))));
+ s=section(KEYS[6],6);
+ s.append(UEVisual.compare([{emoji:'🥗',title:'Green Café',text:'Salad £8 · soup £5 · tea £3 · quiet',tone:'green'},{emoji:'☕',title:'Coffee Corner',text:'Sandwich £6 · pasta £9 · cake £5 · coffee £4 · live music',tone:'peach'},{emoji:'🤖',title:'Robot Diner',text:'Steak £11 · salmon £10 · fries £4 · lemonade £3 · fast service',tone:'lilac'}],{columns:3,title:'Your options · fictional menu'}));
+ s.append(UEVisual.tiles([{emoji:'👩',title:'Role A · Student',text:'You have £15 for yourself. You want a main dish and a drink. You prefer something new.',tone:'blue'},{emoji:'👩‍🏫',title:'Role B · Teacher',text:'You have £15 for yourself. You want a quiet place and food you enjoy. You don’t want to spend all your money.',tone:'peach'}],{columns:2,title:'Different priorities'}));
+ s.append(UEVisual.steps([{emoji:'💬',title:'Discuss · 4 min',text:'Compare options and ask questions.'},{emoji:'🤝',title:'Negotiate · 4 min',text:'Agree on one café and each person’s order.'},{emoji:'🍽️',title:'Order · 4 min',text:'Role-play customer and waiter.'}],{title:'12-minute mission'}));
+ s.append(talkCards('k7',[cue('Agree on one café, what each person will order and the total price. Disagree politely at least once, then find a compromise.','Выберите одно кафе, заказ для каждого и общую цену. Один раз вежливо возразите, затем найдите компромисс.',['I’d rather go to…','I see your point, but…','What if we…?','I’d like some…'],['How much is it?','Do they have any…?','What would you order?'],['quiet','budget','new experience','healthy food'])],'Café negotiation'));
+ s.append(h('details',{class:'bookdet'},h('summary',null,'🎲 Surprise · open after choosing'),h('p',null,'Your first-choice main dish is sold out. The waiter offers a different dish. Stay within your budget.')));
+ s.append(talkCards('k7',[cue('You are now the customer. Order your meal, ask about an unavailable dish and choose an alternative. Swap roles if time allows.','Закажи еду, уточни наличие блюда и выбери замену. Если есть время, поменяйтесь ролями.',['I’d like…','Do you have any…?','Could I have some…?','What do you recommend?'],['Anything to drink?','Is there any…?','How much is that?'],['main course','side dish','drink','bill'])],'Restaurant role-play'));
+ reserve(s,'Record a short recap',recorder('Unit2_Challenge_Interview'));
+ s=section(KEYS[7],7);
+ s.append(UEVisual.steps([{emoji:'💬',title:'Improve',text:'Correct two sentences.'},{emoji:'✨',title:'Reuse',text:'Say one new personal example.'},{emoji:'🎯',title:'Reflect',text:'Which task was easiest or hardest?'}],{title:'4-minute wrap-up'}));
+ s.append(talkCards('k8',[cue('Say one improved sentence and one true sentence using Unit 2 language.','Исправь одну фразу и придумай новый пример о себе.',['I usually…','I enjoy + -ing…','We don’t need any…'],['Can you give another example?'],['food','habits','preferences'])],'Feedback'));
+ glossAll($('#lesson'));checkYourself(CAN_DO);
 }
 
 /* ===== LESSON END ===== */
