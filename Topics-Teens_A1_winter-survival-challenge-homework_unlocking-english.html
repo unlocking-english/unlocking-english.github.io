@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Winter Survival: Day 3 · Unlocking English with Val · Unlocking English with Val</title>
+<title>Winter Survival: Day 3 Adventure · Unlocking English with Val · Unlocking English with Val</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap&subset=cyrillic" rel="stylesheet">
@@ -402,6 +402,91 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--coffee);bo
   .picq .pq{padding:var(--space-3)}
 }
 </style>
+
+<style id="ue-kids-redesign">
+:root{
+  --besh:#f6fbff;
+  --paper:#ffffff;
+  --sand:#eef7ff;
+  --hazelnut:#ffd88f;
+  --coffee:#5e4d8b;
+  --espresso:#46366f;
+  --ink:#2f355e;
+  --muted:#62719a;
+  --line:#d7e7ff;
+  --columbia-blue:#b8ecff;
+  --mist:#eef8ff;
+  --denim:#5ca8ff;
+  --correct:#2d8a58;
+  --correct-tint:#e9f8ef;
+  --wrong:#c54f63;
+  --wrong-tint:#ffecef;
+}
+body{
+  background:
+    radial-gradient(circle at 16px 16px, rgba(255,255,255,.92) 0 2px, transparent 2.4px) 0 0/34px 34px,
+    linear-gradient(180deg,#eaf8ff 0%,#f4f8ff 46%,#fff7fb 100%);
+}
+.topbar{background:linear-gradient(90deg,#7dd9ff,#a5e8ff,#ffd98e,#ffc5df)!important; box-shadow:0 4px 14px rgba(64,93,157,.15)}
+header.wrap .hero{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(145deg,#ffffff 0%,#eef8ff 40%,#fef3fa 100%)!important;
+  border:3px solid rgba(255,255,255,.95);
+  box-shadow:0 18px 40px rgba(92,123,191,.16), inset 0 1px 0 rgba(255,255,255,.9);
+}
+header.wrap .hero::before, header.wrap .hero::after{
+  content:""; position:absolute; border-radius:50%; pointer-events:none; filter:blur(2px); opacity:.55;
+}
+header.wrap .hero::before{width:200px;height:200px; right:-50px; top:-65px; background:radial-gradient(circle,#b8ecff 0%, rgba(184,236,255,0) 72%)}
+header.wrap .hero::after{width:230px;height:230px; left:-70px; bottom:-90px; background:radial-gradient(circle,#ffd7ef 0%, rgba(255,215,239,0) 72%)}
+#lessonTitle{color:#3f3b75!important; text-shadow:0 2px 0 rgba(255,255,255,.8)}
+#lessonDesc{font-size:1.05rem}
+#lessonAccent{background:linear-gradient(90deg,#7dd9ff,#ffd88f,#ffc3df)!important; height:10px!important; border-radius:999px!important}
+#heroPics,.hero-pics{display:flex;flex-wrap:wrap;gap:10px;align-items:center;min-height:48px}
+.ue-kid-sticker{
+  display:grid;place-items:center; width:48px;height:48px; border-radius:16px;
+  background:rgba(255,255,255,.9); border:2px solid rgba(122,181,255,.35);
+  box-shadow:0 8px 18px rgba(92,123,191,.14); font-size:26px;
+  transform:rotate(var(--r,0deg)); animation:ueKidFloat var(--d,4.8s) ease-in-out infinite;
+}
+.ue-kid-sticker:nth-child(2n){background:rgba(255,247,214,.95)}
+.ue-kid-sticker:nth-child(3n){background:rgba(255,236,245,.95)}
+.ue-kid-badge{display:inline-flex; align-items:center; gap:8px; margin-top:12px; padding:8px 14px; border-radius:999px; background:#fff; border:2px dashed #9dd6ff; color:#4b4f8d; font-weight:700; box-shadow:0 8px 20px rgba(92,123,191,.12)}
+@keyframes ueKidFloat{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-7px) rotate(calc(var(--r,0deg) + 4deg))}}
+main section, main article, .card, .bank, details, .fb, .fh, .uet, [class*="card"], [class*="panel"]{
+  border-radius:20px!important;
+}
+main section, .card, .bank, details, .fb, .fh, .uet, [class*="panel"]{
+  border:2px solid rgba(157,214,255,.35)!important;
+  box-shadow:0 10px 24px rgba(92,123,191,.10)!important;
+  background:rgba(255,255,255,.9)!important;
+}
+button, .btn, [role="button"], input[type="button"], input[type="submit"], summary{
+  border-radius:999px!important;
+}
+button, .btn, input[type="button"], input[type="submit"]{
+  background:linear-gradient(180deg,#8fdfff 0%,#6fb7ff 100%)!important;
+  border:0!important; color:#16314d!important; font-weight:700!important;
+  box-shadow:0 8px 16px rgba(96,148,230,.18)!important;
+}
+button:hover, .btn:hover, input[type="button"]:hover, input[type="submit"]:hover{filter:brightness(1.04)}
+summary{
+  background:#fff8da!important; color:#5a5282!important; font-weight:700!important; padding:.45rem .8rem!important; border:2px dashed #ffd88f!important;
+}
+input, textarea, select{
+  border-radius:16px!important; border:2px solid #cfe6ff!important; background:#fff!important;
+}
+progress, .progress, [class*="progress"]{accent-color:#66baff}
+h2,h3,h4{color:#40437f!important}
+small, .small, .muted{color:#6a78a2!important}
+.logo-box{border-radius:24px!important; background:linear-gradient(180deg,#fff 0%,#eef7ff 100%)!important; border:2px solid rgba(157,214,255,.35)!important}
+@media (max-width:720px){
+  .ue-kid-sticker{width:40px;height:40px;font-size:22px}
+  .ue-kid-badge{font-size:.92rem;padding:7px 12px}
+}
+</style>
+
 </head>
 <body>
 <div class="topbar" aria-hidden="true"><div id="topbar"></div></div>
@@ -1843,14 +1928,14 @@ function listenReport(s,key,title,script,ru,items,options){const card=h('div',{c
 function planChoice(s,days){const refs=[];const area=h('div',{class:'card ws-planner'});days.forEach(([label,w,ru,choices])=>{const sel=h('select',{'aria-label':label},h('option',{value:''},'Choose an activity'),...choices.map(([en,rr])=>h('option',{value:en},en+' — '+rr)));area.append(h('div',{class:'ws-day'},h('b',null,label),h('span',null,w,' ',ruHide(ru)),sel));refs.push([label,sel]);sel.addEventListener('change',paint);});s.append(area);function paint(){const node=$('#ws-plan');if(node)node.replaceChildren(...refs.map(([l,x])=>h('p',null,h('b',null,l+': '),x.value||'…')));refresh();}REPORT.push(()=>['== MY WEEKEND PLAN ==',...refs.map(([l,x])=>l+': '+(x.value||'—'))]);return paint;}
 function generator(s){const host=h('div',{class:'uet'});s.append(h('details',{class:'card'},h('summary',null,'Extra round · Practice Generator (optional)'),h('p',null,'Choose Mix or Words. Say the answer first, then check. · Сначала произнеси, затем проверь.'),host));document.addEventListener('DOMContentLoaded',()=>practiceGen(host,{id:'winter-mix',size:5,words:[...WEATHER.slice(0,4),...ACT.slice(0,4)].map(x=>({w:x[0],ru:x[1],pic:x[2]})),sentences:[{q:'We … go skiing. The slopes are closed.',options:['can','can’t'],answer:1,ru:'Мы не можем кататься: склоны закрыты.'},{q:'We can … sledging.',options:['go','to go'],answer:0,ru:'Мы можем кататься на санках.'},{order:'We can make a snow angel.'},{order:'It is freezing cold.'}]}),{once:true});}
 
-const LESSON={eyebrow:'Homework · Teens A1 · Winter activities & weather',titleHTML:'Winter Survival <em>Day 3</em>',description:'The final day at the resort. Remember your winter words, check the new forecast and send your friend a voice message.',descriptionRu:'Последний день на курорте: повтори слова, проверь прогноз и запиши голосовое сообщение другу.',duration:'20 min',accent:'Day 3 · Make a new plan',fileName:"Topics-Teens_A1_winter-survival-challenge-homework",voice:'en-GB'};
+const LESSON={eyebrow:'Homework · Teens A1 · Winter activities & weather',titleHTML:'Winter Survival <em>Day 3 Adventure</em>',description:'The final day at the resort. Remember your winter words, check the new forecast and send your friend a voice message.',descriptionRu:'Последний день на курорте: повтори слова, проверь прогноз и запиши голосовое сообщение другу.',duration:'20 min',accent:'Day 3 Adventure · Make a new plan',fileName:"Topics-Teens_A1_winter-survival-challenge-homework",voice:'en-GB'};
 const KEYS=[{id:'k1',tag:'Key 01 · Weather',title:'Weather <em>recall</em>',ru:'Вспоминаем погоду',art:'sound'},{id:'k2',tag:'Key 02 · Activities',title:'Winter <em>words</em>',ru:'Занятия и одежда',art:'blocks'},{id:'k3',tag:'Key 03 · Grammar',title:'Can or <em>can’t?</em>',ru:'Тренируем конструкции',art:'star'},{id:'k4',tag:'Key 04 · Message',title:'A new <em>forecast</em>',ru:'Сообщение друга',art:'book'},{id:'k5',tag:'Key 05 · Output',title:'Voice <em>message</em>',ru:'Твой план',art:'bubbles'}];
 const MISSION={what:['Remember the winter words','Use can / can’t','Send a short voice message'],whatRu:['Вспомни зимние слова','Используй can / can’t','Запиши короткое голосовое'],why:'Practise the language from your winter weekend.',whyRu:'Повтори язык зимнего приключения.'};
 function build(){headerStd([[20,'Minutes'],[8,'Core phrases'],[5,'Keys']],['❄️','🏂']);bankCards();guide();
 {const s=section(KEYS[0],0);s.append(missionCard(MISSION));taskHead(s,'A','Recall first','Say the English word, then choose. Use the guide only if needed.','Сначала произнеси английское слово, затем выбери. Подсказка — при необходимости.');quiz(s,'k1',[q('🌨️ Метель','',['a blizzard','icy','a snowdrift'],'a blizzard'),q('🏔️ Сугроб','',['snowy','a snowdrift','a blizzard'],'a snowdrift'),q('🥶 Очень холодно','',['freezing cold','windy','icy'],'freezing cold'),q('🧊 Скользкий, обледенелый','',['snowy','icy','windy'],'icy')],'Weather recall',WEATHER.map(x=>x.slice(0,2)));pron(s,{w:'blizzard',ipa:'ˈblɪzəd',ru:'метель',mode:'read',tip:'Первый слог ударный.'});pron(s,{w:'gloves',ipa:'ɡlʌvz',ru:'перчатки',mode:'read',tip:'Последние звуки звонкие.'});}
 {const s=section(KEYS[1],1);taskHead(s,'A','Activities','Say the activity before you click.','Сначала назови занятие.');quiz(s,'k2',[q('🏂 Кататься на сноуборде','',['go skiing','go snowboarding','go sledging'],'go snowboarding'),q('🛷 Кататься на санках','',['go sledging','go ice skating','go skiing'],'go sledging'),q('☃️ Играть в снежки','',['make a snow angel','have a snowball fight','go sledging'],'have a snowball fight'),q('👼 Делать снежного ангела','',['make a snow angel','go snowboarding','have a snowball fight'],'make a snow angel')],'Activities recall',ACT.map(x=>x.slice(0,2)));quiz(s,'k2',[q('🧤 What are these?','Что это?',['gloves','winter boots','a scarf'],'gloves'),q('🧥 What is this?','Что это?',['a hat','a winter jacket','a jumper'],'a winter jacket')],'Clothes',CLOTHES.map(x=>x.slice(0,2)));}
 {const s=section(KEYS[2],2);s.append(ruleCard('can / can’t + verb',['We can go sledging.','We can’t go skiing.'],'Глагол без to / -s.'));taskHead(s,'A','Choose the form','Complete the sentences.','Выбери подходящий вариант.');s.append(choiceList('k3',[["We can {go|to go} snowboarding.",'Мы можем кататься на сноуборде.'],["We can {make|makes} a snow angel.",'Мы можем сделать снежного ангела.'],["The ski slopes are closed. We {can’t|can} go skiing.",'Склоны закрыты. Мы не можем кататься на лыжах.']],3,'Grammar review',true));s.append(ruEn('k3',[{q:'Мы можем играть в снежки.',a:['We can have a snowball fight.'],hint:'We can …'},{q:'Мы не можем кататься на санках.',a:['We can’t go sledging.','We cannot go sledging.'],hint:'We can’t …'}],'Translate and self-check'));}
-{const s=section(KEYS[3],3);taskHead(s,'A','Day 3 · message from Kate','Read the message. What is the weather? What can you do?','Прочитай сообщение. Какая погода? Что можно делать?');const msg="Hi! It's snowy and freezing cold today. There are snowdrifts near the cabin. The ski slopes are closed, but the park is open. We can go sledging or make a snow angel in the park. I need my gloves and winter jacket. Do you want to come?";s.append(UEVisual.article({title:'Kate · Day 3',emoji:'📱',paragraphs:[h('span',{class:'qtext'},msg)],ru:'Привет! Сегодня снежно и очень холодно. Рядом с домиком сугробы. Склоны закрыты, но парк открыт. Мы можем покататься на санках или сделать снежного ангела в парке. Мне нужны перчатки и зимняя куртка. Хочешь пойти?',audio:listenBtn(msg,'Listen')}));quiz(s,'k4',[q('What is the weather?','Какая погода?',['snowy and freezing cold','sunny and warm'],'snowy and freezing cold'),q('What can we do?','Что можно делать?',['go sledging in the park','go skiing on the slopes'],'go sledging in the park')],'Message comprehension',[['snowy and freezing cold','снежно и очень холодно'],['sunny and warm','солнечно и тепло'],['go sledging in the park','кататься на санках в парке'],['go skiing on the slopes','кататься на лыжах на склонах']]);}
+{const s=section(KEYS[3],3);taskHead(s,'A','Day 3 Adventure · message from Kate','Read the message. What is the weather? What can you do?','Прочитай сообщение. Какая погода? Что можно делать?');const msg="Hi! It's snowy and freezing cold today. There are snowdrifts near the cabin. The ski slopes are closed, but the park is open. We can go sledging or make a snow angel in the park. I need my gloves and winter jacket. Do you want to come?";s.append(UEVisual.article({title:'Kate · Day 3 Adventure',emoji:'📱',paragraphs:[h('span',{class:'qtext'},msg)],ru:'Привет! Сегодня снежно и очень холодно. Рядом с домиком сугробы. Склоны закрыты, но парк открыт. Мы можем покататься на санках или сделать снежного ангела в парке. Мне нужны перчатки и зимняя куртка. Хочешь пойти?',audio:listenBtn(msg,'Listen')}));quiz(s,'k4',[q('What is the weather?','Какая погода?',['snowy and freezing cold','sunny and warm'],'snowy and freezing cold'),q('What can we do?','Что можно делать?',['go sledging in the park','go skiing on the slopes'],'go sledging in the park')],'Message comprehension',[['snowy and freezing cold','снежно и очень холодно'],['sunny and warm','солнечно и тепло'],['go sledging in the park','кататься на санках в парке'],['go skiing on the slopes','кататься на лыжах на склонах']]);}
 {const s=section(KEYS[4],4);taskHead(s,'A','Reply to Kate','Prepare 5–6 sentences. Describe the weather, clothes, two activities and one thing you cannot do. Then record and send.','Подготовь 5–6 фраз: погода, одежда, два занятия, одно ограничение. Затем запиши и отправь голосовое.');s.append(UEVisual.support({language:['It’s … .','There are … .','I need … .','We can … .','We can’t … because … .'],questions:QUESTIONS,ideas:['snowdrifts','gloves','sledging','snow angel','ski slopes closed']}));s.append(writeBox('k5','Reply to Kate','My reply',[['5–6 sentences'],['4 winter phrases'],['can and can’t'],['one reason with because']],"Hi Kate! It’s …", "Hi Kate! It’s snowy. There are big snowdrifts. I need my gloves. We can go sledging. We can make a snow angel. We can’t go skiing because the slopes are closed.",6));s.append(recorder('winter-day3'));s.append(speakSteps('k5',[["Read your own reply aloud or record it.","Прочитай свой ответ вслух или запиши голосовое. Отправь файл учителю отдельно.",FRAMES,QUESTIONS,['snowy','gloves','sledging','snow angel']]],'Voice message'));generator(s);}
 glossAll($('#lesson'));checkYourself(CAN_DO);}
 
@@ -2907,5 +2992,30 @@ useMotivation();
   apply(saved,false);
 })();
 </script>
+
+<script id="ue-kids-redesign-script">
+(()=>{
+  const heroPics=document.getElementById('heroPics');
+  if(heroPics && !heroPics.querySelector('.ue-kid-sticker')){
+    const icons=['❄️','🛷','⛷️','🧤','☕','🎿'];
+    icons.forEach((icon,i)=>{
+      const s=document.createElement('span');
+      s.className='ue-kid-sticker';
+      s.style.setProperty('--r', `${[-8,7,-6,9,-7,6][i]}deg`);
+      s.style.setProperty('--d', `${4.4 + (i%3)*.5}s`);
+      s.textContent=icon;
+      heroPics.appendChild(s);
+    });
+  }
+  const desc=document.getElementById('lessonDesc');
+  if(desc && !document.querySelector('.ue-kid-badge')){
+    const badge=document.createElement('div');
+    badge.className='ue-kid-badge';
+    badge.innerHTML='✨ <span>Adventure mode: ON</span>';
+    desc.insertAdjacentElement('afterend', badge);
+  }
+})();
+</script>
+
 </body>
 </html>

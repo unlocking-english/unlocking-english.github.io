@@ -402,6 +402,91 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--coffee);bo
   .picq .pq{padding:var(--space-3)}
 }
 </style>
+
+<style id="ue-kids-redesign">
+:root{
+  --besh:#f6fbff;
+  --paper:#ffffff;
+  --sand:#eef7ff;
+  --hazelnut:#ffd88f;
+  --coffee:#5e4d8b;
+  --espresso:#46366f;
+  --ink:#2f355e;
+  --muted:#62719a;
+  --line:#d7e7ff;
+  --columbia-blue:#b8ecff;
+  --mist:#eef8ff;
+  --denim:#5ca8ff;
+  --correct:#2d8a58;
+  --correct-tint:#e9f8ef;
+  --wrong:#c54f63;
+  --wrong-tint:#ffecef;
+}
+body{
+  background:
+    radial-gradient(circle at 16px 16px, rgba(255,255,255,.92) 0 2px, transparent 2.4px) 0 0/34px 34px,
+    linear-gradient(180deg,#eaf8ff 0%,#f4f8ff 46%,#fff7fb 100%);
+}
+.topbar{background:linear-gradient(90deg,#7dd9ff,#a5e8ff,#ffd98e,#ffc5df)!important; box-shadow:0 4px 14px rgba(64,93,157,.15)}
+header.wrap .hero{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(145deg,#ffffff 0%,#eef8ff 40%,#fef3fa 100%)!important;
+  border:3px solid rgba(255,255,255,.95);
+  box-shadow:0 18px 40px rgba(92,123,191,.16), inset 0 1px 0 rgba(255,255,255,.9);
+}
+header.wrap .hero::before, header.wrap .hero::after{
+  content:""; position:absolute; border-radius:50%; pointer-events:none; filter:blur(2px); opacity:.55;
+}
+header.wrap .hero::before{width:200px;height:200px; right:-50px; top:-65px; background:radial-gradient(circle,#b8ecff 0%, rgba(184,236,255,0) 72%)}
+header.wrap .hero::after{width:230px;height:230px; left:-70px; bottom:-90px; background:radial-gradient(circle,#ffd7ef 0%, rgba(255,215,239,0) 72%)}
+#lessonTitle{color:#3f3b75!important; text-shadow:0 2px 0 rgba(255,255,255,.8)}
+#lessonDesc{font-size:1.05rem}
+#lessonAccent{background:linear-gradient(90deg,#7dd9ff,#ffd88f,#ffc3df)!important; height:10px!important; border-radius:999px!important}
+#heroPics,.hero-pics{display:flex;flex-wrap:wrap;gap:10px;align-items:center;min-height:48px}
+.ue-kid-sticker{
+  display:grid;place-items:center; width:48px;height:48px; border-radius:16px;
+  background:rgba(255,255,255,.9); border:2px solid rgba(122,181,255,.35);
+  box-shadow:0 8px 18px rgba(92,123,191,.14); font-size:26px;
+  transform:rotate(var(--r,0deg)); animation:ueKidFloat var(--d,4.8s) ease-in-out infinite;
+}
+.ue-kid-sticker:nth-child(2n){background:rgba(255,247,214,.95)}
+.ue-kid-sticker:nth-child(3n){background:rgba(255,236,245,.95)}
+.ue-kid-badge{display:inline-flex; align-items:center; gap:8px; margin-top:12px; padding:8px 14px; border-radius:999px; background:#fff; border:2px dashed #9dd6ff; color:#4b4f8d; font-weight:700; box-shadow:0 8px 20px rgba(92,123,191,.12)}
+@keyframes ueKidFloat{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-7px) rotate(calc(var(--r,0deg) + 4deg))}}
+main section, main article, .card, .bank, details, .fb, .fh, .uet, [class*="card"], [class*="panel"]{
+  border-radius:20px!important;
+}
+main section, .card, .bank, details, .fb, .fh, .uet, [class*="panel"]{
+  border:2px solid rgba(157,214,255,.35)!important;
+  box-shadow:0 10px 24px rgba(92,123,191,.10)!important;
+  background:rgba(255,255,255,.9)!important;
+}
+button, .btn, [role="button"], input[type="button"], input[type="submit"], summary{
+  border-radius:999px!important;
+}
+button, .btn, input[type="button"], input[type="submit"]{
+  background:linear-gradient(180deg,#8fdfff 0%,#6fb7ff 100%)!important;
+  border:0!important; color:#16314d!important; font-weight:700!important;
+  box-shadow:0 8px 16px rgba(96,148,230,.18)!important;
+}
+button:hover, .btn:hover, input[type="button"]:hover, input[type="submit"]:hover{filter:brightness(1.04)}
+summary{
+  background:#fff8da!important; color:#5a5282!important; font-weight:700!important; padding:.45rem .8rem!important; border:2px dashed #ffd88f!important;
+}
+input, textarea, select{
+  border-radius:16px!important; border:2px solid #cfe6ff!important; background:#fff!important;
+}
+progress, .progress, [class*="progress"]{accent-color:#66baff}
+h2,h3,h4{color:#40437f!important}
+small, .small, .muted{color:#6a78a2!important}
+.logo-box{border-radius:24px!important; background:linear-gradient(180deg,#fff 0%,#eef7ff 100%)!important; border:2px solid rgba(157,214,255,.35)!important}
+@media (max-width:720px){
+  .ue-kid-sticker{width:40px;height:40px;font-size:22px}
+  .ue-kid-badge{font-size:.92rem;padding:7px 12px}
+}
+</style>
+
 </head>
 <body>
 <div class="topbar" aria-hidden="true"><div id="topbar"></div></div>
@@ -1848,12 +1933,12 @@ const KEYS=[{id:'k1',tag:'Key 01 · Check-in',title:'Winter <em>check-in</em>',r
 const MISSION={what:['Describe winter weather','Choose clothes and activities','Explain your weekend plan in 5–6 sentences'],whatRu:['Опиши зимнюю погоду','Выбери одежду и занятия','Расскажи о плане выходных в 5–6 предложениях'],why:'Use English to make decisions, not just to click answers.',whyRu:'Английский нужен, чтобы принимать решения, а не просто нажимать кнопки.'};
 const TEACHER={minutes:60,goals:['Give a 5–6 sentence weekend plan with at least four target phrases and can/can’t, using the guide.'],ru:{goals:['С опорами составляет 5–6 предложений, минимум 4 целевых выражения и can/can’t.'],points:['Не вводить 18 единиц как новые: 8 приоритетных, остальное узнавание. На разминке отметить знакомое, сокращать ввод.','MFP: показать контекст/картинку, озвучить, повторить и проверить значение. A blizzard / a snowdrift — существительные, icy / freezing cold — описание. It is icy, there is a snowdrift.','go + -ing, can/can’t + глагол без to/-s. Because — готовая связка; не отдельная грамматика.','Сначала сказать, потом кликнуть. Не требовать скрытия словаря до готовности. Закрытие курорта — условие игры, не реальные советы по выживанию.','2 короткие смены активности: после погоды — встать и изобразить одежду; после активностей — teacher vs student mime. Фиксировать ошибки, исправить после финала.']},plan:[['Check-in',6,'Ask preferences; diagnose known words','Answer, select known words orally','Use Russian support if needed','k1'],['Weather alert',10,'Elicit 4 core words; model pronunciation; radio gist/detail','Listen, choose, say words','It’s / there is','k2'],['Backpack',8,'Model one choice, pretend to pack shorts, invite correction','Choose extras and explain','I need / don’t need','k3'],['Activities',10,'Model chunks; guess mime; discover can/can’t','Recall, correct, speak','go + -ing; no to after can','k4'],['Unexpected events',10,'Read short chats; ask why; close slopes for day 2','React, create plan for 3 days','Because as frame','k5'],['Final plan',10,'Give 1 minute prep; listen and ask follow-up; delayed correction','Speak 5–6 sentences; self-assess','At least 4 target chunks','k6'],['Buffer',6,'Transitions, retrieval and feedback','Review difficult words','No new language','']]};
 function build(){headerStd([[60,'Minutes'],[8,'Core phrases'],[3,'Days']],['🏔️','🌨️','🏂']);bankCards();guide();let updatePlan;
-{const s=section(KEYS[0],0);s.append(banner(),missionCard(MISSION));taskHead(s,'A','Winter vibes','Tell your teacher: what do you like in winter?','Расскажи, что тебе нравится зимой. Учитель отмечает знакомые слова.');s.append(talkCards('k1',[["Snowboarding or ice skating? Hot chocolate or a snowball fight?","Сноуборд или коньки? Горячий шоколад или снежки?",['I like … .','I don’t like … .'],['What do you like?','And you?'],['snowboarding','ice skating','hot chocolate','snowball fight']]],'Winter check-in'));s.append(UEVisual.timeline([{when:'Day 1',title:'Arrive',emoji:'🏠',text:'Check the forecast and pack.'},{when:'Day 2',title:'Weather changes',emoji:'🌨️',text:'Find a new plan.'},{when:'Day 3',title:'Enjoy the weekend',emoji:'🏂',text:'Choose your activities.'}]));}
+{const s=section(KEYS[0],0);s.append(banner(),missionCard(MISSION));taskHead(s,'A','Winter vibes','Tell your teacher: what do you like in winter?','Расскажи, что тебе нравится зимой. Учитель отмечает знакомые слова.');s.append(talkCards('k1',[["Snowboarding or ice skating? Hot chocolate or a snowball fight?","Сноуборд или коньки? Горячий шоколад или снежки?",['I like … .','I don’t like … .'],['What do you like?','And you?'],['snowboarding','ice skating','hot chocolate','snowball fight']]],'Winter check-in'));s.append(UEVisual.timeline([{when:'Day 1',title:'Arrive',emoji:'🏠',text:'Check the forecast and pack.'},{when:'Day 2',title:'Weather changes',emoji:'🌨️',text:'Find a new plan.'},{when:'Day 3 Adventure',title:'Enjoy the weekend',emoji:'🏂',text:'Choose your activities.'}]));}
 {const s=section(KEYS[1],1);s.append(forecast('DAY 1 · MORNING','−5°C','Snowy and windy','Снежно и ветрено','Ski slopes / park','Outdoor ice rink'));taskHead(s,'A','Weather radar','Look, listen and repeat. Then cover the words and say them.','Посмотри, послушай, повтори. Затем закрой слова и назови их.');s.append(lexTiles(WEATHER.slice(0,4),'Core weather'),lexTiles(WEATHER.slice(4),'Quick review'));pron(s,{w:'blizzard',ipa:'ˈblɪzəd',ru:'метель',tip:'Ударение на первый слог; /z/ звонкий.'});pron(s,{w:'snowdrift',ipa:'ˈsnəʊdrɪft',ru:'сугроб',mode:'read',tip:'Первый слог ударный; /əʊ/ — плавный звук.'});taskHead(s,'B','Weather detective','Say the word, then choose.','Сначала скажи слово, потом выбери.');quiz(s,'k2',[q('🌨️ Strong wind and lots of snow.','Сильный ветер и много снега.',['a blizzard','a snowdrift','icy'],'a blizzard'),q('🏔️ A big pile of snow.','Большая куча снега.',['freezing cold','a snowdrift','windy'],'a snowdrift'),q('🧊 The ground is covered with ice.','Земля покрыта льдом.',['icy','snowy','a blizzard'],'icy'),q('🥶 Very, very cold.','Очень-очень холодно.',['windy','freezing cold','a snowdrift'],'freezing cold')],'Weather recall',WEATHER.map(x=>x.slice(0,2)));taskHead(s,'C','Radio update','Listen once for the weather. Listen again for the change.','Послушай прогноз: сначала погода, затем что меняется.');listenReport(s,'k2','Tomorrow morning','Hello! Today it is snowy and windy. Tomorrow there is a blizzard. It is freezing cold. There are big snowdrifts. The ski slopes and the park are closed. Stay indoors.','Здравствуйте! Сегодня снежно и ветрено. Завтра метель. Очень холодно. Большие сугробы. Склоны и парк закрыты. Оставайтесь в помещении.',[q('What is the weather tomorrow?','Какая погода завтра?',['a blizzard','sunny'],'a blizzard'),q('What is closed?','Что закрыто?',['the ski slopes and the park','the cabin'],'the ski slopes and the park')],[['a blizzard','метель'],['sunny','солнечно'],['the ski slopes and the park','склоны и парк'],['the cabin','домик']]);}
 {const s=section(KEYS[2],2);taskHead(s,'A','Pack your bag','Look at the clothes. Say each item. Stand up and mime putting it on.','Назови одежду и покажи, как её надеваешь.');s.append(lexTiles(CLOTHES,'Clothes · quick review'));pron(s,{w:'gloves',ipa:'ɡlʌvz',ru:'перчатки',tip:'Конец /vz/ звонкий; не произноси /s/.'});backpack(s);s.append(talkCards('k3',[["Explain your backpack. Pick three items and say why.","Назови три вещи и объясни выбор.",['I need … because it’s cold.','I don’t need … .','I’ve got … .'],['What do you need?','Why?'],['gloves','winter boots','scarf','headphones']]],'Pack and explain'));}
 {const s=section(KEYS[3],3);taskHead(s,'A','Winter bucket list','Listen, repeat and choose two activities you like.','Послушай, повтори, выбери два любимых занятия.');s.append(lexTiles(ACT.slice(0,4),'Core activities'),lexTiles(ACT.slice(4),'More choices'));taskHead(s,'B','Guess the activity','Mime one activity or describe it with simple words. Your teacher guesses. Swap roles.','Покажи или опиши действие. Учитель угадывает. Поменяйтесь ролями.');s.append(talkCards('k4',[["Guess two activities. Then make your teacher guess one.","Угадай два занятия, затем загадай одно учителю.",['You can … .','Is it …?','Yes! / No!'],['Can you guess?','What is it?'],['snowboarding','sledging','snow angel','snowball fight']]],'Alias / mime'));s.append(UEVisual.compare([{title:'Day 1 · Slopes open',emoji:'🏂',text:'We can go snowboarding.',ru:'Мы можем кататься на сноуборде.'},{title:'Day 2 · Slopes closed',emoji:'🌨️',text:'We can’t go snowboarding.',ru:'Мы не можем кататься на сноуборде.'}],{columns:2}));quiz(s,'k4',[q('Which means «можем»?','Как сказать «можем»?',['can','can’t'],'can'),q('What comes after can?','Что ставим после can?',['go','to go','goes'],'go')],'Discover the pattern',[['can','можем'],['can’t','не можем'],['go','ехать / идти'],['to go','инфинитив с to'],['goes','форма с -s']]);s.append(ruleCard('can / can’t + verb',['We can go sledging.','We can’t go skiing.','Can we go ice skating? — Yes, we can. / No, we can’t.'],'После can / can’t глагол без to и -s. Для занятий go + -ing.'));s.append(choiceList('k4',[["We can {go|to go} sledging.",'Мы можем кататься на санках.'],["The rink is closed. We {can’t|can} go ice skating.",'Каток закрыт. Мы не можем кататься на коньках.'],["We can {make|makes} a snow angel.",'Мы можем сделать снежного ангела.']],17,'Can / can’t',true));}
-{const s=section(KEYS[4],4);s.append(forecast('DAY 2 · WEATHER ALERT','−15°C','A blizzard · big snowdrifts','Метель, большие сугробы','Cabin / indoor café','Slopes / outdoor park / rink'));taskHead(s,'A','Winter Crew','Read the chats. Correct the funny ideas. Say your answer before clicking.','Прочитай сообщения друзей. Исправь нелепые идеи. Сначала скажи ответ.');s.append(UEVisual.dialogue([{speaker:'Alex',emoji:'🧑',text:"Let's go skiing! The slopes are closed, but I'm ready!",ru:'Пойдём кататься на лыжах! Склоны закрыты, но я готов!'},{speaker:'Max',emoji:'🎧',text:"It's freezing cold. I need my shorts!",ru:'Очень холодно. Мне нужны шорты!'},{speaker:'Kate',emoji:'☕',text:"The café is open. Let's drink hot chocolate.",ru:'Кафе открыто. Давайте пить горячий шоколад.'}],{title:'Winter Crew · 3 new messages'}));quiz(s,'k5',[q('Alex: Can we go skiing today?','Алекс: можем ли мы покататься сегодня?',['No, we can’t. The slopes are closed.','Yes, we can.'],'No, we can’t. The slopes are closed.'),q('Max: Do I need shorts?','Макс: мне нужны шорты?',['You need a winter jacket.','You need flip-flops.'],'You need a winter jacket.'),q('Kate: What can we do?','Кейт: что мы можем делать?',['We can go snowboarding.','We can drink hot chocolate.'],'We can drink hot chocolate.')],'Chat decisions',[['No, we can’t. The slopes are closed.','Нет, склоны закрыты.'],['Yes, we can.','Да, можем.'],['You need a winter jacket.','Тебе нужна зимняя куртка.'],['You need flip-flops.','Тебе нужны шлёпанцы.'],['We can go snowboarding.','Мы можем кататься на сноуборде.'],['We can drink hot chocolate.','Мы можем пить горячий шоколад.']]);s.append(talkCards('k5',[["Tell your friends your new plan for Day 2.","Предложи друзьям новый план на второй день.",FRAMES,QUESTIONS,['blizzard','stay indoors','hot chocolate','slopes closed']]],'New plan'));s.append(forecast('DAY 3 · GOOD NEWS','−3°C','Snowy and calm','Снежно и безветренно','Slopes / park / rink','None'));taskHead(s,'B','Plan your three days','Choose one activity for each day. Your choices appear in the final mission.','Выбери занятие на каждый день. План появится в финале.');updatePlan=planChoice(s,[['Day 1','Snowy and windy','Снежно и ветрено',[ACT[0],ACT[4],ACT[7]]],['Day 2','A blizzard','Метель',[ACT[6],ACT[7]]],['Day 3','Snowy and calm','Снежно и безветренно',[ACT[0],ACT[1],ACT[2],ACT[3],ACT[4],ACT[5]]]]);}
-{const s=section(KEYS[5],5);s.append(h('div',{class:'ws-hero'},h('span',{class:'ws-kicker'},'FINAL MISSION · YOUR WINTER WEEKEND'),h('h3',null,'Your backpack'),h('p',{id:'ws-packed'},'—'),h('h3',null,'Your three days'),h('div',{id:'ws-plan'})));taskHead(s,'A','Prepare & present','Prepare for one minute. Describe your plan in 5–6 sentences, with at least four winter phrases. Your teacher is your friend: explain your choices.','Подготовься минуту. Расскажи 5–6 фраз, используй минимум 4 изученных выражения. Учитель — твой друг: объясни выбор.');s.append(speakSteps('k6',[["What's your winter survival plan?","Какая погода, что возьмёшь, что можешь делать и какой запасной план?",['On Day 1 it’s … .','I need … .','We can … .','On Day 2 there is … .','We can’t … because … .','On Day 3 we can … .'],QUESTIONS,['snowy','blizzard','gloves','snowboarding','hot chocolate','snow angel']]],'Final survival plan'));s.append(h('div',{class:'card rule'},h('b',null,'Success checklist'),h('p',null,'□ 5–6 sentences · □ 4 winter phrases · □ can and can’t · □ 1 reason with because'),ruHide('5–6 фраз, 4 зимних выражения, can и can’t, одна причина с because.')));s.append(h('div',{class:'ws-finish',id:'ws-finish',hidden:true},h('span',{class:'ws-kicker'},'WEEKEND COMPLETE'),h('h3',null,'Winter Survival Challenge cleared'),h('p',null,'Your plan is ready. Enjoy your winter weekend!')));const finish=$('#ws-finish');const sync=()=>{finish.hidden=!$('#pill-k6').classList.contains('done');};new MutationObserver(sync).observe($('#pill-k6'),{attributes:true,attributeFilter:['class']});generator(s);updatePlan();}
+{const s=section(KEYS[4],4);s.append(forecast('DAY 2 · WEATHER ALERT','−15°C','A blizzard · big snowdrifts','Метель, большие сугробы','Cabin / indoor café','Slopes / outdoor park / rink'));taskHead(s,'A','Winter Crew','Read the chats. Correct the funny ideas. Say your answer before clicking.','Прочитай сообщения друзей. Исправь нелепые идеи. Сначала скажи ответ.');s.append(UEVisual.dialogue([{speaker:'Alex',emoji:'🧑',text:"Let's go skiing! The slopes are closed, but I'm ready!",ru:'Пойдём кататься на лыжах! Склоны закрыты, но я готов!'},{speaker:'Max',emoji:'🎧',text:"It's freezing cold. I need my shorts!",ru:'Очень холодно. Мне нужны шорты!'},{speaker:'Kate',emoji:'☕',text:"The café is open. Let's drink hot chocolate.",ru:'Кафе открыто. Давайте пить горячий шоколад.'}],{title:'Winter Crew · 3 new messages'}));quiz(s,'k5',[q('Alex: Can we go skiing today?','Алекс: можем ли мы покататься сегодня?',['No, we can’t. The slopes are closed.','Yes, we can.'],'No, we can’t. The slopes are closed.'),q('Max: Do I need shorts?','Макс: мне нужны шорты?',['You need a winter jacket.','You need flip-flops.'],'You need a winter jacket.'),q('Kate: What can we do?','Кейт: что мы можем делать?',['We can go snowboarding.','We can drink hot chocolate.'],'We can drink hot chocolate.')],'Chat decisions',[['No, we can’t. The slopes are closed.','Нет, склоны закрыты.'],['Yes, we can.','Да, можем.'],['You need a winter jacket.','Тебе нужна зимняя куртка.'],['You need flip-flops.','Тебе нужны шлёпанцы.'],['We can go snowboarding.','Мы можем кататься на сноуборде.'],['We can drink hot chocolate.','Мы можем пить горячий шоколад.']]);s.append(talkCards('k5',[["Tell your friends your new plan for Day 2.","Предложи друзьям новый план на второй день.",FRAMES,QUESTIONS,['blizzard','stay indoors','hot chocolate','slopes closed']]],'New plan'));s.append(forecast('DAY 3 · GOOD NEWS','−3°C','Snowy and calm','Снежно и безветренно','Slopes / park / rink','None'));taskHead(s,'B','Plan your three days','Choose one activity for each day. Your choices appear in the final mission.','Выбери занятие на каждый день. План появится в финале.');updatePlan=planChoice(s,[['Day 1','Snowy and windy','Снежно и ветрено',[ACT[0],ACT[4],ACT[7]]],['Day 2','A blizzard','Метель',[ACT[6],ACT[7]]],['Day 3 Adventure','Snowy and calm','Снежно и безветренно',[ACT[0],ACT[1],ACT[2],ACT[3],ACT[4],ACT[5]]]]);}
+{const s=section(KEYS[5],5);s.append(h('div',{class:'ws-hero'},h('span',{class:'ws-kicker'},'FINAL MISSION · YOUR WINTER WEEKEND'),h('h3',null,'Your backpack'),h('p',{id:'ws-packed'},'—'),h('h3',null,'Your three days'),h('div',{id:'ws-plan'})));taskHead(s,'A','Prepare & present','Prepare for one minute. Describe your plan in 5–6 sentences, with at least four winter phrases. Your teacher is your friend: explain your choices.','Подготовься минуту. Расскажи 5–6 фраз, используй минимум 4 изученных выражения. Учитель — твой друг: объясни выбор.');s.append(speakSteps('k6',[["What's your winter survival plan?","Какая погода, что возьмёшь, что можешь делать и какой запасной план?",['On Day 1 it’s … .','I need … .','We can … .','On Day 2 there is … .','We can’t … because … .','On Day 3 Adventure we can … .'],QUESTIONS,['snowy','blizzard','gloves','snowboarding','hot chocolate','snow angel']]],'Final survival plan'));s.append(h('div',{class:'card rule'},h('b',null,'Success checklist'),h('p',null,'□ 5–6 sentences · □ 4 winter phrases · □ can and can’t · □ 1 reason with because'),ruHide('5–6 фраз, 4 зимних выражения, can и can’t, одна причина с because.')));s.append(h('div',{class:'ws-finish',id:'ws-finish',hidden:true},h('span',{class:'ws-kicker'},'WEEKEND COMPLETE'),h('h3',null,'Winter Survival Challenge cleared'),h('p',null,'Your plan is ready. Enjoy your winter weekend!')));const finish=$('#ws-finish');const sync=()=>{finish.hidden=!$('#pill-k6').classList.contains('done');};new MutationObserver(sync).observe($('#pill-k6'),{attributes:true,attributeFilter:['class']});generator(s);updatePlan();}
 // Keep personal inventory preview in sync without adding persistence outside the kit.
 const packed=$('#ws-packed');const inventory=$('.ws-inventory');const syncBag=()=>{packed.textContent=[...inventory.querySelectorAll('[aria-pressed="true"] b')].map(x=>x.textContent).join(', ')||'—';};inventory.addEventListener('click',syncBag);syncBag();glossAll($('#lesson'));checkYourself(CAN_DO);}
 
@@ -2910,5 +2995,30 @@ useMotivation();
   apply(saved,false);
 })();
 </script>
+
+<script id="ue-kids-redesign-script">
+(()=>{
+  const heroPics=document.getElementById('heroPics');
+  if(heroPics && !heroPics.querySelector('.ue-kid-sticker')){
+    const icons=['❄️','🛷','⛷️','🧤','☕','🎿'];
+    icons.forEach((icon,i)=>{
+      const s=document.createElement('span');
+      s.className='ue-kid-sticker';
+      s.style.setProperty('--r', `${[-8,7,-6,9,-7,6][i]}deg`);
+      s.style.setProperty('--d', `${4.4 + (i%3)*.5}s`);
+      s.textContent=icon;
+      heroPics.appendChild(s);
+    });
+  }
+  const desc=document.getElementById('lessonDesc');
+  if(desc && !document.querySelector('.ue-kid-badge')){
+    const badge=document.createElement('div');
+    badge.className='ue-kid-badge';
+    badge.innerHTML='✨ <span>Adventure mode: ON</span>';
+    desc.insertAdjacentElement('afterend', badge);
+  }
+})();
+</script>
+
 </body>
 </html>
