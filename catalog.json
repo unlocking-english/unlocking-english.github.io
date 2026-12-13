@@ -644,6 +644,20 @@
       "type": "homework",
       "title": "My Winter Room · Homework",
       "topic": "Winter Decorations"
+    },
+    "Speakout-A2_Unit2_review_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "A2",
+      "type": "lessons",
+      "title": "Unit 2 Review · Food, habits & robot waiters",
+      "routeLesson": "2|2R"
+    },
+    "Speakout-A2_Unit2_review-homework_unlocking-english.html": {
+      "dir": "Speakout",
+      "level": "A2",
+      "type": "homework",
+      "title": "Unit 2 Review · Homework",
+      "routeLesson": "2|2R"
     }
   },
   "hide": [
