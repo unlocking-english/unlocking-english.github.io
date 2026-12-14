@@ -411,6 +411,13 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--coffee);bo
 @media(max-width:620px){.travel-illustrated{grid-template-columns:minmax(0,1fr);gap:6px}.travel-illustrated>.travel-editorial-art{width:92px;justify-self:end}.uev-articlebody>.travel-editorial-art{width:82px;margin-left:10px}}
 
 </style>
+<style>
+/* Lesson-local toolbar spacing */
+#ribbon.has-timer{gap:12px;align-items:center;flex-wrap:wrap;overflow:visible}
+#ribbon.has-timer .lt-timer{position:static;right:auto;box-shadow:none;flex:0 0 auto;margin-left:auto}
+#ribbon.has-timer .keypill{flex:0 0 auto}
+@media(max-width:620px){#ribbon.has-timer{gap:8px}#ribbon.has-timer .lt-timer{margin-left:0}}
+</style>
 </head>
 <body>
 <div class="topbar" aria-hidden="true"><div id="topbar"></div></div>
