@@ -126,7 +126,7 @@ footer{border-top:1px solid var(--line);padding-block:22px 34px;color:var(--mute
 </footer>
 
 <script src="holidays.js"></script>
-<script src="weather.js"></script>
+<script src="weather.js?v=20261214"></script>
 <script>
 /* ===== Settings: the books on the shelf (folder name on GitHub → how it looks) =====
    Add a new book: create a folder with that name on GitHub and add a line here (or it appears automatically). */
@@ -344,12 +344,12 @@ function viewHome(only) {
   }
   var kl = el("div", "keyline");
   GROUPS.forEach(function (g) { var a = el("a", "pill jump" + (only === g.id ? " on" : ""), g.name); a.href = "#" + g.id; kl.append(a); });
-  right.append(kl);
-  hero.append(left, right); w.append(hero);
-  var how = el("section", "how");
-  [["01", "Choose your book", "Выберите учебник и уровень."], ["02", "Open the task", "Откройте урок или домашку и впишите своё имя."], ["03", "Send your report", "В конце нажмите «📸 My report» и пришлите скриншот Вэл."]].forEach(function (s) {
-    var d = el("div", "step"); d.append(el("span", "n", s[0]), el("b", null, s[1])); var p = el("p", null, ""); p.append(el("span", "ru", s[2])); d.append(p); how.append(d); });
-  w.append(how);
+  kl.setAttribute("aria-label","Choose a group · Выберите группу"); w.append(kl);
+  if (FAILED) w.append(el("div", "empty", "Could not load the list of tasks. Please refresh the page in a minute. · Не удалось загрузить список заданий. Обновите страницу через минуту."));
+  GROUPS.forEach(function (g) {
+    if (only && only !== g.id) return;
+    var s = el("section", "grp"); s.id = g.id + "-shelf"; var h2 = el("h2", "sec", g.name); h2.style.color = g.color; s.append(h2, el("p", "secsub", g.sub || ""), shelfOf(g.id)); w.append(s);
+  });
   if (window.UE_CAL) {
     var cs = el("section", "grp"); cs.id = "calendar"; var ch = el("h2", "sec", "Holidays calendar · Календарь праздников"); cs.append(ch, el("p", "secsub", "British, American, Russian and international holidays with themed lessons from this site. · Праздники Британии, США, России и международные — с тематическими уроками с этого сайта."));
     var cbox = el("div"); cs.append(cbox); w.append(cs);
@@ -359,11 +359,11 @@ function viewHome(only) {
     var ws = el("section", "grp"); ws.id = "weather"; ws.append(el("h2", "sec", "Weather warm-up · Разминка о погоде"), el("p", "secsub", "Authentic weather words for every month: tap a card for the meaning and an example. · Живые слова о погоде на каждый месяц: нажмите на карточку, чтобы увидеть перевод и пример."));
     var wbox = el("div"); ws.append(wbox); w.append(ws); UE_WX.render(wbox);
   }
-  if (FAILED) w.append(el("div", "empty", "Could not load the list of tasks. Please refresh the page in a minute. · Не удалось загрузить список заданий. Обновите страницу через минуту."));
-  GROUPS.forEach(function (g) {
-    if (only && only !== g.id) return;
-    var s = el("section", "grp"); s.id = g.id + "-shelf"; var h2 = el("h2", "sec", g.name); h2.style.color = g.color; s.append(h2, el("p", "secsub", g.sub || ""), shelfOf(g.id)); w.append(s);
-  });
+  hero.append(left, right); w.append(hero);
+  var how = el("section", "how");
+  [["01", "Choose your book", "Выберите учебник и уровень."], ["02", "Open the task", "Откройте урок или домашку и впишите своё имя."], ["03", "Send your report", "В конце нажмите «📸 My report» и пришлите скриншот Вэл."]].forEach(function (s) {
+    var d = el("div", "step"); d.append(el("span", "n", s[0]), el("b", null, s[1])); var p = el("p", null, ""); p.append(el("span", "ru", s[2])); d.append(p); how.append(d); });
+  w.append(how);
   app.append(w); window.scrollTo(0, 0);
 }
 /* Configured course routes: modules and lesson codes live on the catalog book entry.
