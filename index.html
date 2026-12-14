@@ -26,7 +26,32 @@ a{color:inherit}
 .search{font:inherit;font-size:15px;width:min(320px,100%);padding:9px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink)}
 .search:focus{outline:none;border-color:var(--coffee)}
 /* hero */
-#calendar,#weather{scroll-margin-top:100px}
+#check-in,#calendar,#weather{scroll-margin-top:100px}
+.uecheck{background:var(--paper,#fff);border:1px solid var(--line,#E6DCD0);border-radius:24px;padding:20px;box-shadow:0 8px 24px rgba(74,52,38,.06);color:var(--ink,#3B2A1F)}
+.uecheck-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.uecheck-tabs{display:flex;flex-wrap:wrap;gap:4px;border-radius:999px;padding:3px;background:var(--besh,#F9F6F0);border:1px solid var(--line,#E6DCD0)}
+.uecheck button{font:600 13px Montserrat,system-ui,sans-serif;cursor:pointer;color:var(--coffee,#6F4E37)}
+.uecheck-tab{padding:8px 14px;border:0;background:none;border-radius:999px}
+.uecheck-tab.on{background:var(--espresso,#4A3426);color:#fff}
+.uecheck-hint{font-size:13px;color:var(--muted,#7A6555)}
+.uecheck-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:18px}
+.uecheck h3{font:700 22px/1.25 'Playfair Display',Georgia,serif;margin:0 0 12px;color:var(--espresso,#4A3426)}
+.uecheck h4{font:600 13px/1.4 Montserrat,system-ui,sans-serif;margin:12px 0 6px;color:var(--muted,#7A6555)}
+.uecheck-questions,.uecheck-responses{display:grid;gap:8px;align-content:start}
+.uecheck-responses{grid-template-columns:repeat(2,minmax(0,1fr))}
+.uecheck-card{border:1px solid var(--line,#E6DCD0);border-radius:14px;background:#FDFBF8;padding:10px;min-width:0}
+.uecheck-card summary{cursor:pointer;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.uecheck-card[open]{background:var(--paper,#fff);border-color:var(--hazelnut,#CFB59E)}
+.uecheck-card .uecheck-ru{display:block;font-size:13px;color:var(--muted,#7A6555);margin-top:7px}
+.uecheck-example{font-size:13px;line-height:1.5;margin:7px 0;color:var(--ink,#3B2A1F)}
+.uecheck-note{font-size:12px;background:var(--mist,#E4EEF5);padding:7px 9px;border-radius:8px;margin:6px 0}
+.uecheck-audio,.uecheck-next{background:var(--paper,#fff);border:1px solid var(--line,#E6DCD0);border-radius:999px;padding:6px 11px;margin-top:6px}
+.uecheck-dialogue{margin-top:16px;padding:16px;border-radius:16px;background:var(--mist,#E4EEF5)}
+.uecheck-line{display:flex;align-items:flex-start;gap:8px;margin:7px 0;font-size:14px;line-height:1.5}
+.uecheck-line .uecheck-audio{flex:none;margin:0;padding:3px 8px}
+.uecheck-dialogue .uecheck-ru{font-size:13px;color:var(--muted,#7A6555);margin-bottom:8px}
+.uecheck :focus-visible{outline:2px solid var(--denim,#3E6A8A);outline-offset:3px}
+@media(max-width:640px){.uecheck{padding:14px}.uecheck-cols{grid-template-columns:1fr}.uecheck-responses{grid-template-columns:repeat(2,minmax(0,1fr))}.uecheck-card{padding:8px}}
 .hero{padding-block:56px 36px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero .logo{width:100%;max-width:440px;height:auto}
 .hero h1{font:600 clamp(30px,4.6vw,48px)/1.12 var(--f-display);color:var(--espresso);margin:0 0 14px;text-wrap:balance}
@@ -320,6 +345,97 @@ function shelfOf(g) {
   });
   return shelf;
 }
+function renderCheckIn(mount, initialMode) {
+  var adultQ=[
+    ["How are you?","Как дела?","Pretty good, thanks. And you?","Универсальное приветствие."],
+    ["How are you doing?","Как ты поживаешь?","I'm doing well, thanks.","Нейтральное, дружелюбное."],
+    ["How are things?","Как идут дела?","Things are good. How about you?","О жизни и делах в целом."],
+    ["How's it going?","Как оно? Как дела?","Not bad! How about you?","Неформальное приветствие."],
+    ["What's up?","Что нового? Как дела?","Not much. You?","Очень неформально; часто отвечают Not much, а не I'm fine."],
+    ["What's happening?","Что происходит? Что нового?","Not much, just working.","Неформально; также может быть буквальным вопросом о происходящем."],
+    ["What's new?","Что нового?","I've been busy with work.","Расскажи новость, если она есть; Nothing much тоже подходит."],
+    ["All right?","Всё хорошо? Как дела?","Yeah, good, thanks. You?","Типичное неформальное британское приветствие."],
+    ["How have you been?","Как ты поживал(а)?","I've been pretty good, thanks.","Когда давно не виделись; часто отвечают I've been..."]
+  ];
+  var adultR=[
+    ["😄","Fantastic!","Фантастически! / Отлично!","I'm feeling fantastic today.","positive"],
+    ["😁","Couldn't be better!","Лучше некуда!","Couldn't be better! I finally got some good news.","positive"],
+    ["😊","Great!","Отлично!","Great, thanks! How about you?","positive"],
+    ["🙂","Pretty good.","Довольно хорошо.","Pretty good, thanks. I had a nice weekend.","positive"],
+    ["😊","Things are good.","Всё хорошо.","Things are good at the moment.","positive"],
+    ["😌","Can't complain.","Не жалуюсь.","Can't complain. Work's going well.","neutral"],
+    ["🙂","Okay.","Нормально.","I'm okay, thanks. A little tired, though.","neutral"],
+    ["🙂","Not bad.","Неплохо.","Not bad, thanks. And you?","neutral"],
+    ["😐","I'm alright.","Я в порядке. / Нормально.","I'm alright, just a bit tired.","neutral"],
+    ["📚","I've been busy.","В последнее время много дел.","I've been busy with work lately.","neutral"],
+    ["😶","Same as always.","Всё как обычно.","Same as always. Nothing much has changed.","neutral"],
+    ["😮‍💨","Hanging in there.","Держусь, справляюсь.","I'm hanging in there. It's been a tough week.","low"],
+    ["😕","I've been better.","Бывало и лучше.","I've been better. I didn't sleep well last night.","low"],
+    ["😔","Not so great.","Не очень.","Not so great, actually. I've had a stressful day.","low"],
+    ["😞","Terrible.","Ужасно.","Terrible, to be honest. I've had a really bad day.","low"]
+  ];
+  var kidQ=[
+    ["How are you?","Как дела?","I'm fine, thank you. And you?","Можно ответить: I'm happy / sad / tired."],
+    ["How are you feeling today?","Как ты себя чувствуешь сегодня?","I'm happy today.","Расскажи о своём настроении."],
+    ["Are you OK?","Ты в порядке?","Yes, I'm OK.","Если нет: No, I'm sad."]
+  ];
+  var kidR=[
+    ["😄","I'm great!","У меня всё отлично!","I'm great! I had fun today.","positive"],
+    ["😊","I'm happy.","Я рад(а).","I'm happy because it's my birthday.","positive"],
+    ["🙂","I'm fine.","У меня всё хорошо.","I'm fine, thank you.","positive"],
+    ["😐","I'm OK.","Я в порядке.","I'm OK, thanks.","neutral"],
+    ["🥱","I'm tired.","Я устал(а).","I'm tired because I didn't sleep well.","neutral"],
+    ["😔","I'm sad.","Мне грустно.","I'm sad today.","low"],
+    ["😠","I'm angry.","Я злюсь.","I'm angry because I lost my toy.","low"],
+    ["🤒","I don't feel well.","Я плохо себя чувствую.","I don't feel well today.","low"]
+  ];
+  var adultD=[
+    ["Everyday greeting · Обычное приветствие",["Hey! How's it going?","Pretty good, thanks. And you?","Can't complain!"]],
+    ["Meeting a friend · Встреча с другом",["Hey! What's up?","Not much, just finished work. You?","Same as always."]],
+    ["After a long time · Давно не виделись",["Hi! How have you been?","I've been busy with work lately. How about you?","I've been pretty good, thanks."]],
+    ["A difficult day · Трудный день",["How are you doing today?","I've been better, actually.","Oh, I'm sorry to hear that. Want to talk about it?"]]
+  ];
+  var kidD=[
+    ["At the start of a lesson · В начале урока",["Hello! How are you?","I'm happy, thank you. And you?","I'm great!"]],
+    ["Feeling tired · Усталость",["How are you feeling today?","I'm tired.","Oh, let's have a little break."]],
+    ["Checking in · Как ты?",["Are you OK?","I'm a bit sad.","I'm sorry to hear that."]]
+  ];
+  var mode=initialMode==="kids"?"kids":"adults",di=0;
+  function sound(phrase){
+    if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window))return;
+    try{var utter=new SpeechSynthesisUtterance(phrase);utter.lang="en-GB";utter.rate=.9;var voice=speechSynthesis.getVoices().find(function(v){return /^en-GB/i.test(v.lang);});if(voice)utter.voice=voice;speechSynthesis.cancel();speechSynthesis.speak(utter);}catch(e){}
+  }
+  function audio(phrase){var b=el("button","uecheck-audio","🔊");b.type="button";b.setAttribute("aria-label","Listen: "+phrase);b.addEventListener("click",function(){sound(phrase);});return b;}
+  function card(title,ru,example,note,phrase){
+    var d=el("details","uecheck-card"),summary=el("summary",null,title);d.append(summary,el("span","uecheck-ru",ru),audio(phrase));
+    if(example){var ex=el("div","uecheck-example",example);ex.append(audio(example));d.append(ex);}
+    if(note)d.append(el("div","uecheck-note",note));return d;
+  }
+  function draw(){
+    mount.innerHTML="";
+    var box=el("div","uecheck"),top=el("div","uecheck-top"),tabs=el("div","uecheck-tabs");
+    [["kids","🧸 Kids"],["adults","🎧 Teens & adults"]].forEach(function(t){
+      var b=el("button","uecheck-tab"+(mode===t[0]?" on":""),t[1]);b.type="button";b.setAttribute("aria-pressed",String(mode===t[0]));b.addEventListener("click",function(){mode=t[0];di=0;draw();});tabs.append(b);
+    });
+    top.append(tabs,el("span","uecheck-hint","Tap a phrase for meaning, usage and audio · Нажми на фразу"));box.append(top);
+    var q=mode==="kids"?kidQ:adultQ,r=mode==="kids"?kidR:adultR,ds=mode==="kids"?kidD:adultD;
+    var cols=el("div","uecheck-cols"),left=el("div"),right=el("div"),ql=el("div","uecheck-questions");
+    left.append(el("h3",null,"Ways to ask · Как спросить"));
+    q.forEach(function(x){ql.append(card(x[0],x[1],x[2],x[3],x[0]));});left.append(ql);
+    right.append(el("h3",null,"How do you feel? · Как ответить"));
+    [["positive","😊 Feeling good · Всё хорошо"],["neutral","😐 So-so · Нормально"],["low","😔 Having a hard day · Не лучший день"]].forEach(function(g){
+      var grid=el("div","uecheck-responses");right.append(el("h4",null,g[1]));
+      r.filter(function(x){return x[4]===g[0];}).forEach(function(x){grid.append(card(x[0]+" "+x[1],x[2],x[3],"",x[1]));});right.append(grid);
+    });
+    cols.append(left,right);box.append(cols);
+    var dialog=el("div","uecheck-dialogue"),d=ds[di%ds.length];dialog.append(el("h3",null,"Mini dialogue · Мини-диалог"),el("div","uecheck-ru",d[0]));
+    d[1].forEach(function(line,i){var row=el("div","uecheck-line");row.append(audio(line),el("span",null,(i%2===0?"A: ":"B: ")+line));dialog.append(row);});
+    var next=el("button","uecheck-next","Next dialogue ›");next.type="button";next.addEventListener("click",function(){di++;draw();});dialog.append(next,el("p","uecheck-hint",mode==="kids"?"Your turn: How are you today?":"Your turn: answer honestly, add a detail, then ask And you? / How about you?"));
+    box.append(dialog);mount.append(box);
+  }
+  draw();
+}
+
 function viewHome(only) {
   var app = document.getElementById("app"); app.innerHTML = "";
   var w = el("div", "wrap");
@@ -351,8 +467,8 @@ function viewHome(only) {
   var kl = el("div", "keyline");
   GROUPS.forEach(function (g) { var a = el("a", "pill jump" + (only === g.id ? " on" : ""), g.name); a.href = "#" + g.id; kl.append(a); });
   kl.setAttribute("aria-label","Navigation · Навигация");
-  [["calendar","📅 Calendar"],["weather","🌤️ Weather"]].forEach(function (entry) {
-    if (entry[0]==="calendar" ? !window.UE_CAL : !window.UE_WX) return;
+  [["check-in","💬 How are you?"],["calendar","📅 Calendar"],["weather","🌤️ Weather"]].forEach(function (entry) {
+    if ((entry[0]==="calendar" && !window.UE_CAL) || (entry[0]==="weather" && !window.UE_WX)) return;
     var link=el("a","pill jump",entry[1]); link.href="#"+entry[0];
     link.addEventListener("click",function(e){ var target=document.getElementById(entry[0]); if(target){e.preventDefault();target.scrollIntoView({block:"start"});} });
     kl.append(link);
@@ -368,6 +484,7 @@ function viewHome(only) {
     if (only && only !== g.id) return;
     var s = el("section", "grp"); s.id = g.id + "-shelf"; var h2 = el("h2", "sec", g.name); h2.style.color = g.color; s.append(h2, el("p", "secsub", g.sub || ""), shelfOf(g.id)); w.append(s);
   });
+  var check=el("section","grp");check.id="check-in";check.append(el("h2","sec","How are you today? · Разминка о настроении"),el("p","secsub","Start your lesson with a little small talk. · Выбери вопрос и ответ, который подходит твоему настроению."));var checkBox=el("div");check.append(checkBox);w.append(check);renderCheckIn(checkBox,only);
   if (window.UE_CAL) {
     var cs = el("section", "grp"); cs.id = "calendar"; var ch = el("h2", "sec", "Holidays calendar · Календарь праздников"); cs.append(ch, el("p", "secsub", "British, American, Russian and international holidays with themed lessons from this site. · Праздники Британии, США, России и международные — с тематическими уроками с этого сайта."));
     var cbox = el("div"); cs.append(cbox); w.append(cs);
