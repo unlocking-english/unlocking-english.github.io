@@ -1,7 +1,27 @@
 {
   "fix": {
-  "Topics-Teens_Theme_winter-room-makeover_unlocking-english.html": {"dir":"Topics Teens","level":"B1–B1+","topic":"Winter Room Makeover","unit":{"k":500,"label":"Winter Room Makeover"},"type":"lessons","title":"Winter Room Makeover"},
-  "Topics-Teens_Theme_winter-room-makeover-homework_unlocking-english.html": {"dir":"Topics Teens","level":"B1–B1+","topic":"Winter Room Makeover","unit":{"k":500,"label":"Winter Room Makeover"},"type":"homework","title":"My Winter Moodboard · Homework"},
+    "Topics-Teens_Theme_winter-room-makeover_unlocking-english.html": {
+      "dir": "Topics Teens",
+      "level": "B1–B1+",
+      "topic": "Winter Room Makeover",
+      "unit": {
+        "k": 500,
+        "label": "Winter Room Makeover"
+      },
+      "type": "lessons",
+      "title": "Winter Room Makeover"
+    },
+    "Topics-Teens_Theme_winter-room-makeover-homework_unlocking-english.html": {
+      "dir": "Topics Teens",
+      "level": "B1–B1+",
+      "topic": "Winter Room Makeover",
+      "unit": {
+        "k": 500,
+        "label": "Winter Room Makeover"
+      },
+      "type": "homework",
+      "title": "My Winter Moodboard · Homework"
+    },
     "GoGetter-3_Unit2-7_language-revision_unlocking-english.html": {
       "dir": "Go Getter",
       "level": "Go Getter 3",
@@ -879,6 +899,28 @@
       "dir": "Topics Teens",
       "level": "A2",
       "type": "lessons"
+    },
+    "Topics-Teens_Theme_winter-decorations_unlocking-english.html": {
+      "dir": "Topics Teens",
+      "level": "A2–A2+",
+      "topic": "Winter Decorations",
+      "unit": {
+        "k": 500,
+        "label": "Winter Decorations · My Winter Room"
+      },
+      "type": "lessons",
+      "title": "Winter Decorations · My Winter Room"
+    },
+    "Topics-Teens_Theme_winter-decorations-homework_unlocking-english.html": {
+      "dir": "Topics Teens",
+      "level": "A2–A2+",
+      "topic": "Winter Decorations",
+      "unit": {
+        "k": 500,
+        "label": "Winter Decorations · My Winter Room"
+      },
+      "type": "homework",
+      "title": "My Winter Room · Homework"
     }
   },
   "hide": [
