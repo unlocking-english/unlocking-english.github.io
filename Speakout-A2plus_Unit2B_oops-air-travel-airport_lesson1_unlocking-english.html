@@ -403,13 +403,13 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--coffee);bo
 }
 
 /* Lesson-local editorial illustration placement */
-.travel-illustrated{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(105px,18%);gap:18px;align-items:start;margin:12px 0}
-.travel-illustrated> :first-child{min-width:0;margin-top:0}
-.travel-illustrated>.travel-editorial-art{width:100%;max-width:170px;height:auto;object-fit:contain;align-self:center;justify-self:center;pointer-events:none}
-.uev-articlebody>.travel-editorial-art{float:right;width:clamp(90px,17%,155px);height:auto;margin:4px 0 10px 18px;pointer-events:none}
+.travel-art-card{position:relative;min-width:0}
+.travel-art-footer{display:flex;justify-content:flex-end;align-items:center;min-height:100px;padding:8px 14px;pointer-events:none}
+.travel-art-footer>.travel-editorial-art{display:block;width:112px;max-width:28%;height:auto;object-fit:contain;transform:rotate(var(--travel-tilt,-8deg));pointer-events:none}
+.travel-art-card:has(.build-line) .travel-art-footer{margin-top:4px}
+.uev-articlebody>.travel-editorial-art{float:right;width:clamp(82px,15%,138px);height:auto;margin:10px 20px 14px 22px;pointer-events:none;transform:rotate(var(--travel-tilt,6deg))}
 .uev-articlebody{display:flow-root}
-@media(max-width:620px){.travel-illustrated{grid-template-columns:minmax(0,1fr);gap:6px}.travel-illustrated>.travel-editorial-art{width:92px;justify-self:end}.uev-articlebody>.travel-editorial-art{width:82px;margin-left:10px}}
-
+@media(max-width:620px){.travel-art-footer{min-height:72px;padding:5px 10px}.travel-art-footer>.travel-editorial-art{width:80px}.uev-articlebody>.travel-editorial-art{width:72px;margin:8px 12px}}
 </style>
 <style>
 /* Lesson-local toolbar spacing */
@@ -2297,8 +2297,8 @@ const PG_PORT = [
 const pgWords = pairs => pairs.map(([w,ru])=>({w:w.replace(/\s*\([^)]*\)/g,"").split(" / ")[0].trim(),ru}));
 /* Lesson-local audio additions for visible input, instructions and examples, using the stock speech helper.
    Do not speak hidden solutions in closed gaps, choice tasks, builders or practice modes. */
-function travelArt(index){return h("img",{class:"travel-editorial-art",src:KEYS[index].stickerSrc,alt:"",loading:"lazy","aria-hidden":"true"});}
-function travelIllustrated(node,index){return h("div",{class:"travel-illustrated"},node,travelArt(index));}
+function travelArt(index){const img=h("img",{class:"travel-editorial-art",src:KEYS[index].stickerSrc,alt:"",loading:"lazy","aria-hidden":"true"});img.style.setProperty("--travel-tilt",([-9,7,-6,10,-8][index]||-8)+"deg");return img;}
+function travelIllustrated(node,index){const cards=node.matches(".card")?[node]:Array.from(node.querySelectorAll(".card"));const card=cards[cards.length-1]||node;card.classList.add("travel-art-card");card.append(h("div",{class:"travel-art-footer","aria-hidden":"true"},travelArt(index)));return node;}
 function travelArticleArt(root){const body=root.querySelector(".uev-articlebody");if(body){body.prepend(travelArt(0));const paragraphs=body.querySelectorAll(".uev-text");if(paragraphs.length>2)paragraphs[2].before(travelArt(3));}}
 
 function travelSentenceAudio(root){
