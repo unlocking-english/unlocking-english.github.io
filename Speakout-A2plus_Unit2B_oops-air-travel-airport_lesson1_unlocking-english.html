@@ -401,6 +401,15 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--coffee);bo
   .picq{gap:var(--space-3)}
   .picq .pq{padding:var(--space-3)}
 }
+
+/* Lesson-local editorial illustration placement */
+.travel-illustrated{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(105px,18%);gap:18px;align-items:start;margin:12px 0}
+.travel-illustrated> :first-child{min-width:0;margin-top:0}
+.travel-illustrated>.travel-editorial-art{width:100%;max-width:170px;height:auto;object-fit:contain;align-self:center;justify-self:center;pointer-events:none}
+.uev-articlebody>.travel-editorial-art{float:right;width:clamp(90px,17%,155px);height:auto;margin:4px 0 10px 18px;pointer-events:none}
+.uev-articlebody{display:flow-root}
+@media(max-width:620px){.travel-illustrated{grid-template-columns:minmax(0,1fr);gap:6px}.travel-illustrated>.travel-editorial-art{width:92px;justify-self:end}.uev-articlebody>.travel-editorial-art{width:82px;margin-left:10px}}
+
 </style>
 </head>
 <body>
@@ -2281,22 +2290,16 @@ const PG_PORT = [
 const pgWords = pairs => pairs.map(([w,ru])=>({w:w.replace(/\s*\([^)]*\)/g,"").split(" / ")[0].trim(),ru}));
 /* Lesson-local audio additions for visible input, instructions and examples, using the stock speech helper.
    Do not speak hidden solutions in closed gaps, choice tasks, builders or practice modes. */
+function travelArt(index){return h("img",{class:"travel-editorial-art",src:KEYS[index].stickerSrc,alt:"",loading:"lazy","aria-hidden":"true"});}
+function travelIllustrated(node,index){return h("div",{class:"travel-illustrated"},node,travelArt(index));}
+function travelArticleArt(root){const body=root.querySelector(".uev-articlebody");if(body){body.prepend(travelArt(0));const paragraphs=body.querySelectorAll(".uev-text");if(paragraphs.length>2)paragraphs[2].before(travelArt(3));}}
+
 function travelSentenceAudio(root){
   function add(host,text,label){ if(!text||!CAN_SPEAK)return;const b=listenBtn(text,label||""); if(!b)return;b.dataset.ue="skip"; b.classList.add("travel-sentence-audio"); host.append(" ",b); }
   function visibleText(node){const c=node.cloneNode(true); c.querySelectorAll("button:not(.gw),.ruwrap,.ruhid,.tip,[lang=ru],.travel-sentence-audio").forEach(e=>e.remove());return c.textContent.trim();}
   root.querySelectorAll(".task,.mex,.lvlhelp > p,.qonly li,.uev-tilebody > p,.uev-callout > p,.rule p").forEach(p=>{const t=visibleText(p).split(" · ")[0];if(/[A-Za-z]/.test(t))add(p,t);});
   root.querySelectorAll(".ue-speaking-line:not(.ue-speaking-keywords)").forEach(p=>{const t=visibleText(p).replace(/^Language support\s*/,""); t.split(/\s+·\s+/).filter(Boolean).forEach(x=>add(p,x));});
-  root.querySelectorAll(".uev-articlebody .uev-text").forEach(p=>{
-    const t=visibleText(p);const chunks=typeof Intl.Segmenter==="function"?[...new Intl.Segmenter("en-GB",{granularity:"sentence"}).segment(t)].map(x=>x.segment.trim()):[t];
-    const row=h("span",{class:"travel-audio-row"});chunks.filter(Boolean).forEach((x,i)=>add(row,x,String(i+1)));p.append(row);
-  });
-  root.querySelectorAll(".q .opts").forEach(opts=>{
-    const bs=[...opts.querySelectorAll(":scope > button.opt")];if(!bs.length)return;
-    const row=h("div",{class:"travel-audio-row small muted"},"Listen to options: ");bs.forEach((b,i)=>add(row,b.textContent,String(i+1)));opts.after(row);
-  });
-  root.querySelectorAll(".isent .igroup").forEach(grp=>{
-    const bs=[...grp.querySelectorAll("button.opt")];if(!bs.length)return;const row=h("span",{class:"travel-audio-row"});bs.forEach((b,i)=>add(row,b.textContent,String(i+1)));grp.append(row);
-  });
+
 }
 
 const CAN_DO = [
@@ -2334,7 +2337,7 @@ function build() {
   }
   { const s = section(KEYS[2], 2);
     s.append(...sT("1C", "Choose the correct words", "Choose the correct word or phrase.", "Выбери правильное слово.", []));
-    s.append(choiceList("k3", CHOOSE, 3, "Key 03 · 1C Words"));
+    s.append(travelIllustrated(choiceList("k3", CHOOSE, 3, "Key 03 · 1C Words"),0));
     s.append(...sT("1D", "Words + prepositions", "Future skills: write new words with their prepositions. Type the preposition.", "Записывай слова сразу с предлогами. Впиши предлог.", [["preposition", "предлог"]]));
     s.append(h("div", { class: "vocgaps linegaps" }, typedGaps("k3", PREPS, "Key 03 · 1D Prepositions")));
     s.append(...sT("2A", "Only planes?", "Which words can we also use for travel by bus or train? Tap a word, then tap the box.", "Какие слова подходят и для автобуса или поезда?", []));
@@ -2349,9 +2352,9 @@ function build() {
     s.append(...sT("A", "Where are you?", "Read and choose the place.", "Прочитай и выбери место.", []));
     s.append(mcqList("k4", WHERE, 4, "Key 04 · A Where are you", { keepOrder: true }));
     s.append(...sT("B", "In what order?", "You travel by plane. Tap the steps in the right order.", "Ты летишь самолётом. Нажимай шаги по порядку.", []));
-    s.append(builderC("k4", ORDER, "Key 04 · B Order"));
+    s.append(travelIllustrated(builderC("k4", ORDER, "Key 04 · B Order"),3));
     s.append(...sT("C", "Say it", "Tell your teacher the order. Use First… Then… Next… After that… Finally…", "Расскажи порядок со связками.", [["next", "далее"], ["finally", "наконец"]]));
-    s.append(speakSteps("k4", ORDER_SAY, "Key 04 · C Say the order"));
+    s.append(travelIllustrated(speakSteps("k4", ORDER_SAY, "Key 04 · C Say the order"),1));
     s.append(stageBadge("🎲", "Practice generator · At the airport", "Закрепи лексику аэропорта"));
     practiceGen(s, {key:"k4",name:"Key 04 · Airport practice",size:8,words:pgWords(PORTW),sentences:PG_PORT});
   }
@@ -2359,7 +2362,7 @@ function build() {
     s.append(...sT("2B", "My long journey", "Tell your teacher about your last long journey. Each level gives you less help. Use at least five words from today.", "Расскажи о своей последней долгой поездке. С каждым уровнем подсказок меньше. Используй минимум 5 слов урока.", []));
     s.append(UEVisual.ribbon([{emoji:"🟢",title:"Read a model"},{emoji:"🟡",title:"Build your story"},{emoji:"🔴",title:"Tell it independently"}],{title:"Three speaking levels"}));
     s.append(scaffoldSpeak("k5", { name: "Key 05 · My journey", model: MODEL, starters: STARTERS, questions: QUESTIONS }));
-    s.append(recorder("Oops_my-long-journey"));
+    s.append(travelIllustrated(recorder("Oops_my-long-journey"),4));
   }
   { const s = section(KEYS[5], 5);
     s.append(h("div", { class: "starnote" }, h("b", null, "⭐ At home"), h("span", null, "These tasks are for home (or for class if there is time). Your answers save automatically and go to Val."), h("span", { class: "ru", lang: "ru" }, "Задания для дома (или на уроке, если останется время). Ответы сохраняются и уходят Вэл.")));
@@ -2368,6 +2371,7 @@ function build() {
     s.append(stageBadge("⭐", "Practice generator", "Тренажёр"));
     practiceGen(s, { key: "k6", name: "Key 06 · ⭐ Practice generator", size: 10, words: VOCAB.map(([w, ru]) => ({ w: w.split(" / ")[0].replace(/ \(.*\)/, ""), ru })), sentences: PRACT_SENT.concat(EXTRA_PRACTICE) });
   }
+  travelArticleArt(document.getElementById("lesson"));
   travelSentenceAudio(document.getElementById("lesson"));
   glossAll(document.getElementById("lesson"));
   checkYourself(CAN_DO);
