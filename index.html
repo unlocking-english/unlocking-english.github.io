@@ -26,6 +26,7 @@ a{color:inherit}
 .search{font:inherit;font-size:15px;width:min(320px,100%);padding:9px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink)}
 .search:focus{outline:none;border-color:var(--coffee)}
 /* hero */
+#calendar,#weather{scroll-margin-top:100px}
 .hero{padding-block:56px 36px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero .logo{width:100%;max-width:440px;height:auto}
 .hero h1{font:600 clamp(30px,4.6vw,48px)/1.12 var(--f-display);color:var(--espresso);margin:0 0 14px;text-wrap:balance}
@@ -349,7 +350,19 @@ function viewHome(only) {
   }
   var kl = el("div", "keyline");
   GROUPS.forEach(function (g) { var a = el("a", "pill jump" + (only === g.id ? " on" : ""), g.name); a.href = "#" + g.id; kl.append(a); });
-  kl.setAttribute("aria-label","Choose a group · Выберите группу"); w.append(kl);
+  kl.setAttribute("aria-label","Navigation · Навигация");
+  [["calendar","📅 Calendar"],["weather","🌤️ Weather"]].forEach(function (entry) {
+    if (entry[0]==="calendar" ? !window.UE_CAL : !window.UE_WX) return;
+    var link=el("a","pill jump",entry[1]); link.href="#"+entry[0];
+    link.addEventListener("click",function(e){ var target=document.getElementById(entry[0]); if(target){e.preventDefault();target.scrollIntoView({block:"start"});} });
+    kl.append(link);
+  });
+  right.append(kl);
+  hero.append(left, right); w.append(hero);
+  var how = el("section", "how");
+  [["01", "Choose your book", "Выберите учебник и уровень."], ["02", "Open the task", "Откройте урок или домашку и впишите своё имя."], ["03", "Send your report", "В конце нажмите «📸 My report» и пришлите скриншот Вэл."]].forEach(function (s) {
+    var d = el("div", "step"); d.append(el("span", "n", s[0]), el("b", null, s[1])); var p = el("p", null, ""); p.append(el("span", "ru", s[2])); d.append(p); how.append(d); });
+  w.append(how);
   if (FAILED) w.append(el("div", "empty", "Could not load the list of tasks. Please refresh the page in a minute. · Не удалось загрузить список заданий. Обновите страницу через минуту."));
   GROUPS.forEach(function (g) {
     if (only && only !== g.id) return;
@@ -364,11 +377,6 @@ function viewHome(only) {
     var ws = el("section", "grp"); ws.id = "weather"; ws.append(el("h2", "sec", "Weather warm-up · Разминка о погоде"), el("p", "secsub", "Authentic weather words for every month: tap a card for the meaning and an example. · Живые слова о погоде на каждый месяц: нажмите на карточку, чтобы увидеть перевод и пример."));
     var wbox = el("div"); ws.append(wbox); w.append(ws); UE_WX.render(wbox);
   }
-  hero.append(left, right); w.append(hero);
-  var how = el("section", "how");
-  [["01", "Choose your book", "Выберите учебник и уровень."], ["02", "Open the task", "Откройте урок или домашку и впишите своё имя."], ["03", "Send your report", "В конце нажмите «📸 My report» и пришлите скриншот Вэл."]].forEach(function (s) {
-    var d = el("div", "step"); d.append(el("span", "n", s[0]), el("b", null, s[1])); var p = el("p", null, ""); p.append(el("span", "ru", s[2])); d.append(p); how.append(d); });
-  w.append(how);
   app.append(w); window.scrollTo(0, 0);
 }
 /* Configured course routes: modules and lesson codes live on the catalog book entry.
