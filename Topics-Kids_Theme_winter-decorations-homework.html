@@ -879,6 +879,9 @@ header>.ue-header-float .ue-float-6{right:8%;top:114px;font-size:24px}
 @media(max-width:520px){.uekp{padding:10px}.uekp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.uekp-banner{padding:14px}.uekp-art .p3d{width:46px;height:46px}.uekp-tile strong{font-size:16px}.uekp-flip{padding:9px 5px}.uekp .btn{padding:6px 8px}.uekp h3{font-size:24px}}
 @media(prefers-reduced-motion:reduce){.uekp *{animation:none!important;transition:none!important}}
 </style>
+<style id="ue-gift-sack-style">
+.chest .gift-one,.chest .gift-two,.chest .gift-three{opacity:0;transition:opacity .35s,transform .4s;transform-origin:center;transform-box:fill-box}.chest[data-gifts="1"] .gift-one,.chest[data-gifts="2"] .gift-one,.chest[data-gifts="2"] .gift-two,.chest[data-gifts="3"] .gift-sack-parcels>g{opacity:1}.chest.open .gift-sack-parcels>g{opacity:1;transform:translateY(-11px)}.slot.on{background:#fff4e5;border-color:#e0b572}.slot.on::after{content:"🎁";font-size:15px;line-height:1}.slot.burnt::after{content:""}.ue-tap-sentence{cursor:pointer;text-decoration:underline dotted;text-underline-offset:4px;text-decoration-color:#8a7cac}.ue-tap-sentence:hover,.ue-tap-sentence:focus-visible{background:#fff3ce;border-radius:4px;outline:2px solid #b5a0da;outline-offset:2px}.ue-tap-sentence::after{content:" 🔊";font-size:.72em;text-decoration:none;display:inline-block;opacity:.7}
+</style>
 </head>
 <body>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -915,18 +918,18 @@ header>.ue-header-float .ue-float-6{right:8%;top:114px;font-size:24px}
     <p class="task" style="font-size:16px;margin:12px 0 4px">📊 Results · Результаты</p>
     <div id="tstats"></div>
     <p class="task" style="font-size:16px;margin:12px 0 4px">🔓 Unlock · Разблокировка</p>
-    <p class="ru" style="margin:0 0 6px">Засчитать миссию целиком (все монетки), если её пропускаете или нет времени. Ученику покажется «Next mission».</p>
+    <p class="ru" style="margin:0 0 6px">Засчитать миссию целиком (все подарки), если её пропускаете или нет времени. Ученику покажется «Next mission».</p>
     <div class="unl" id="tUnlock"></div>
     <p class="ru" style="margin-top:8px">A1, 8–12. В финале 4–5 фраз: минимум 4 украшения и 2 места. Подсказки доступны на каждом ключе. Не требуем новой лексики из доп. банка.</p>
     <button class="btn small" id="tClose" type="button">✕ Close</button>
   </section>
 
   <div class="chest-box">
-    <svg class="big-chest chest" id="bigChest" viewBox="0 0 120 100" role="img" aria-label="Treasure chest"></svg>
-    <div class="counter"><span class="emo">🪙</span> <span id="count">0</span> / <span id="total">0</span> coins</div>
+    <svg class="big-chest chest" id="bigChest" viewBox="0 0 120 100" role="img" aria-label="Gift sack"></svg>
+    <div class="counter"><span class="emo">🎁</span> <span id="count">0</span> / <span id="total">0</span> presents</div>
     <div class="slots" id="slots" aria-hidden="true"></div>
-    <p class="task" style="font-size:15px;margin-top:4px">🎁 Collect coins, get the golden key and open the chest!</p>
-    <p class="ru" style="margin:0">Собирай монетки, получи золотой ключ и открой сундук! 🧠 = разминка, тоже даёт монетку. 🇷🇺 — скрытый перевод.</p>
+    <p class="task" style="font-size:15px;margin-top:4px">🎁 Collect presents, get the golden key and open your gift sack!</p>
+    <p class="ru" style="margin:0">Собирай подарки в мешок, получи золотой ключ и открой мешок! 🧠 = разминка, тоже даёт подарок. 🇷🇺 — скрытый перевод.</p>
     <div class="shelf" id="shelf"><span class="ph">Stickers · Здесь будут наклейки</span></div>
     <div class="voicebar"><label for="voiceSel">🗣️ Voice:</label><select id="voiceSel" aria-label="Choose a voice"><option>…</option></select></div>
   </div>
@@ -1033,7 +1036,7 @@ const T_GOALS=['Назвать минимум четыре украшения и
 const T_PLAN=WD_HW?[["0–2","Welcome"],["2–7","Recall"],["7–12","Location"],["12–16","Sounds and practice"],["16–20","Design and record"]]:[['0–5','Choose your style'],['5–13','Decoration box'],['13–20','What’s missing? + mime'],['20–28','Where does it go?'],['28–33','This or That + stretch'],['33–42','My dream room'],['42–45','Sounds and feedback'],['45–50','Reserve']];
 const LESSON_MIN=WD_HW?20:50;
 const M=(k,n,icon,title,brief,ru)=>({k,n:String(n),icon,title,brief,ru});
-const MISSIONS=WD_HW?[M('w',0,'🎁','Welcome back','Your designer name','Вспомни слова.'),M('v',1,'✨','Decoration recall','Match and listen','Повтори украшения.'),M('p',2,'🧩','Where does it go?','Read and build','Повтори места и фразы.'),M('s',3,'🔊','Sounds & practice','Listen and practise','Произношение и тренажёр.'),M('f',4,'🏠','My second winter room','Design and record','Создай другую комнату и запиши рассказ.'),M('key','🎁','🗝️','Designer award','Open the chest','Твой диплом.')]:[M('w',0,'🎨','Choose your style','Your winter design studio','Выбери стиль и цвет.'),M('v',1,'🎁','Decoration box','Open the boxes','Открой коробки и назови украшения.'),M('r',2,'🔍','What’s missing?','Memory and riddles','Вспомни и угадай.'),M('p',3,'🛋️','Where does it go?','Decorate together','Давай инструкции и украшай комнату.'),M('t',4,'💬','This or That','Your design choices','Выбери и объясни.'),M('f',5,'🏠','My dream room','Create and present','Создай свой интерьер и представь его.'),M('s',6,'🔊','Sounds & reading','Read and recall','Произношение и проверка памяти.'),M('key','🎁','🗝️','Designer award','Open the chest','Твой диплом.')];
+const MISSIONS=WD_HW?[M('w',0,'🎁','Welcome back','Your designer name','Вспомни слова.'),M('v',1,'✨','Decoration recall','Match and listen','Повтори украшения.'),M('p',2,'🧩','Where does it go?','Read and build','Повтори места и фразы.'),M('s',3,'🔊','Sounds & practice','Listen and practise','Произношение и тренажёр.'),M('f',4,'🏠','My second winter room','Design and record','Создай другую комнату и запиши рассказ.'),M('key','🎁','🗝️','Designer award','Open the gift sack','Твой диплом.')]:[M('w',0,'🎨','Choose your style','Your winter design studio','Выбери стиль и цвет.'),M('v',1,'🎁','Decoration box','Open the boxes','Открой коробки и назови украшения.'),M('r',2,'🔍','What’s missing?','Memory and riddles','Вспомни и угадай.'),M('p',3,'🛋️','Where does it go?','Decorate together','Давай инструкции и украшай комнату.'),M('t',4,'💬','This or That','Your design choices','Выбери и объясни.'),M('f',5,'🏠','My dream room','Create and present','Создай свой интерьер и представь его.'),M('s',6,'🔊','Sounds & reading','Read and recall','Произношение и проверка памяти.'),M('key','🎁','🗝️','Designer award','Open the gift sack','Твой диплом.')];
 const TASKS={},MAIN=[],BONUS=[];function reg(m,id){(TASKS[m]=TASKS[m]||[]).push(id);(m==='bonus'?BONUS:MAIN).push(id);}
 reg('w','name');reg('w','style');reg('v','match');reg('v','listen0');reg('v','listen1');reg('v','listen2');reg('v','listen3');if(!WD_HW){reg('v','box');reg('r','memory');for(let i=0;i<3;i++)reg('r','rid'+i);reg('r','bb-mime');reg('t','pref');reg('t','bb-point');}
 for(let i=0;i<3;i++)reg('p','order'+i);reg('p','place');reg('p','sayloc');reg('f','design');reg('f','said');if(WD_HW)reg('f','rec');reg('s','sound');if(WD_HW)reg('s','gen');else reg('bonus','gen');
@@ -1128,24 +1131,19 @@ function speak(text){
 const sayBtn = (text,label) => { const b=el("button","say","🔊"); b.type="button"; b.setAttribute("aria-label",label||("Listen: "+text)); b.onclick=()=>speak(text); return b; };
 
 /* ---- chest ---- */
-function chestSVG(svg){ if(typeof CHEST_SVG==="function") return CHEST_SVG(svg);
-  svg.innerHTML=`
-  <ellipse class="glow" cx="60" cy="44" rx="46" ry="22" fill="#F5DE3D"/>
-  <rect x="12" y="46" width="96" height="46" rx="7" fill="#6F4E37" stroke="#4E3626" stroke-width="3"/>
-  <rect x="12" y="46" width="96" height="9" fill="#F7B84B" stroke="#4E3626" stroke-width="2"/>
-  <rect x="24" y="46" width="9" height="46" fill="#F7B84B" stroke="#4E3626" stroke-width="2"/>
-  <rect x="87" y="46" width="9" height="46" fill="#F7B84B" stroke="#4E3626" stroke-width="2"/>
-  <path d="M30 64h14M66 76h12M40 82h10" stroke="#4E3626" stroke-width="2" stroke-linecap="round" opacity=".5"/>
-  <g class="lid">
-    <path d="M12 46V34C12 18 30 10 60 10s48 8 48 24v12z" fill="#7E5A40" stroke="#4E3626" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M24 46V22c2-4 5-7 9-8v32zM87 46V14c4 1 7 4 9 8v24z" fill="#F7B84B" stroke="#4E3626" stroke-width="2"/>
-    <path d="M30 30c10-8 50-8 60 0" stroke="#4E3626" stroke-width="2" fill="none" stroke-linecap="round" opacity=".45"/>
-  </g>
-  <g class="lock">
-    <rect x="50" y="40" width="20" height="22" rx="4" fill="#F7B84B" stroke="#4E3626" stroke-width="2.5"/>
-    <circle cx="60" cy="49" r="3.2" fill="#3B2A1F"/><rect x="58.6" y="50" width="2.8" height="7" rx="1" fill="#3B2A1F"/>
-  </g>`;
-}
+function chestSVG(svg){
+   svg.innerHTML=`<ellipse cx="60" cy="93" rx="43" ry="5" fill="#9c705f" opacity=".2"/>
+   <ellipse class="glow" cx="60" cy="42" rx="49" ry="36" fill="#ffe38f"/>
+   <path d="M29 26 Q17 9 29 7 L45 11 Q60 4 74 11 L91 7 Q103 10 90 26 L77 38 H43Z" fill="#f47a82" stroke="#9f2949" stroke-width="2.5"/>
+   <path d="M38 30 C29 43 12 55 12 73 Q10 96 60 96 Q110 96 108 73 C108 55 91 42 82 30Z" fill="#c94b61" stroke="#8e2947" stroke-width="3"/>
+   <path d="M25 79 Q24 56 45 42 M92 79 Q94 58 76 43" fill="none" stroke="#a63752" stroke-width="3" stroke-linecap="round"/>
+   <path d="M39 32 Q60 37 81 32 M40 37 Q60 41 80 37" fill="none" stroke="#e9bd68" stroke-width="4" stroke-linecap="round"/>
+   <path d="M60 37 Q43 22 37 36 Q35 47 60 39 Q84 22 86 36 Q87 45 60 39 L51 53 M60 39 L70 52" fill="none" stroke="#ffe4a1" stroke-width="3" stroke-linecap="round"/>
+   <g class="gift-sack-parcels"><g class="gift-one"><rect x="27" y="53" width="24" height="22" rx="3" fill="#70c4ad" stroke="#fff" stroke-width="1.5"/><path d="M39 53V75 M27 60H51" stroke="#fff1b8" stroke-width="3"/></g><g class="gift-two"><rect x="50" y="46" width="27" height="27" rx="3" fill="#f3c65c" stroke="#fff" stroke-width="1.5"/><path d="M63.5 46V73 M50 55H77" stroke="#f9f5ed" stroke-width="3"/></g><g class="gift-three"><rect x="73" y="59" width="20" height="20" rx="3" fill="#9d91de" stroke="#fff" stroke-width="1.5"/><path d="M83 59V79 M73 65H93" stroke="#fff1b8" stroke-width="3"/></g></g>
+   <path d="M54 80l6-11 6 11 12 2-9 7 1 6-10-5-10 5 1-6-9-7z" fill="#ffd780" opacity=".9"/>`;
+ }
+ function giftSackFill(n){ const level=n===0?0:Math.min(3,Math.ceil(n/Math.max(1,ALL.length)*3));document.querySelectorAll(".chest").forEach(x=>x.setAttribute("data-gifts",String(level))); }
+
 document.querySelectorAll(".chest").forEach(chestSVG);
 function setOpen(svg){ svg.classList.add("open"); const l=svg.querySelector(".lock"); if(l) l.style.display="none"; }
 
@@ -1156,7 +1154,7 @@ const ALL=MAIN.concat(BONUS), done=new Set(), mDone=new Set();
 
 const slots=$("#slots");
 ALL.forEach(id=>{ const s=el("span","slot"+(BONUS.includes(id)?" bonus":"")); s.dataset.id=id; slots.appendChild(s); });
-function updateCounter(){ $("#count").textContent=done.size; $("#total").textContent=ALL.length; $("#barCount").textContent="🪙 "+done.size+"/"+ALL.length; }
+function updateCounter(){ $("#count").textContent=done.size; $("#total").textContent=ALL.length; $("#barCount").textContent="🎁 "+done.size+"/"+ALL.length; giftSackFill(done.size); }
 updateCounter();
 
 let toastT=null;
@@ -1188,14 +1186,16 @@ function award(id, fromEl){
   if(done.has(id)) return;
   done.add(id); updateCounter();
   const s=slots.querySelector(`[data-id="${id}"]`); if(s) s.classList.add("on");
-  toast("🪙 +1 coin · "+done.size+" / "+ALL.length);
+  const giftEarned=!(typeof UE_FOCUS!=="undefined" && UE_FOCUS.on && UE_FOCUS.burnt.has(id));
+   if(giftEarned) toast("🎁 +1 present · "+(typeof ueEarned==="function"?ueEarned():done.size)+" / "+ALL.length);
   powerUp(1);
   for(const m in TASKS){ if(TASKS[m].includes(id) && TASKS[m].every(x=>done.has(x))) missionDone(m); }
   updateMProg();
   checkKey();
+  if(!giftEarned) return;
   const mini=$("#miniChest");
   if(reduce || !fromEl || !Element.prototype.animate){ wobble(mini); wobble($("#bigChest")); return; }
-  const a=fromEl.getBoundingClientRect(), b=mini.getBoundingClientRect(), c=el("span","flycoin","🪙"); document.body.appendChild(c);
+  const a=fromEl.getBoundingClientRect(), b=mini.getBoundingClientRect(), c=el("span","flycoin","🎁"); document.body.appendChild(c);
   const x0=a.left+a.width/2-15, y0=a.top+a.height/2-15, x1=b.left+b.width/2-15, y1=b.top+b.height/2-15;
   c.style.left=x0+"px"; c.style.top=y0+"px";
   const an=c.animate([{transform:"translate(0,0) scale(1)"},{transform:`translate(${(x1-x0)/2}px,${(y1-y0)/2-60}px) scale(1.3)`,offset:.45},{transform:`translate(${x1-x0}px,${y1-y0}px) scale(.5)`}],{duration:600,easing:"ease-in-out"});
@@ -1470,22 +1470,22 @@ function buildPrize(o){
   const nKeys=MISSIONS.filter(m=>TASKS[m.k]&&m.k!=="bonus").length;
   fin=el("div","final"); fin.style.marginTop="0";
   fin.innerHTML=`<p class="task" id="keyMsg">${o.msg||`Finish all ${nKeys} steps to get the golden key.`}</p><p class="ru" id="keyRu">${o.msgRu||`Пройди все шаги — получишь золотой ключ.${BONUS.length?" Бонус ⭐ — по желанию.":""}`}</p>
-    <svg class="big-chest chest" id="finalChest" viewBox="0 0 120 100" role="img" aria-label="Treasure chest"></svg>
+    <svg class="big-chest chest" id="finalChest" viewBox="0 0 120 100" role="img" aria-label="Gift sack"></svg>
     <div><button class="key-btn" id="keyBtn" type="button" disabled><span class="emo">🔒</span> Locked</button></div>
     <div class="unlocked"><p class="yay">${o.yay||"You unlocked it!"}</p><div id="present"></div></div>`;
-  PANEL.key.body.appendChild(fin); chestSVG($("#finalChest"));
+  PANEL.key.body.appendChild(fin); chestSVG($("#finalChest")); giftSackFill(typeof ueEarned==="function"?ueEarned():done.size);
   keyBtn=$("#keyBtn");
   keyBtn.onclick=()=>{ keyBtn.disabled=true; keyBtn.innerHTML='<span class="emo">🔓</span> Open!'; ["#finalChest","#bigChest","#miniChest"].forEach(s=>setOpen($(s)));
-    fin.classList.add("done"); $("#keyMsg").textContent=o.openMsg||"The chest is open!"; $("#keyRu").textContent=o.openRu||"Сундук открыт!"; TAB.key.classList.add("done");
+    fin.classList.add("done"); $("#keyMsg").textContent=o.openMsg||"Your gift sack is open!"; $("#keyRu").textContent=o.openRu||"Мешок с подарками открыт!"; TAB.key.classList.add("done");
     const nm=NAME||"friend";
     $("#present").innerHTML=`<div class="medal-card"><span class="emo">${P3(o.medal||"trophy")}</span><b>${o.title||"Well done!"}</b><span class="ru" style="color:var(--ink)">${o.titleRu||""}</span></div>
       <div class="letter"><span class="medal" aria-hidden="true">${P3(o.letterPic||o.medal||"trophy")}</span>${typeof o.letter==="function"?o.letter(nm):(o.letter||"")}</div>`;
     const fc=$("#finalChest"), top=fc.offsetTop+fc.offsetHeight/2;
-    (o.burst||["⭐","🪙","🎉","🗝️","⭐","🪙","🎉","🗝️","⭐","🪙","🎉","🗝️"]).forEach((e,i,arr)=>{ const a=(i/arr.length)*Math.PI*2-Math.PI/2, r=110+(i%3)*24, b=el("span","burst",e); b.style.top=top+"px"; b.style.setProperty("--dx",Math.round(Math.cos(a)*r*1.4)+"px"); b.style.setProperty("--dy",Math.round(Math.sin(a)*r*.75)+"px"); fin.appendChild(b); b.addEventListener("animationend",()=>b.remove()); });
+    (o.burst||["⭐","🎁","🎉","🗝️","⭐","🎁","🎉","🗝️","⭐","🎁","🎉","🗝️"]).forEach((e,i,arr)=>{ const a=(i/arr.length)*Math.PI*2-Math.PI/2, r=110+(i%3)*24, b=el("span","burst",e); b.style.top=top+"px"; b.style.setProperty("--dx",Math.round(Math.cos(a)*r*1.4)+"px"); b.style.setProperty("--dy",Math.round(Math.sin(a)*r*.75)+"px"); fin.appendChild(b); b.addEventListener("animationend",()=>b.remove()); });
     chime("badge"); speak(`You unlocked it! Well done, ${nm}!`); };
 }
 function checkKey(){ if(typeof renderTeacher==="function") renderTeacher(); if(typeof paintReport==="function") paintReport(); if(!keyBtn||!keyBtn.disabled||fin.classList.contains("done")) return;
-  if(MAIN.every(id=>done.has(id))){ keyBtn.disabled=false; keyBtn.classList.add("ready"); keyBtn.innerHTML='<span class="emo">🗝️</span> Tap the key!'; $("#keyMsg").textContent="You've got the golden key! Open the chest."; $("#keyRu").textContent="У тебя золотой ключ! Открой сундук."; } }
+  if(MAIN.every(id=>done.has(id))){ keyBtn.disabled=false; keyBtn.classList.add("ready"); keyBtn.innerHTML='<span class="emo">🗝️</span> Tap the key!'; $("#keyMsg").textContent="You've got the golden key! Open the gift sack."; $("#keyRu").textContent="У тебя золотой ключ! Открой мешок с подарками."; } }
 
 /* =================== tap-a-word glossary (optional: lesson defines GLOSS = {word:"перевод"} and HARD = new Set([...])) =================== */
 const gkey=t=>t.toLowerCase().replace(/[’]/g,"'").replace(/[^a-z'-]/g,"").replace(/^'+|'+$/g,"").replace(/'s$/,"").replace(/n't$/,"n");
@@ -1525,12 +1525,12 @@ function taskHid(B,en,ru,top){ const p=el("p","task",en); if(top) p.style.margin
 function unlockMission(k){ (TASKS[k]||[]).forEach(id=>{ if(!done.has(id)){ if(id.startsWith("bb-")) BB_DONE++; award(id,null); } }); missionDone(k); paintUnlock(); }
 function paintUnlock(){ const box=$("#tUnlock"); if(!box) return; box.innerHTML="";
   MISSIONS.filter(m=>TASKS[m.k]).forEach(m=>{ const all=TASKS[m.k].every(id=>done.has(id)); const b=el("button",all?"done":"",`${all?"✓":"🔓"} ${m.n} ${m.title}`); b.type="button"; b.disabled=all; b.onclick=()=>{ unlockMission(m.k); toast("🔓 "+m.title+" — unlocked"); }; box.appendChild(b); });
-  const a=el("button","all","🗝️ Unlock everything + chest"); a.type="button"; a.onclick=()=>{ MISSIONS.filter(m=>TASKS[m.k]&&m.k!=="hard").forEach(m=>unlockMission(m.k)); show("key",true); }; box.appendChild(a); }
+  const a=el("button","all","🗝️ Unlock everything + gift sack"); a.type="button"; a.onclick=()=>{ MISSIONS.filter(m=>TASKS[m.k]&&m.k!=="hard").forEach(m=>unlockMission(m.k)); show("key",true); }; box.appendChild(a); }
 function renderTeacher(){ paintUnlock();
   const box=$("#tstats"); if(!box) return;
   const rows=MISSIONS.filter(m=>FTM["mission-"+m.k]).map(m=>{ const s=FTM["mission-"+m.k]; return `<tr><td>${m.n}. ${m.title}</td><td>${s.ok} / ${s.n} first try</td></tr>`; }).join("");
   const pct=FT.n?Math.round(FT.ok/FT.n*100):0;
-  box.innerHTML=`<table>${rows||'<tr><td>No answers yet · Ответов пока нет</td><td></td></tr>'}<tr><td><b>Total first try</b></td><td><b>${FT.ok} / ${FT.n} (${pct}%)</b></td></tr><tr><td>Brain breaks</td><td>${BB_DONE} / ${ALL.filter(x=>x.startsWith("bb-")).length}</td></tr><tr><td>Coins</td><td>${done.size} / ${ALL.length}</td></tr></table>`;
+  box.innerHTML=`<table>${rows||'<tr><td>No answers yet · Ответов пока нет</td><td></td></tr>'}<tr><td><b>Total first try</b></td><td><b>${FT.ok} / ${FT.n} (${pct}%)</b></td></tr><tr><td>Brain breaks</td><td>${BB_DONE} / ${ALL.filter(x=>x.startsWith("bb-")).length}</td></tr><tr><td>Presents</td><td>${done.size} / ${ALL.length}</td></tr></table>`;
 }
 
 /* =========================================================
@@ -1567,7 +1567,7 @@ function mistakesList(){ return Object.keys(WRONG).map(id=>({id,k:ueKeyOf(id),..
 function mistakesHTML(){ const L=mistakesList(); const esc=s=>String(s||"").replace(/[<>&]/g,""); return `<p class="sum-h">❌ Mistakes · Ошибки (${L.length})</p>${L.length?`<ol class="sum-err">${L.map(m=>`<li><b>${m.k}</b> ${esc(m.label)}<br><span class="w">✗ ${m.wrong.map(esc).join(" · ")}</span>${m.correct?` <span class="c">✓ ${esc(m.correct)}</span>`:""}</li>`).join("")}</ol>`:`<p>No mistakes! 🎉</p>`}`; }
 function ueReportRows(){ return KEYS_FOR_REVIEW().map((m,i)=>{ const s=FTM["mission-"+m.k], all=TASKS[m.k].every(id=>done.has(id)); return {m,i,s,all}; }); }
 function ueReportText(){ const rows=ueReportRows(), work=rows.filter(r=>r.s&&r.s.ok<r.s.n);
-  return [`${document.title}`,`Name: ${(typeof NAME!=="undefined"&&NAME)||"-"} · ${new Date().toLocaleString("ru-RU")}`,`Coins: ${done.size} / ${ALL.length}`,""].concat(rows.map(r=>`Key ${String(r.i+1).padStart(2,"0")} ${r.m.title}: ${r.all?"done":"not done"}, ${r.s?r.s.ok+"/"+r.s.n+" first try":"-"}`),["","Mistakes:"].concat(mistakesList().map(m=>`- ${m.k} ${m.label}: ${m.wrong.join(" · ")}${m.correct?" → "+m.correct:""}`)),(typeof REPORT_EXTRA==="function"?[""].concat(REPORT_EXTRA().lines):[]),(typeof ueWrittenLines==="function"?ueWrittenLines():[]),["","Work on this: "+(work.map(r=>r.m.title).join(", ")||"-"),"","== MY REVIEW =="],reviewLines()).join("\n"); }
+  return [`${document.title}`,`Name: ${(typeof NAME!=="undefined"&&NAME)||"-"} · ${new Date().toLocaleString("ru-RU")}`,`Presents: ${done.size} / ${ALL.length}`,""].concat(rows.map(r=>`Key ${String(r.i+1).padStart(2,"0")} ${r.m.title}: ${r.all?"done":"not done"}, ${r.s?r.s.ok+"/"+r.s.n+" first try":"-"}`),["","Mistakes:"].concat(mistakesList().map(m=>`- ${m.k} ${m.label}: ${m.wrong.join(" · ")}${m.correct?" → "+m.correct:""}`)),(typeof REPORT_EXTRA==="function"?[""].concat(REPORT_EXTRA().lines):[]),(typeof ueWrittenLines==="function"?ueWrittenLines():[]),["","Work on this: "+(work.map(r=>r.m.title).join(", ")||"-"),"","== MY REVIEW =="],reviewLines()).join("\n"); }
 function paintReport(){ const rep=document.getElementById("ueReport"); if(!rep) return;
   const ms=KEYS_FOR_REVIEW(); const rows=ms.map((m,i)=>{ const s=FTM["mission-"+m.k], all=TASKS[m.k].every(id=>done.has(id)); return {m,i,s,all}; });
   const work=rows.filter(r=>r.s&&r.s.ok<r.s.n);
@@ -1645,7 +1645,7 @@ function ueConclusion(){
   const q=acc!==null?acc:clean; const level=(q===null||Math.max(FT.n,done.size)<6)?"—":q>=85?"good":q>=65?"ok":"weak";
   const out=[];
   const earned=(typeof ueEarned==="function")?ueEarned():done.size;
-  out.push(`Выполнено ${pct}%`+(q!==null?`, без ошибок ${q}%`:"")+(earned!==done.size?`, монет ${earned} из ${ALL.length} (${done.size-earned} сгорело)`:`, монет ${done.size} из ${ALL.length}`)+".");
+  out.push(`Выполнено ${pct}%`+(q!==null?`, без ошибок ${q}%`:"")+(earned!==done.size?`, подарков ${earned} из ${ALL.length} (${done.size-earned} не получено)`:`, подарков ${done.size} из ${ALL.length}`)+".");
   out.push(level==="good"?"🟢 Тема усвоена хорошо.":level==="ok"?"🟡 В целом понял(а), но есть ошибки — стоит повторить слабое место.":level==="weak"?"🔴 Тема пока не усвоена — нужно повторить на уроке.":"Ответов пока мало для вывода.");
   const byKey={}; L.forEach(m=>{ const k=m.k||"—"; (byKey[k]=byKey[k]||{n:0,items:[]}); byKey[k].n+=m.wrong.length; byKey[k].items.push(m); });
   const weak=Object.entries(byKey).sort((a,b)=>b[1].n-a[1].n).slice(0,2);
@@ -1790,16 +1790,16 @@ function useFocus(){
 
     /* 1 · banner */
     let seen=false; try{ seen=localStorage.getItem(AK)==="1"; }catch(e){}
-    const RULES=`<ul><li>📖 Читай задание <b>до конца</b>.</li><li>🤔 Подумай и только потом нажимай.</li><li>🪙 Монетку получаешь, только если ответил(а) <b>правильно с первой попытки</b>. Ошибся — монетка <b>сгорает</b> 🔥</li><li>🛑 Нажимаешь наугад — ответы заблокируются на 3 секунды.</li></ul>`;
+    const RULES=`<ul><li>📖 Читай задание <b>до конца</b>.</li><li>🤔 Подумай и только потом нажимай.</li><li>🎁 Подарок получаешь, только если ответил(а) <b>правильно с первой попытки</b>. Ошибся — попробуй снова; за это задание подарок не начисляется.</li><li>🛑 Нажимаешь наугад — ответы заблокируются на 3 секунды.</li></ul>`;
     if(!seen){ const ov=el("div","uef-wrap"); ov.setAttribute("role","dialog"); ov.innerHTML=`<div class="uef"><div class="big">🧠✋</div><h2>Стоп! Сначала читаем и думаем!</h2>${RULES}<button type="button">✓ Я понял(а) · I understand</button></div>`;
       const ob=ov.querySelector("button"); ob.dataset.uid="uef"; ob.dataset.ue="skip"; ob.onclick=()=>{ ov.remove(); try{ localStorage.setItem(AK,"1"); }catch(e){} }; document.body.appendChild(ov); }
-    const p0=PANEL[MISSIONS[0].k]; if(p0&&p0.body){ const n=el("div","uef-note","🧠 Читай и думай: монетка — только за правильный ответ с первой попытки, за ошибку она сгорает 🔥"); p0.body.insertBefore(n,p0.body.firstChild); }
+    const p0=PANEL[MISSIONS[0].k]; if(p0&&p0.body){ const n=el("div","uef-note","🧠 Читай и думай: подарок — только за правильный ответ с первой попытки."); p0.body.insertBefore(n,p0.body.firstChild); }
 
     /* 2 · burn */
     const paintBurnt=()=>{ UE_FOCUS.burnt.forEach(id=>{ const s=slots.querySelector(`[data-id="${id}"]`); if(s) s.classList.add("burnt"); }); };
-    const _uc=window.updateCounter; window.updateCounter=function(){ _uc(); try{ const e=ueEarned(); $("#count").textContent=e; $("#barCount").textContent="🪙 "+e+"/"+ALL.length; }catch(x){} };
+    const _uc=window.updateCounter; window.updateCounter=function(){ _uc(); try{ const e=ueEarned(); $("#count").textContent=e; $("#barCount").textContent="🎁 "+e+"/"+ALL.length; giftSackFill(e); }catch(x){} };
     const _aw=window.award; window.award=function(id,fr){ const was=done.has(id); const bad=!was&&!exempt(id)&&WRONG[id]&&WRONG[id].wrong.length>0;
-      if(bad){ UE_FOCUS.burnt.add(id); keep(); } _aw(id,fr); if(bad&&!window.UE_REPLAYING){ try{ toast("🔥 Монетка сгорела — была ошибка. Дальше думай!"); }catch(x){} } paintBurnt(); updateCounter(); };
+      if(bad){ UE_FOCUS.burnt.add(id); keep(); } _aw(id,fr); if(bad&&!window.UE_REPLAYING){ try{ toast("Попробуй снова! За это задание подарок не начислен."); }catch(x){} } paintBurnt(); updateCounter(); };
     paintBurnt(); updateCounter();
 
     /* 3 · stop tapping */
@@ -2303,7 +2303,7 @@ useReview(); useFocus(); useAutosave(); useAutosend();
     const ov=document.createElement("div"); ov.className="urep-wrap"; ov.setAttribute("role","dialog");
     ov.innerHTML=`<div class="urep-help">📸 Take a screenshot of your report and send it to Val. · Сделай скриншот отчёта и отправь Вэл.</div>
     <div class="urep"><div class="urep-top"><div class="urep-t">${ttl}</div><div class="urep-who"><b>${esc(nm)}</b><span>${new Date().toLocaleString("ru-RU",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"})}</span></div></div>
-    <div class="urep-score"><div class="urep-big"><b>${pct}%</b><span>done · выполнено (🪙 ${typeof ueEarned==="function"?ueEarned():done.size} / ${ALL.length})</span></div>${acc!==null?`<div class="urep-big"><b>${acc}%</b><span>right first time · с 1-й попытки</span></div>`:""}<div class="urep-big"><b style="font-size:18px;line-height:34px">${mood}</b><span>&nbsp;</span></div></div>
+    <div class="urep-score"><div class="urep-big"><b>${pct}%</b><span>done · выполнено (🎁 ${typeof ueEarned==="function"?ueEarned():done.size} / ${ALL.length})</span></div>${acc!==null?`<div class="urep-big"><b>${acc}%</b><span>right first time · с 1-й попытки</span></div>`:""}<div class="urep-big"><b style="font-size:18px;line-height:34px">${mood}</b><span>&nbsp;</span></div></div>
     ${(()=>{ const C=ueConclusion(); return `<div class="ue-concl">${C.lines.map(x=>`<p>${esc(x)}</p>`).join("")}</div>`; })()}
     <p class="ue-kline">${rows.map(r=>{ const ids=TASKS[r.m.k]||[], d=ids.filter(id=>done.has(id)).length; return `<span class="${d===ids.length?"ok":""}">${r.i+1} ${d===ids.length?"✓":d+"/"+ids.length}</span>`; }).join("")}</p>
     ${(()=>{ const L=mistakesList(); return L.length?`<details class="ue-det"><summary>❌ Ошибки (${L.length}) — подробно</summary>${mistakesHTML().replace(/^<p class="sum-h">[^<]*<\/p>/,"")}</details>`:""; })()}
@@ -2384,6 +2384,16 @@ useReview(); useFocus(); useAutosave(); useAutosend();
   picker.addEventListener("keydown",e=>{if(e.key==="Escape"&&picker.open){e.preventDefault();picker.open=false;summary.focus();}});
   let saved="winter";try{saved=localStorage.getItem(storageKey)||"winter";}catch(e){}
   apply(saved,false);
+})();
+</script>
+<script id="ue-tap-sentence-script">
+(()=>{ "use strict";
+ const selector='.mission .task,.mission .q > span,.mission .q:not(:has(> span)),.mission .code p,.bank p,.mission .answer,.mission .pg-prompt.gl,.mission .wdstatus,.mission .wdplaced span';
+ function textOf(el){const c=el.cloneNode(true);c.querySelectorAll('button,input,select,textarea,.ru,svg,.emo').forEach(x=>x.remove());return c.textContent.trim().replace(/^[✓✗]+\s*/, '');}
+ function scan(){document.querySelectorAll(selector).forEach(el=>{if(el.closest('button,[role="button"],.ru,.fb,.uef-note')&&!el.classList.contains('ue-tap-sentence'))return;if(el.matches('.answer')&&!el.closest('.card.solved'))return;let t=textOf(el);if(!/[A-Za-z]/.test(t)||/[А-Яа-яЁё]/.test(t)||t.split(/\s+/).length<2)return;if(!el.classList.contains('ue-tap-sentence')){el.classList.add('ue-tap-sentence');el.tabIndex=0;el.setAttribute('role','button');el.title='Listen to the sentence · Нажми и послушай';}el.setAttribute('aria-label','Listen: '+t);});}
+ function activate(e){if(e.target.closest('button,input,select,textarea,a,.gw'))return;const el=e.target.closest('.ue-tap-sentence');if(!el)return;const t=textOf(el).replace(/…|_{2,}/g,' blank ');if(t)speak(t);}
+ document.addEventListener('click',activate);document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('ue-tap-sentence')){e.preventDefault();activate(e);}});
+ scan();const host=document.getElementById('missions');if(host)new MutationObserver(()=>scan()).observe(host,{childList:true,subtree:true,characterData:true});
 })();
 </script>
 </body>
