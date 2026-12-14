@@ -149,7 +149,8 @@ var BOOKS = [
   { dir: "Kid's Box", name: "Kid's Box", sub: "Kids · 7–9 лет · Starters", color: "#4F9A3E", kids: true, defLevel: "Kid's Box 2" },
   { dir: "British Bulldog", name: "British Bulldog", sub: "Kids · 5–6 класс · конкурс", color: "#B8862A", kids: true },
   { dir: "Topics Kids", name: "Seasons & holidays", sub: "Kids · времена года и праздники", color: "#8E5AA8", kids: true },
-  { dir: "Grammar Kids", name: "Topics & grammar", sub: "Kids · темы, грамматика и навыки", color: "#4F9A3E", kids: true }
+  { dir: "Grammar Kids", name: "Topics & grammar", sub: "Kids · темы, грамматика и навыки", color: "#4F9A3E", kids: true },
+  { dir: "Phonics", name: "Phonics", sub: "Kids · звуки, буквы и правила чтения", color: "#3E6A8A", kids: true }
 ];
 /* catalog.json (edited in hidden/catalog-editor.html): path → {dir, level, type, title} fixes and hidden files.
    Files stay where they are, so links already sent to students keep working. */
@@ -205,12 +206,16 @@ function guessBook(file) { var best = null; BOOKS.forEach(function (x) { if (boo
 function guessKidsLevel(file, b) { var m = file.replace(bookRe(b), "").match(/^[^a-z0-9]*(\d+(?:-\d+)?)(?=[^0-9]|$)/i); return m ? b.name + " " + m[1].replace("-", "–") : ""; }
 function guessLevel(file) { var m = file.match(/(?:^|[^a-z0-9])(starter|[abc][12])(\+|plus)?(?=[^a-z0-9]|$)/i); return m ? m[1].toUpperCase().replace("STARTER", "Starter") + (m[2] ? "+" : "") : ""; }
 /* Thematic shelves retain the original directory IDs and URLs. */
-var THEME_GROUPS = {"Topics":"adults","Grammar":"adults","Topics Teens":"teens","Grammar Teens":"teens","Topics Kids":"kids","Grammar Kids":"kids"};
+var THEME_GROUPS = {"Topics":"adults","Grammar":"adults","Topics Teens":"teens","Grammar Teens":"teens","Topics Kids":"kids","Grammar Kids":"kids","Phonics":"kids"};
 function isThemeShelf(dir) { return Object.prototype.hasOwnProperty.call(THEME_GROUPS,dir); }
 function themeMeta(dir,file,fx,unit,tags) {
   if (!isThemeShelf(dir)) return null;
   var group=THEME_GROUPS[dir], suffix=group==="teens"?" Teens":group==="kids"?" Kids":"";
   var source=[file,fx.topic||"",unit.label||""].join(" ").replace(/[_-]+/g," ");
+  if(group==="kids" && (dir==="Phonics" || tags.some(function(t){return t[1]==="Phonics";}) || /\bphonics\b|\bsound detective\b/i.test(source))) {
+    var label=fx.unit && fx.unit.label || (/letters and sounds|sound detective/i.test(source)?"Letters & sounds":unit.label && unit.label!=="Phonics"?unit.label:"Sound patterns");
+    return {dir:"Phonics",category:"Phonics · Буквы и звуки",label:label};
+  }
   var holidays=[["Halloween",/\b(halloween|trick or treat|spooky|haunted)\b/i],["Thanksgiving",/\bthanksgiving\b/i],["Christmas & New Year",/\b(christmas|xmas|new year|newyear)\b/i],["Valentine's Day",/\bvalentine/i],["Easter",/\beaster\b/i]];
   var seasons=[["Spring",/\bspring\b/i],["Summer",/\bsummer\b/i],["Autumn",/\b(autumn|fall season|summer blues)\b/i],["Winter",/\bwinter\b/i]];
   var h=holidays.find(function(t){return t[1].test(source);});
@@ -454,13 +459,13 @@ function courseRoute(b, items, w, route) {
   if(rest.length){var box=el("section","level");box.append(el("h2",null,"Other materials · Дополнительные материалы"),listByUnit(rest,false));w.append(box);}
 }
 function viewThemeBook(b,items,w) {
-  var categories=["Holidays · Праздники","Seasons · Времена года","Topics & skills · Темы и навыки","Grammar · Грамматика"];
+  var categories=["Holidays · Праздники","Seasons · Времена года","Topics & skills · Темы и навыки","Grammar · Грамматика","Phonics · Буквы и звуки"];
   var order=["Spring","Summer","Autumn","Winter"];
   categories.forEach(function(category){
     var entries=items.filter(function(d){return d.theme && d.theme.category===category;});
     if(!entries.length)return;
     w.append(el("h2","sec",category));
-    var topics=uniq(entries.map(function(d){return d.theme.label;})).sort(function(a,c){return category===categories[1]?order.indexOf(a)-order.indexOf(c):a.localeCompare(c);});
+    var topics=uniq(entries.map(function(d){return d.theme.label;})).sort(function(a,c){return category===categories[1]?order.indexOf(a)-order.indexOf(c):category===categories[4]?Math.min.apply(null,entries.filter(function(d){return d.theme.label===a;}).map(function(d){return d.unit.k;}))-Math.min.apply(null,entries.filter(function(d){return d.theme.label===c;}).map(function(d){return d.unit.k;}))||a.localeCompare(c):a.localeCompare(c);});
     topics.forEach(function(topic){
       var box=el("section","level");box.append(el("h2",null,topic));
       box.append(pairList(entries.filter(function(d){return d.theme.label===topic;}),topic));

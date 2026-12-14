@@ -494,8 +494,12 @@
     },
     "Topics-Kids_sound-detective-letters-and-sounds-1.html": {
       "topic": "Phonics",
-      "dir": "Grammar Kids",
-      "type": "lessons"
+      "dir": "Phonics",
+      "type": "lessons",
+      "unit": {
+        "k": 1,
+        "label": "Letters & sounds"
+      }
     },
     "Get-Involved-B1_Unit3_look-after-yourself-homework_unlocking-english.html": {
       "dir": "Get Involved",
@@ -805,20 +809,36 @@
       "type": "homework"
     },
     "Topics-Kids_Phonics_ar-or-er-y-reading-treasure.html": {
-      "dir": "Grammar Kids",
-      "type": "lessons"
+      "dir": "Phonics",
+      "type": "lessons",
+      "unit": {
+        "k": 2,
+        "label": "ar / or / er / y"
+      }
     },
     "Topics-Kids_Phonics_ar-or_homework.html": {
-      "dir": "Grammar Kids",
-      "type": "homework"
+      "dir": "Phonics",
+      "type": "homework",
+      "unit": {
+        "k": 2,
+        "label": "ar / or / er / y"
+      }
     },
     "Topics-Kids_Phonics_ur-ir-er-y-voice-lab-homework.html": {
-      "dir": "Grammar Kids",
-      "type": "homework"
+      "dir": "Phonics",
+      "type": "homework",
+      "unit": {
+        "k": 3,
+        "label": "ur / ir / er / y"
+      }
     },
     "Topics-Kids_Phonics_ur-ir-er-y_homework.html": {
-      "dir": "Grammar Kids",
-      "type": "homework"
+      "dir": "Phonics",
+      "type": "homework",
+      "unit": {
+        "k": 3,
+        "label": "ur / ir / er / y"
+      }
     },
     "Topics-Kids_Reading_race-in-the-park.html": {
       "dir": "Grammar Kids",
@@ -5432,6 +5452,13 @@
       "name": "Seasons & holidays",
       "sub": "Kids · времена года и праздники",
       "color": "#8E5AA8",
+      "grp": "kids"
+    },
+    {
+      "dir": "Phonics",
+      "name": "Phonics",
+      "sub": "Kids · звуки, буквы и правила чтения",
+      "color": "#3E6A8A",
       "grp": "kids"
     }
   ]
