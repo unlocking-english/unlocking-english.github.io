@@ -313,7 +313,8 @@
         "k": 500,
         "label": "Plans: going to"
       },
-      "title": "Do you have any plans? · Watch"
+      "title": "Do you have any plans? · Watch",
+      "type": "lessons"
     },
     "Grammar-A2_happy-sentences-word-order-homework.html": {
       "dir": "Grammar Teens",
@@ -368,10 +369,14 @@
       "title": "Unit 5D · Can you lend me your …?"
     },
     "Topics-Teens-B1-B2_Halloween_things-that-go-bump-3-paths.html": {
-      "level": "B1–B2"
+      "level": "B1–B2",
+      "dir": "Topics Teens",
+      "type": "lessons"
     },
     "Topics-Teens_Halloween_spooky-stories-legends.html": {
-      "level": "A2"
+      "level": "A2",
+      "dir": "Topics Teens",
+      "type": "lessons"
     },
     "Family-and-Friends-2_Starter_friends-toys-colours-numbers.html": {
       "unit": {
@@ -465,20 +470,32 @@
     },
     "Topics-Adults_A2_thanksgiving-traditions-homework_unlocking-english.html": {
       "topic": "Thanksgiving",
-      "title": "Thanksgiving · History & traditions · Homework"
+      "title": "Thanksgiving · History & traditions · Homework",
+      "dir": "Topics",
+      "level": "A2",
+      "type": "homework"
     },
     "Topics-Adults_A2_thanksgiving-traditions_unlocking-english.html": {
       "topic": "Thanksgiving",
-      "title": "Thanksgiving · History & traditions"
+      "title": "Thanksgiving · History & traditions",
+      "dir": "Topics",
+      "level": "A2",
+      "type": "lessons"
     },
     "Topics-Kids_Thanksgiving_thankful-day-homework.html": {
-      "topic": "Thanksgiving"
+      "topic": "Thanksgiving",
+      "dir": "Topics Kids",
+      "type": "homework"
     },
     "Topics-Kids_Thanksgiving_thankful-day.html": {
-      "topic": "Thanksgiving"
+      "topic": "Thanksgiving",
+      "dir": "Topics Kids",
+      "type": "lessons"
     },
     "Topics-Kids_sound-detective-letters-and-sounds-1.html": {
-      "topic": "Phonics"
+      "topic": "Phonics",
+      "dir": "Grammar Kids",
+      "type": "lessons"
     },
     "Get-Involved-B1_Unit3_look-after-yourself-homework_unlocking-english.html": {
       "dir": "Get Involved",
@@ -665,6 +682,181 @@
       "type": "lessons",
       "title": "Unit 2 Review · Challenge (V2)",
       "routeLesson": "2|2R"
+    },
+    "Grammar-A2_how-english-works.html": {
+      "dir": "Grammar",
+      "level": "A2",
+      "type": "lessons"
+    },
+    "Grammar-A2plus_word-order-SVOMPT-homework.html": {
+      "dir": "Grammar",
+      "level": "A2+",
+      "type": "homework"
+    },
+    "Grammar-B1_how-english-works.html": {
+      "dir": "Grammar",
+      "level": "B1",
+      "type": "lessons"
+    },
+    "Grammar-B1_prepositions-at-on-in-homework_unlocking-english.html": {
+      "dir": "Grammar",
+      "level": "B1",
+      "type": "homework"
+    },
+    "Grammar-B1_prepositions-at-on-in-of.html": {
+      "dir": "Grammar",
+      "level": "B1",
+      "type": "lessons"
+    },
+    "Grammar-B1_prepositions-movement-and-at-on-in-pairs-homework_unlocking-english.html": {
+      "dir": "Grammar",
+      "level": "B1",
+      "type": "homework"
+    },
+    "Topics-A2_Halloween-talk_word-order-SVOMPT.html": {
+      "dir": "Topics",
+      "level": "A2",
+      "type": "lessons"
+    },
+    "Topics-A2_autumn-post-summer-blues-homework.html": {
+      "dir": "Topics",
+      "level": "A2",
+      "type": "homework"
+    },
+    "Topics-A2_daily-routine_real-day-vs-dream-day-homework-demo-notes_unlocking-english.html": {
+      "dir": "Grammar",
+      "level": "A2",
+      "type": "homework"
+    },
+    "Topics-A2_daily-routine_real-day-vs-dream-day-homework_unlocking-english.html": {
+      "dir": "Grammar",
+      "level": "A2",
+      "type": "homework"
+    },
+    "Topics-A2_daily-routine_real-day-vs-dream-day_unlocking-english(1).html": {
+      "dir": "Grammar",
+      "level": "A2",
+      "type": "lessons"
+    },
+    "Topics-A2plus_Halloween_how-english-works-SVOMPT_Advanced.html": {
+      "dir": "Topics",
+      "level": "A2+",
+      "type": "lessons"
+    },
+    "Topics-A2plus_autumn-looks-clothes-presentation.html": {
+      "dir": "Topics",
+      "level": "A2+",
+      "type": "lessons"
+    },
+    "Topics-A2plus_autumn-post-summer-blues-homework.html": {
+      "dir": "Topics",
+      "level": "A2+",
+      "type": "homework"
+    },
+    "Topics-A2plus_beating-the-autumn-blues-homework.html": {
+      "dir": "Topics",
+      "level": "A2+",
+      "type": "homework"
+    },
+    "Topics-A2plus_clothes-what-are-you-wearing-homework.html": {
+      "dir": "Grammar",
+      "level": "A2+",
+      "type": "homework"
+    },
+    "Topics-A2plus_clothes-what-are-you-wearing-short-homework.html": {
+      "dir": "Grammar",
+      "level": "A2+",
+      "type": "homework"
+    },
+    "Topics-Adults_Theme_travel-day-b1_unlocking-english.html": {
+      "dir": "Grammar",
+      "level": "B1",
+      "type": "lessons"
+    },
+    "Topics-B1_fanfic-b1-bsp-ch1-marriage-law-unlocking-english-2.html": {
+      "dir": "Grammar",
+      "level": "B1",
+      "type": "lessons"
+    },
+    "Topics-B1_halloween-are-you-afraid-of-the-dark-homework.html": {
+      "dir": "Topics",
+      "level": "B1",
+      "type": "homework"
+    },
+    "Topics-B1_love-and-relationships-vocabulary-homework_unlocking-english.html": {
+      "dir": "Grammar",
+      "level": "B1",
+      "type": "homework"
+    },
+    "Topics-Kids_At-Home_there-is-there-are.html": {
+      "dir": "Grammar Kids",
+      "type": "lessons"
+    },
+    "Topics-Kids_Halloween_haunted-house-escape-quest.html": {
+      "dir": "Topics Kids",
+      "type": "lessons"
+    },
+    "Topics-Kids_Halloween_spooky-legends-homework(1).html": {
+      "dir": "Topics Kids",
+      "type": "homework"
+    },
+    "Topics-Kids_Halloween_spooky-legends-short-homework.html": {
+      "dir": "Topics Kids",
+      "type": "homework"
+    },
+    "Topics-Kids_Phonics_ar-or-er-y-reading-treasure.html": {
+      "dir": "Grammar Kids",
+      "type": "lessons"
+    },
+    "Topics-Kids_Phonics_ar-or_homework.html": {
+      "dir": "Grammar Kids",
+      "type": "homework"
+    },
+    "Topics-Kids_Phonics_ur-ir-er-y-voice-lab-homework.html": {
+      "dir": "Grammar Kids",
+      "type": "homework"
+    },
+    "Topics-Kids_Phonics_ur-ir-er-y_homework.html": {
+      "dir": "Grammar Kids",
+      "type": "homework"
+    },
+    "Topics-Kids_Reading_race-in-the-park.html": {
+      "dir": "Grammar Kids",
+      "type": "lessons"
+    },
+    "Topics-Kids_School_classroom-language-offline-homework-2-vocabulary.html": {
+      "dir": "Grammar Kids",
+      "type": "homework"
+    },
+    "Topics-Kids_School_classroom-language-offline-homework.html": {
+      "dir": "Grammar Kids",
+      "type": "homework"
+    },
+    "Topics-Kids_School_classroom-language-offline.html": {
+      "dir": "Grammar Kids",
+      "type": "lessons"
+    },
+    "Topics-Kids_School_classroom-online-language-homework-2-vocabulary.html": {
+      "dir": "Grammar Kids",
+      "type": "homework"
+    },
+    "Topics-Kids_School_classroom-online-language-homework.html": {
+      "dir": "Grammar Kids",
+      "type": "homework"
+    },
+    "Topics-Kids_School_classroom-online-language.html": {
+      "dir": "Grammar Kids",
+      "type": "lessons"
+    },
+    "Topics-Teens-A2_Halloween_trick-or-treat. 2 paths. html.html": {
+      "dir": "Topics Teens",
+      "level": "A2",
+      "type": "lessons"
+    },
+    "Topics-Teens-A2_Halloween_trick-or-treat.html": {
+      "dir": "Topics Teens",
+      "level": "A2",
+      "type": "lessons"
     }
   },
   "hide": [
@@ -987,8 +1179,8 @@
     },
     {
       "dir": "Grammar Teens",
-      "name": "Grammar",
-      "sub": "Teens · грамматика и практика",
+      "name": "Topics & grammar",
+      "sub": "Teens · темы, грамматика и навыки",
       "grp": "teens",
       "color": "#6F4E37"
     },
@@ -5206,6 +5398,41 @@
           }
         }
       ]
+    },
+    {
+      "dir": "Grammar",
+      "name": "Topics & grammar",
+      "sub": "Темы, грамматика и навыки",
+      "color": "#6F4E37",
+      "grp": "adults"
+    },
+    {
+      "dir": "Topics",
+      "name": "Seasons & holidays",
+      "sub": "Времена года и праздники",
+      "color": "#9A6B4F",
+      "grp": "adults"
+    },
+    {
+      "dir": "Topics Teens",
+      "name": "Seasons & holidays",
+      "sub": "Teens · времена года и праздники",
+      "color": "#5E7F5A",
+      "grp": "teens"
+    },
+    {
+      "dir": "Grammar Kids",
+      "name": "Topics & grammar",
+      "sub": "Kids · темы, грамматика и навыки",
+      "color": "#4F9A3E",
+      "grp": "kids"
+    },
+    {
+      "dir": "Topics Kids",
+      "name": "Seasons & holidays",
+      "sub": "Kids · времена года и праздники",
+      "color": "#8E5AA8",
+      "grp": "kids"
     }
   ]
 }

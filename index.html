@@ -135,19 +135,21 @@ var BOOKS = [
   /* adults shelf */
   { dir: "Speakout", name: "Speakout", sub: "3rd edition · Adults", color: "#3E6A8A" },
   { dir: "Outcomes", name: "Outcomes", sub: "Adults", color: "#A4483A" },
-  { dir: "Grammar", name: "Grammar", sub: "Grammar studio · без учебника", color: "#6F4E37" },
-  { dir: "Topics", name: "Topics & holidays", sub: "Темы и праздники", color: "#9A6B4F" },
+  { dir: "Grammar", name: "Topics & grammar", sub: "Темы, грамматика и навыки", color: "#6F4E37" },
+  { dir: "Topics", name: "Seasons & holidays", sub: "Времена года и праздники", color: "#9A6B4F" },
   /* teens shelf */
   { dir: "Get Involved", name: "Get Involved!", sub: "Teens · B1", color: "#3F6643", teens: true },
   { dir: "Metro", name: "Metro", sub: "Teens · 2 (A2) · 3 (B1)", color: "#7B4E8E", teens: true, num: true },
   { dir: "Go Getter", name: "Go Getter", sub: "Teens · 10–13 лет", color: "#C77A2A", teens: true, num: true, defLevel: "Go Getter 3" },
-  { dir: "Topics Teens", name: "Topics & holidays", sub: "Teens · темы и праздники", color: "#5E7F5A", teens: true },
+  { dir: "Topics Teens", name: "Seasons & holidays", sub: "Teens · времена года и праздники", color: "#5E7F5A", teens: true },
+  { dir: "Grammar Teens", name: "Topics & grammar", sub: "Teens · темы, грамматика и навыки", color: "#6F4E37", teens: true },
   /* kids shelf */
   { dir: "Spotlight", name: "Spotlight", sub: "Kids · 8–11 лет", color: "#2F7FA8", kids: true },
   { dir: "Family and Friends", name: "Family and Friends", sub: "Kids · 6–8 лет", color: "#D2603A", kids: true },
   { dir: "Kid's Box", name: "Kid's Box", sub: "Kids · 7–9 лет · Starters", color: "#4F9A3E", kids: true, defLevel: "Kid's Box 2" },
   { dir: "British Bulldog", name: "British Bulldog", sub: "Kids · 5–6 класс · конкурс", color: "#B8862A", kids: true },
-  { dir: "Topics Kids", name: "Topics & holidays", sub: "Kids · темы, праздники, олимпиады", color: "#8E5AA8", kids: true }
+  { dir: "Topics Kids", name: "Seasons & holidays", sub: "Kids · времена года и праздники", color: "#8E5AA8", kids: true },
+  { dir: "Grammar Kids", name: "Topics & grammar", sub: "Kids · темы, грамматика и навыки", color: "#4F9A3E", kids: true }
 ];
 /* catalog.json (edited in hidden/catalog-editor.html): path → {dir, level, type, title} fixes and hidden files.
    Files stay where they are, so links already sent to students keep working. */
@@ -202,6 +204,25 @@ function bookRe(b) { return new RegExp("^" + squash(b.dir).split("").join("[^a-z
 function guessBook(file) { var best = null; BOOKS.forEach(function (x) { if (bookRe(x).test(file) && (!best || squash(x.dir).length > squash(best.dir).length)) best = x; }); return best ? best.dir : "Other"; }
 function guessKidsLevel(file, b) { var m = file.replace(bookRe(b), "").match(/^[^a-z0-9]*(\d+(?:-\d+)?)(?=[^0-9]|$)/i); return m ? b.name + " " + m[1].replace("-", "–") : ""; }
 function guessLevel(file) { var m = file.match(/(?:^|[^a-z0-9])(starter|[abc][12])(\+|plus)?(?=[^a-z0-9]|$)/i); return m ? m[1].toUpperCase().replace("STARTER", "Starter") + (m[2] ? "+" : "") : ""; }
+/* Thematic shelves retain the original directory IDs and URLs. */
+var THEME_GROUPS = {"Topics":"adults","Grammar":"adults","Topics Teens":"teens","Grammar Teens":"teens","Topics Kids":"kids","Grammar Kids":"kids"};
+function isThemeShelf(dir) { return Object.prototype.hasOwnProperty.call(THEME_GROUPS,dir); }
+function themeMeta(dir,file,fx,unit,tags) {
+  if (!isThemeShelf(dir)) return null;
+  var group=THEME_GROUPS[dir], suffix=group==="teens"?" Teens":group==="kids"?" Kids":"";
+  var source=[file,fx.topic||"",unit.label||""].join(" ").replace(/[_-]+/g," ");
+  var holidays=[["Halloween",/\b(halloween|trick or treat|spooky|haunted)\b/i],["Thanksgiving",/\bthanksgiving\b/i],["Christmas & New Year",/\b(christmas|xmas|new year|newyear)\b/i],["Valentine's Day",/\bvalentine/i],["Easter",/\beaster\b/i]];
+  var seasons=[["Spring",/\bspring\b/i],["Summer",/\bsummer\b/i],["Autumn",/\b(autumn|fall season|summer blues)\b/i],["Winter",/\bwinter\b/i]];
+  var h=holidays.find(function(t){return t[1].test(source);});
+  var se=seasons.filter(function(t){return t[1].test(source);});
+  var season=se.find(function(t){return t[0]==="Autumn";})||se[0];
+  if(h) return {dir:"Topics"+suffix,category:"Holidays · Праздники",label:h[0]};
+  if(season) return {dir:"Topics"+suffix,category:"Seasons · Времена года",label:season[0]};
+  var label=unit.label||(/travel/i.test(source)?"Travel":/fanfic/i.test(source)?"Reading & stories":"Other topics");
+  var grammar=/^Grammar(?:[-_ .]|$)/i.test(file)||tags.some(function(t){return t[0]==="g";})&&!tags.some(function(t){return t[0]==="t";});
+  return {dir:"Grammar"+suffix,category:grammar?"Grammar · Грамматика":"Topics & skills · Темы и навыки",label:label};
+}
+
 function parse(paths) {
   DATA = paths.map(function (p) {
     var parts = p.split("/"), file = parts.pop();
@@ -215,7 +236,11 @@ function parse(paths) {
     var type = fx.type || TYPES[tf] || (parts[2] ? parts[2] : (/homework|\bhw\b/i.test(file) ? "homework" : "lessons"));
     var unit = fx.unit && typeof fx.unit.k === "number" && typeof fx.unit.label === "string" ? {k:fx.unit.k,label:fx.unit.label} : unitOf(file), tags = topicsOf(file, fx);
     if (unit.k === 999 && tags.length) { var main = tags.filter(function (t) { return t[0] !== "g"; })[0] || tags[0]; unit = { k: 500, label: main[1] }; }
-    return { path: p, file: file, dir: dir, level: level, type: type, unit: unit, tags: tags, title: fx.title || pretty(file) };
+    var theme=themeMeta(dir,file,fx,unit,tags);
+    if (theme) { dir=theme.dir; if (!unit.label) unit={k:500,label:theme.label}; }
+    var result={ path: p, file: file, dir: dir, level: level, type: type, unit: unit, tags: tags, title: fx.title || pretty(file) };
+    if(theme) result.theme=theme;
+    return result;
   }).filter(Boolean);
   DATA.forEach(function (d) { if (!BOOKS.some(function (b) { return b.dir === d.dir; })) BOOKS.push({ dir: d.dir, name: d.dir === "Other" ? "Other · Другое" : d.dir, sub: "", color: "#7A6555" }); });
 }
@@ -231,7 +256,7 @@ function copyBtn(url) {
 function item(d, showCourse) {
   var row = el("div", "item"), a = el("a", null, d.title); a.href = href(d);
   if (showCourse) a.append(el("span", "crs", d.dir + (d.level ? " · " + d.level : "") + " · " + (TYPE_LABEL[d.type] || d.type)));
-  if (d.tags && d.tags.length) { var tg = el("span", "tags"); d.tags.forEach(function (t) { tg.append(el("span", "tag " + t[0], t[1])); }); a.append(tg); }
+  if ((d.tags && d.tags.length) || (d.theme && d.level && !showCourse)) { var tg = el("span", "tags"); if(d.theme && d.level && !showCourse) tg.append(el("span","tag",d.level)); (d.tags||[]).forEach(function (t) { tg.append(el("span", "tag " + t[0], t[1])); }); a.append(tg); }
   if (d.type === "homework") row.classList.add("hw");
   row.append(a, copyBtn(location.origin + "/" + href(d))); return row;
 }
@@ -248,23 +273,23 @@ function listByUnit(items, showCourse) {
 var STOPW = /^(homework|hw|unlocking|english|lesson|lessons|full|workbook|wb|short|demo|notes|html|unit|review|a1|a2|a2plus|b1|b1plus|b2|kids|teens|topics|grammar|the|and|of|to|a|an|in|on|at|1|2|3|gb|vb|sb|plus|advanced|version)$/i;
 function toks(d) { var b = squash(d.dir); return d.file.replace(/\.html?$/i, "").toLowerCase().split(/[^a-z0-9]+/).map(function (w) { var m = w.match(/^(?:lesson|homework|hw|part)(\d)$/); return m ? "n" + m[1] : w; }).filter(function (w) { return w && !STOPW.test(w) && w !== b && !/^\d+[a-d]?$/.test(w) && !/^unit\d/.test(w); }); }
 function sim(a, b) { if (!a.length || !b.length) return 0; var n = a.filter(function (x) { return b.indexOf(x) > -1; }).length; return n / Math.min(a.length, b.length); }
-function pairList(li) {
+function pairList(li, themeHeading) {
   var L = li.filter(function (d) { return d.type === "lessons"; }), H = li.filter(function (d) { return d.type === "homework"; });
   var P = L.map(function (d) { return { les: d, hw: [], k: d.unit.k, label: d.unit.label, t: toks(d) }; }), loose = [];
   H.forEach(function (h) {
     var th = toks(h), best = null, bs = 0;
-    P.forEach(function (p) { if (p.label !== h.unit.label) return; var sc = sim(th, p.t); if (sc > bs) { bs = sc; best = p; } });
-    var same = P.filter(function (p) { return p.label === h.unit.label && p.label; });
+    P.forEach(function (p) { if (p.label !== h.unit.label || (themeHeading && p.les.level !== h.level)) return; var sc = sim(th, p.t); if (sc > bs) { bs = sc; best = p; } });
+    var same = P.filter(function (p) { return p.label === h.unit.label && p.label && (!themeHeading || p.les.level === h.level); });
     if (!best && same.length === 1) { best = same[0]; bs = .5; }
     if (best && bs >= .5) { best.hw.push(h); return; }
-    var lr = loose.filter(function (x) { return x.label === h.unit.label; })[0];
+    var lr = loose.filter(function (x) { return x.label === h.unit.label && (!themeHeading || x.hw[0].level === h.level); })[0];
     if (lr) lr.hw.push(h); else loose.push({ les: null, hw: [h], k: h.unit.k, label: h.unit.label });
   });
   P = P.concat(loose).sort(function (a, b) { return a.k - b.k || a.label.localeCompare(b.label) || ((a.les || a.hw[0]).title).localeCompare((b.les || b.hw[0]).title); });
   var wrap = el("div", "pairs"), hd = el("div", "phead"); hd.append(el("span", "l", "Lesson · Урок"), el("span", "x", ""), el("span", "h", "Homework · Домашка")); wrap.append(hd);
   var last = null;
   P.forEach(function (p) {
-    if (p.label !== last) { last = p.label; if (last) wrap.append(el("div", "unit", last)); }
+    if (p.label !== last) { last = p.label; if (last && last !== themeHeading) wrap.append(el("div", "unit", last)); }
     var row = el("div", "pair" + (p.les && p.hw.length ? "" : " solo")), a = el("div", "side"), b = el("div", "side");
     if (p.les) a.append(item(p.les)); else a.append(el("div", "none", "урок на доске"));
     if (p.hw.length) p.hw.forEach(function (h) { b.append(item(h)); }); else b.append(el("div", "none", "без домашки"));
@@ -281,7 +306,7 @@ function shelfOf(g) {
     var card = el("button", "book"); card.type = "button";
     var sp = el("div", "spine"); sp.style.background = "linear-gradient(135deg," + b.color + "," + shade(b.color) + ")"; sp.append(el("b", null, b.name));
     var info = el("div", "binfo"); info.append(el("span", "sub", b.sub || " "));
-    var lv = el("div", "lvls"); uniq(items.map(function (d) { return d.level; })).filter(Boolean).sort(function (a, c) { return lvRank(a) - lvRank(c); }).forEach(function (l) { lv.append(el("span", "lv", l)); });
+    var lv = el("div", "lvls"); var chips=isThemeShelf(b.dir)?uniq(items.map(function(d){return d.theme && d.theme.label;}).filter(Boolean)).sort():uniq(items.map(function(d){return d.level;})).filter(Boolean).sort(function(a,c){return lvRank(a)-lvRank(c)||a.localeCompare(c);}); (isThemeShelf(b.dir)?chips.slice(0,4):chips).forEach(function(l){lv.append(el("span","lv",l));}); if(isThemeShelf(b.dir)&&chips.length>4)lv.append(el("span","lv","+"+(chips.length-4)));
     info.append(lv);
     info.append(items.length ? el("span", "cnt", items.length + (items.length === 1 ? " task →" : " tasks →")) : el("span", "soon", LOADED ? "Coming soon · Скоро" : (FAILED ? "" : "…")));
     card.append(sp, info); card.addEventListener("click", function () { location.hash = slug(b.dir); });
@@ -428,6 +453,22 @@ function courseRoute(b, items, w, route) {
   var rest = items.filter(function(d){return used.indexOf(d.path) === -1;});
   if(rest.length){var box=el("section","level");box.append(el("h2",null,"Other materials · Дополнительные материалы"),listByUnit(rest,false));w.append(box);}
 }
+function viewThemeBook(b,items,w) {
+  var categories=["Holidays · Праздники","Seasons · Времена года","Topics & skills · Темы и навыки","Grammar · Грамматика"];
+  var order=["Spring","Summer","Autumn","Winter"];
+  categories.forEach(function(category){
+    var entries=items.filter(function(d){return d.theme && d.theme.category===category;});
+    if(!entries.length)return;
+    w.append(el("h2","sec",category));
+    var topics=uniq(entries.map(function(d){return d.theme.label;})).sort(function(a,c){return category===categories[1]?order.indexOf(a)-order.indexOf(c):a.localeCompare(c);});
+    topics.forEach(function(topic){
+      var box=el("section","level");box.append(el("h2",null,topic));
+      box.append(pairList(entries.filter(function(d){return d.theme.label===topic;}),topic));
+      w.append(box);
+    });
+  });
+}
+
 function viewBook(b, onlyLevel) {
   var app = document.getElementById("app"); app.innerHTML = "";
   var bg = groupOf(grpOf(b)), w = el("div", "wrap"), back = el("button", "back", bg.id === "adults" ? "← All books · Все учебники" : "← " + bg.name + " · " + (bg.sub || "").split("·")[0].trim()); back.type = "button"; back.addEventListener("click", function () { location.hash = bg.id === "adults" ? "" : bg.id; });
@@ -435,6 +476,7 @@ function viewBook(b, onlyLevel) {
   var items = DATA.filter(function (d) { return d.dir === b.dir; });
   if (Array.isArray(b.modules) && b.modules.length) { courseRoute(b, items, w); app.append(w); window.scrollTo(0, 0); return; }
   if (!items.length && !(b.routes && b.routes.length)) { w.append(el("div", "empty", LOADED ? "Coming soon · Скоро здесь появятся уроки и домашние задания." : "Loading… · Загружаю…")); app.append(w); return; }
+  if(isThemeShelf(b.dir)){viewThemeBook(b,items,w);app.append(w);window.scrollTo(0,0);return;}
   var levels = uniq(items.map(function (d) { return d.level; }).concat((b.routes || []).map(function(r){return r.level;}))).sort(function (a, c) { return lvRank(a) - lvRank(c) || a.localeCompare(c); });
   if (levels.length > 1) {
     var tabs = el("div", "tabs");
