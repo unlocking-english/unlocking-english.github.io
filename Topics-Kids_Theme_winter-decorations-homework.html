@@ -1530,7 +1530,7 @@ function renderTeacher(){ paintUnlock();
   const box=$("#tstats"); if(!box) return;
   const rows=MISSIONS.filter(m=>FTM["mission-"+m.k]).map(m=>{ const s=FTM["mission-"+m.k]; return `<tr><td>${m.n}. ${m.title}</td><td>${s.ok} / ${s.n} first try</td></tr>`; }).join("");
   const pct=FT.n?Math.round(FT.ok/FT.n*100):0;
-  box.innerHTML=`<table>${rows||'<tr><td>No answers yet · Ответов пока нет</td><td></td></tr>'}<tr><td><b>Total first try</b></td><td><b>${FT.ok} / ${FT.n} (${pct}%)</b></td></tr><tr><td>Brain breaks</td><td>${BB_DONE} / ${ALL.filter(x=>x.startsWith("bb-")).length}</td></tr><tr><td>Presents</td><td>${done.size} / ${ALL.length}</td></tr></table>`;
+  box.innerHTML=`<table>${rows||'<tr><td>No answers yet · Ответов пока нет</td><td></td></tr>'}<tr><td><b>Total first try</b></td><td><b>${FT.ok} / ${FT.n} (${pct}%)</b></td></tr><tr><td>Brain breaks</td><td>${BB_DONE} / ${ALL.filter(x=>x.startsWith("bb-")).length}</td></tr><tr><td>Presents</td><td>${typeof ueEarned==="function"?ueEarned():done.size} / ${ALL.length}</td></tr></table>`;
 }
 
 /* =========================================================
@@ -1567,7 +1567,7 @@ function mistakesList(){ return Object.keys(WRONG).map(id=>({id,k:ueKeyOf(id),..
 function mistakesHTML(){ const L=mistakesList(); const esc=s=>String(s||"").replace(/[<>&]/g,""); return `<p class="sum-h">❌ Mistakes · Ошибки (${L.length})</p>${L.length?`<ol class="sum-err">${L.map(m=>`<li><b>${m.k}</b> ${esc(m.label)}<br><span class="w">✗ ${m.wrong.map(esc).join(" · ")}</span>${m.correct?` <span class="c">✓ ${esc(m.correct)}</span>`:""}</li>`).join("")}</ol>`:`<p>No mistakes! 🎉</p>`}`; }
 function ueReportRows(){ return KEYS_FOR_REVIEW().map((m,i)=>{ const s=FTM["mission-"+m.k], all=TASKS[m.k].every(id=>done.has(id)); return {m,i,s,all}; }); }
 function ueReportText(){ const rows=ueReportRows(), work=rows.filter(r=>r.s&&r.s.ok<r.s.n);
-  return [`${document.title}`,`Name: ${(typeof NAME!=="undefined"&&NAME)||"-"} · ${new Date().toLocaleString("ru-RU")}`,`Presents: ${done.size} / ${ALL.length}`,""].concat(rows.map(r=>`Key ${String(r.i+1).padStart(2,"0")} ${r.m.title}: ${r.all?"done":"not done"}, ${r.s?r.s.ok+"/"+r.s.n+" first try":"-"}`),["","Mistakes:"].concat(mistakesList().map(m=>`- ${m.k} ${m.label}: ${m.wrong.join(" · ")}${m.correct?" → "+m.correct:""}`)),(typeof REPORT_EXTRA==="function"?[""].concat(REPORT_EXTRA().lines):[]),(typeof ueWrittenLines==="function"?ueWrittenLines():[]),["","Work on this: "+(work.map(r=>r.m.title).join(", ")||"-"),"","== MY REVIEW =="],reviewLines()).join("\n"); }
+  return [`${document.title}`,`Name: ${(typeof NAME!=="undefined"&&NAME)||"-"} · ${new Date().toLocaleString("ru-RU")}`,`Presents: ${typeof ueEarned==="function"?ueEarned():done.size} / ${ALL.length}`,""].concat(rows.map(r=>`Key ${String(r.i+1).padStart(2,"0")} ${r.m.title}: ${r.all?"done":"not done"}, ${r.s?r.s.ok+"/"+r.s.n+" first try":"-"}`),["","Mistakes:"].concat(mistakesList().map(m=>`- ${m.k} ${m.label}: ${m.wrong.join(" · ")}${m.correct?" → "+m.correct:""}`)),(typeof REPORT_EXTRA==="function"?[""].concat(REPORT_EXTRA().lines):[]),(typeof ueWrittenLines==="function"?ueWrittenLines():[]),["","Work on this: "+(work.map(r=>r.m.title).join(", ")||"-"),"","== MY REVIEW =="],reviewLines()).join("\n"); }
 function paintReport(){ const rep=document.getElementById("ueReport"); if(!rep) return;
   const ms=KEYS_FOR_REVIEW(); const rows=ms.map((m,i)=>{ const s=FTM["mission-"+m.k], all=TASKS[m.k].every(id=>done.has(id)); return {m,i,s,all}; });
   const work=rows.filter(r=>r.s&&r.s.ok<r.s.n);
@@ -1584,6 +1584,17 @@ function paintReport(){ const rep=document.getElementById("ueReport"); if(!rep) 
 }
 
 /* ---------------- autosave ---------------- */
+function ueResetProgress(file, practiceFile) {
+  window.UE_RESETTING = true;
+  try {
+    const exact = ["ue-save:", "ue-sid:", "ue-sent:", "ue-burnt:", "ue-focus-ok:"].map(p=>p+file);
+    const prefixes = ["ue-pg-"+practiceFile+"-"];
+    for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k&&(exact.includes(k)||prefixes.some(p=>k.startsWith(p))))localStorage.removeItem(k);}
+  } catch(e) { window.UE_RESETTING=false; return false; }
+  try { history.replaceState(null,"",location.pathname+location.search); } catch(e) {}
+  location.reload(); return true;
+}
+
 function useAutosave(){
   const KEY="ue-save:"+LESSON_FILE;
   const SKIP=b=> b.dataset.ue==="skip" || b.closest("#teacher,.uet,.restore,.recw,.bar,.voicebar,nav.map") || b.classList.contains("say") || b.classList.contains("trbtn") || b.classList.contains("gw") || b.classList.contains("mtab")
@@ -1595,15 +1606,15 @@ function useAutosave(){
   const SIG=MAIN.length+"|"+ALL.length+"|"+UID;
   let LOG={sig:SIG, acts:[], done:[], review:null}, replaying=false;
   /* 2026-11-15: write() verifies the save and reports it to the 💾 button (uetools.js); also flushes on tab hide / close */
-  const write=()=>{ if(replaying) return false; LOG.done=[...done]; LOG.review=REVIEW; LOG.at=Date.now(); let ok=false; try{ const j=JSON.stringify(LOG); localStorage.setItem(KEY,j); ok=localStorage.getItem(KEY)===j; }catch(e){} try{ if(typeof window.ueOnSaved==="function") window.ueOnSaved(ok); }catch(e){} return ok; };
+  const write=()=>{ if(replaying||window.UE_RESETTING) return false; LOG.done=[...done]; LOG.review=REVIEW; LOG.at=Date.now(); let ok=false; try{ const j=JSON.stringify(LOG); localStorage.setItem(KEY,j); ok=localStorage.getItem(KEY)===j; }catch(e){} try{ if(typeof window.ueOnSaved==="function") window.ueOnSaved(ok); }catch(e){} return ok; };
   window.ueSaveNow=()=>write();
   document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="hidden") write(); });
   window.addEventListener("pagehide",write); window.addEventListener("beforeunload",write); document.addEventListener("freeze",write);
   setInterval(()=>{ if(!document.hidden) write(); },20000);
-  document.addEventListener("click",e=>{ if(replaying||!e.isTrusted) return; const b=e.target.closest("button"); if(!b||SKIP(b)||b.closest(".review")) return; tagAll(); LOG.acts.push(["c",b.dataset.uid]); setTimeout(write,0); },true);
-  document.addEventListener("click",e=>{ if(!replaying&&e.target.closest(".review")) setTimeout(write,0); },false);
-  document.addEventListener("input",e=>{ if(replaying||!e.isTrusted) return; const t=e.target; if(!okInput(t)) return; if(t.closest(".review")){ write(); return; } tagAll(); const u=t.dataset.uid; const last=LOG.acts[LOG.acts.length-1]; if(last&&last[0]==="i"&&last[1]===u) last[2]=t.value; else LOG.acts.push(["i",u,t.value]); write(); },true);
-  document.addEventListener("keydown",e=>{ if(replaying||!e.isTrusted||e.key!=="Enter"||!okInput(e.target)) return; tagAll(); LOG.acts.push(["k",e.target.dataset.uid]); setTimeout(write,0); },true);
+  document.addEventListener("click",e=>{ if(replaying||window.UE_RESETTING||!e.isTrusted) return; const b=e.target.closest("button"); if(!b||SKIP(b)||b.closest(".review")) return; tagAll(); LOG.acts.push(["c",b.dataset.uid]); setTimeout(write,0); },true);
+  document.addEventListener("click",e=>{ if(!replaying&&!window.UE_RESETTING&&e.target.closest(".review")) setTimeout(write,0); },false);
+  document.addEventListener("input",e=>{ if(replaying||window.UE_RESETTING||!e.isTrusted) return; const t=e.target; if(!okInput(t)) return; if(t.closest(".review")){ write(); return; } tagAll(); const u=t.dataset.uid; const last=LOG.acts[LOG.acts.length-1]; if(last&&last[0]==="i"&&last[1]===u) last[2]=t.value; else LOG.acts.push(["i",u,t.value]); write(); },true);
+  document.addEventListener("keydown",e=>{ if(replaying||window.UE_RESETTING||!e.isTrusted||e.key!=="Enter"||!okInput(e.target)) return; tagAll(); LOG.acts.push(["k",e.target.dataset.uid]); setTimeout(write,0); },true);
   let saved=null; try{ saved=JSON.parse(localStorage.getItem(KEY)||"null"); }catch(e){}
   if(saved&&saved.sig!==SIG){ try{ localStorage.removeItem(KEY); }catch(e){} saved=null; }
   if(saved&&saved.acts&&saved.acts.length){
@@ -1616,10 +1627,12 @@ function useAutosave(){
     finally{ Object.assign(window,{speak:keep.speak,chime:keep.chime,toast:keep.toast,scrollTo:keep.sto,setTimeout:keep.st}); Element.prototype.scrollIntoView=keep.siv; replaying=false; window.UE_REPLAYING=false; }
     LOG={sig:SIG, acts:saved.acts, done:[...done], review:REVIEW}; write();
     if(typeof show==="function") show(MISSIONS[0].k,false); try{ window.scrollTo(0,0); }catch(e){}
-    const bn=el("div","restore",`<b>💾 Welcome back! · С возвращением!</b><span>Ответы восстановлены.</span>`); const r=el("button","btn small","↺ Start again · Начать заново"); r.type="button"; let armed=false;
-    r.onclick=()=>{ if(!armed){ armed=true; r.textContent="⚠️ Ещё раз — и всё сотрётся"; window.setTimeout(()=>{ armed=false; r.textContent="↺ Start again · Начать заново"; },4000); return; } try{ localStorage.removeItem(KEY); localStorage.removeItem("ue-sid:"+LESSON_FILE); localStorage.removeItem("ue-sent:"+LESSON_FILE); }catch(e){} location.reload(); };
-    bn.appendChild(r); const h=document.querySelector("header"); h.insertBefore(bn,h.querySelector(".label")||h.firstChild);
+    const bn=el("div","restore",`<b>💾 Welcome back! · С возвращением!</b><span>Ответы восстановлены.</span>`);const h=document.querySelector("header");h.insertBefore(bn,h.querySelector(".label")||h.firstChild);
+
   }
+  const resetWrap=el("div","restore"), r=el("button","btn small","↺ Start again · Начать заново");r.type="button";r.dataset.ue="skip";r.dataset.uid="ue-reset";let armed=false,timer;
+  r.onclick=()=>{if(!armed){armed=true;r.textContent="⚠️ Ещё раз — и всё сотрётся";timer=setTimeout(()=>{armed=false;r.textContent="↺ Start again · Начать заново";},4000);return;}clearTimeout(timer);if(!ueResetProgress(LESSON_FILE,((typeof LESSON!=="undefined"&&LESSON.fileName)||location.pathname))){armed=false;r.textContent="Ошибка сброса";}};
+  resetWrap.append(r);const header=document.querySelector("header");header.insertBefore(resetWrap,header.querySelector(".label")||header.firstChild);
   /* award outside clicks (e.g. recordings, timers) also persists */
   const _aw=window.award; window.award=function(id,fr){ _aw(id,fr); write(); };
 }
@@ -1715,7 +1728,7 @@ function useAutosend(){
     let sid=""; try{ sid=localStorage.getItem(SID_KEY)||""; }catch(e){}
     const getSid=()=>{ if(!sid){ sid=Date.now().toString(36)+"-"+Math.floor(performance.now()*1000).toString(36)+"-"+(window.crypto&&crypto.getRandomValues?crypto.getRandomValues(new Uint32Array(1))[0].toString(36):"x"); try{ localStorage.setItem(SID_KEY,sid); }catch(e){} } return sid; };
     let sent={}; try{ sent=JSON.parse(localStorage.getItem(SENT_KEY)||"{}")||{}; }catch(e){}
-    const keepSent=()=>{ try{ localStorage.setItem(SENT_KEY,JSON.stringify(sent)); }catch(e){} };
+    const keepSent=()=>{ if(window.UE_RESETTING)return; try{ localStorage.setItem(SENT_KEY,JSON.stringify(sent)); }catch(e){} };
 
     const title=()=>document.title.replace(/\s*·\s*Unlocking English.*$/,"").trim();
     const mainDone=()=>MAIN.filter(id=>done.has(id)).length;
@@ -1729,7 +1742,7 @@ function useAutosend(){
 
     function send(ev,beacon){
       try{
-        if(window.UE_REPLAYING) return false;
+        if(window.UE_REPLAYING||window.UE_RESETTING) return false;
         const p=payload(ev), sg=sigOf(p);
         if(sent[ev]===sg) return false;
         const body=JSON.stringify(p); let ok=false;
@@ -1775,7 +1788,7 @@ function useFocus(){
     const EX=(typeof FOCUS_EXEMPT!=="undefined"&&FOCUS_EXEMPT)||[];
     const exempt=id=>/^gen/.test(id)||/rec/i.test(id)||EX.includes(id);
     try{ (JSON.parse(localStorage.getItem(BK)||"[]")||[]).forEach(x=>UE_FOCUS.burnt.add(x)); }catch(e){}
-    const keep=()=>{ try{ localStorage.setItem(BK,JSON.stringify([...UE_FOCUS.burnt])); }catch(e){} };
+    const keep=()=>{ if(window.UE_RESETTING)return; try{ localStorage.setItem(BK,JSON.stringify([...UE_FOCUS.burnt])); }catch(e){} };
     const css=document.createElement("style"); css.textContent=`
 .uef-wrap{position:fixed;inset:0;z-index:300;background:rgba(30,20,40,.72);display:flex;align-items:center;justify-content:center;padding:16px}
 .uef{max-width:440px;background:#fff;border-radius:22px;padding:18px 16px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.35);font:700 16px/23px var(--f-sans,sans-serif);color:#2B2440}
@@ -1896,7 +1909,7 @@ function practiceGen(parent,o){
     setTimeout(()=>{ fb.textContent=""; show(); },650); }
   function finish(){ best=Math.max(best,score); paintTop(); box.innerHTML=`<div class="pg-end">Round ${round} finished!<br><b>${score} / ${o.size}</b><br>${score===o.size?"🌟 Perfect!":score>=o.size-2?"👍 Great!":"💪 Try another round!"}</div>`;
     const act=el("div","pg-act"), nb=el("button","pg-btn","🎲 New round"); nb.type="button"; nb.dataset.ue="skip"; nb.onclick=start; act.appendChild(nb); box.appendChild(act);
-    chime("badge"); rounds++; try{ localStorage.setItem(SK,rounds); }catch(e){} if(KIDS&&o.id&&!done.has(o.id)) award(o.id,nb); else if(!KIDS){ try{ refresh(); }catch(e){} } }
+    chime("badge"); rounds++; try{ if(!window.UE_RESETTING)localStorage.setItem(SK,rounds); }catch(e){} if(KIDS&&o.id&&!done.has(o.id)) award(o.id,nb); else if(!KIDS){ try{ refresh(); }catch(e){} } }
   function input(ans,onOk,label,w){ const row=el("div","pg-in"), inp=el("input"), ck=el("button","pg-btn","Check ✓"); inp.type="text"; inp.autocomplete="off"; inp.spellcheck=false; inp.setAttribute("autocapitalize","off"); inp.placeholder="write here"; ck.type="button"; ck.dataset.ue="skip"; row.append(inp,ck); box.appendChild(row);
     let tries=0; const go=()=>{ if(inp.disabled) return; if(norm(inp.value)===norm(ans)){ inp.disabled=true; ck.disabled=true; good(ans,tries===0); } else { tries++; ueWrong("pg-"+label,inp.value,ans,label); shake(inp); chime("bad");
       if(tries>=2){ inp.disabled=true; ck.disabled=true; fb.className="pg-fb no"; fb.textContent="✗ "+ans+" — запомни!"; speakW(ans); setTimeout(()=>next(false),900); } else { fb.className="pg-fb no"; fb.textContent="✗ Try again!"+(w&&w.ru&&label!=="ru"?" 💡 "+w.ru:" 💡 "+ans[0]+"…"); } } };
