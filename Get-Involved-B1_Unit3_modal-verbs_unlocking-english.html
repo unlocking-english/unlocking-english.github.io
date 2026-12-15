@@ -2676,6 +2676,21 @@ function uetPronInit() {
   document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("uet-ps")) { e.preventDefault(); act(e.target); } });
 }
 
+
+/* Optional modal verbs revision — local lesson extension, no mandatory key or auto-send. */
+(function(){
+  const host = h("details", {id:"extra-modal-practice", class:"card uet", style:"margin:22px 0 32px"});
+  const summary = h("summary", {style:"cursor:pointer;font-weight:700;color:var(--coffee);font-size:19px"}, "⭐ Extra Grammar Practice · Modal verbs");
+  const content = h("div", {style:"margin-top:16px"});
+  content.append(h("p", {class:"task"}, "Choose the correct modal verb or put the words in order. Practise present and past forms.", " ", ruHide("Выбери правильный модальный глагол или собери предложение. Повтори формы настоящего и прошедшего времени.")),
+    h("p", {class:"small muted"}, "Optional · 10 items per round · 24 items in the bank. Try another round to practise more."));
+  host.append(summary, content);
+  document.getElementById("k3").after(host);
+  const card = practiceGen(content, {id:"extra-modal-practice",name:"EXTRA GRAMMAR PRACTICE · MODAL VERBS",size:10,sentences:[{"q": "The sign says NO PHONES. You ___ use your phone here.", "options": ["mustn't", "don't have to", "can"], "answer": 0}, {"q": "The club is optional. You ___ join if you don't want to.", "options": ["must", "mustn't", "don't have to"], "answer": 2}, {"q": "Our school requires a uniform. We ___ wear one.", "options": ["could", "have to", "don't have to"], "answer": 1}, {"q": "Ella's school requires a uniform. She ___ wear one.", "options": ["has to", "have to", "must to"], "answer": 0}, {"q": "The library is free to enter. You ___ pay.", "options": ["mustn't", "had to", "don't have to"], "answer": 2}, {"q": "This is a quiet zone. Visitors ___ make loud calls.", "options": ["don't have to", "mustn't", "can"], "answer": 1}, {"q": "My brother knows how to play the guitar. He ___ play it.", "options": ["can", "must to", "had to"], "answer": 0}, {"q": "I don't know how to skate. I ___ skate yet.", "options": ["mustn't", "don't have to", "can't"], "answer": 2}, {"q": "Regular breaks ___ help you concentrate.", "options": ["had to", "can", "must to"], "answer": 1}, {"q": "The instructions say you must finish today. You ___ finish today.", "options": ["must", "could", "don't have to"], "answer": 0}, {"q": "When Mia was six, she ___ read simple books.", "options": ["must", "can", "could"], "answer": 2}, {"q": "At the age of four, I ___ swim at all.", "options": ["don't have to", "couldn't", "mustn't"], "answer": 1}, {"q": "The race was difficult, but in the end Leo ___ finish it.", "options": ["was able to", "can", "must to"], "answer": 0}, {"q": "The door was stuck, but finally we ___ open it.", "options": ["must", "can", "were able to"], "answer": 2}, {"q": "Yesterday the bus didn't arrive, so I ___ walk to school.", "options": ["mustn't", "had to", "don't have to"], "answer": 1}, {"q": "We had free tickets yesterday, so we ___ pay.", "options": ["didn't have to", "mustn't", "have to"], "answer": 0}, {"q": "Last night I tried to call, but I ___ get through.", "options": ["don't have to", "mustn't", "couldn't"], "answer": 2}, {"q": "Luckily, we ___ find our lost keys yesterday.", "options": ["must", "were able to", "can"], "answer": 1}, {"q": "The teacher said the project was compulsory last week. I ___ do it.", "options": ["had to", "couldn't", "didn't have to"], "answer": 0}, {"q": "Ben's training session is optional today. He ___ go.", "options": ["mustn't", "hasn't to", "doesn't have to"], "answer": 2}, {"order": "You must not use your phone here."}, {"order": "She does not have to get up early."}, {"order": "Were you able to finish the project?"}, {"order": "Did you have to study yesterday?"}]});
+  const modes = card.querySelector(".pg-modes");
+  if(modes) modes.hidden = true;
+  glossAll(content);
+})();
 useMistakeBank();
 useReportCard();
 useReview();
