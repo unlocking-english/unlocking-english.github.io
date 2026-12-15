@@ -3212,6 +3212,8 @@ useKeyPages();
 #heroPics>.hpe:nth-child(2n){animation-delay:-1.6s}
 #heroPics>.hpe:nth-child(3n){animation-delay:-3s}
 #heroPics>.ue-header-float{display:contents}
+/* This lesson already has its own winter hero stickers. */
+#heroPics.ww-editorial-hero>.ue-header-float{display:none!important}
 #heroPics>.ue-header-float>.ue-header-emoji{display:grid;place-items:center;width:var(--ue-hf-size);height:var(--ue-hf-size);font-size:var(--ue-hf-font);background:var(--besh);border:1px solid var(--line);border-radius:var(--radius-pill);--ue-rise:-5px}
 @media(max-width:600px){#heroPics>.ue-header-float>.ue-header-emoji{width:38px;height:38px;font-size:21px}}
 @media(prefers-reduced-motion:reduce){#heroPics>.hpe,#heroPics>.ue-header-float>.ue-header-emoji{animation:none!important}}
