@@ -402,6 +402,45 @@ textarea:focus,input[type=text]:focus{outline:none;border-color:var(--coffee);bo
   .picq .pq{padding:var(--space-3)}
 }
 </style>
+<style id="ue-key6-paper">
+/* Key 06 only: original stationery layout inspired by the supplied reference. */
+#k6 .ww-sheet-task{padding:20px}
+#k6 .ww-sheet-work{display:grid;grid-template-columns:minmax(245px,.82fr) minmax(0,1.18fr);gap:22px;align-items:start}
+#k6 .ww-sheet-controls{min-width:0;display:grid;gap:14px}
+#k6 .ww-sheet-bank{display:grid;gap:5px}
+#k6 .ww-sheet-bank>.eyebrow,#k6 .ww-sheet-category>.eyebrow{margin:0 0 5px;color:#55778c}
+#k6 .ww-sheet-source{display:flex;gap:5px;align-items:center;min-width:0}
+#k6 .ww-sheet-activity{display:flex;align-items:center;justify-content:space-between;gap:6px;flex:1;min-width:0;text-align:left;border:1px solid #b6c9d4;background:#fbfcfd;border-radius:9px;padding:8px 10px;font-size:13px;line-height:1.35;color:#334d63}
+#k6 .ww-sheet-activity.active{background:#dceaf2;border-color:#557b95;box-shadow:0 0 0 1px #557b95}
+#k6 .ww-sheet-activity.assigned{background:#eaf0f3}
+#k6 .ww-sheet-badge{font-size:10px;font-weight:600;color:#51748b;flex:none}
+#k6 .ww-sheet-category{background:#edf3f6;border:1px solid #b5cbd7;border-radius:12px;padding:12px}
+#k6 .ww-sheet-selected{font-weight:600;color:#334d63;margin:6px 0 12px;min-height:24px}
+#k6 .ww-sheet-actions{display:flex;gap:6px;flex-wrap:wrap}
+#k6 .ww-sheet-add{flex:1;min-width:65px;padding:9px 5px;border:1px solid #8ca9b9;background:#f8fafb;color:#355a70;border-radius:7px;font-size:12px;font-weight:600}
+#k6 .ww-sheet-add:disabled{opacity:.45;cursor:default}
+#k6 .ww-sheet-add:not(:disabled):hover{background:#d8e8f0}
+#k6 .ww-sheet-footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#k6 .ww-sheet-status{margin:0;font-size:12px;color:#58798e}
+#k6 .ww-gingham{padding:24px;background-color:#f5f3ec;background-image:repeating-linear-gradient(0deg,transparent 0 23px,#759cb772 23px 46px),repeating-linear-gradient(90deg,transparent 0 23px,#759cb772 23px 46px);border-radius:13px;box-shadow:0 4px 15px #334d6320}
+#k6 .ww-paper{background:#faf7ef;color:#547991;border:2px solid #789aaf;border-radius:26px 24px 30px 25px / 22px 28px 24px 30px;padding:18px 23px 12px;box-shadow:0 2px 9px #365a7130;min-width:0}
+#k6 .ww-paper-bow{text-align:center;color:#648aa4;line-height:0}
+#k6 .ww-paper h3{font-family:var(--f-display);font-size:clamp(17px,2.1vw,25px);line-height:1.25;text-align:center;text-transform:uppercase;letter-spacing:.13em;color:#547991;margin:8px 0 16px;font-weight:600}
+#k6 .ww-paper-date{display:flex;gap:10px;align-items:center;font:600 10px var(--f-sans);letter-spacing:.14em;border-bottom:1px solid #b4c2c7;padding:0 0 8px;margin-bottom:13px}
+#k6 .ww-paper-date span{font-size:10px;letter-spacing:.03em;font-weight:400}
+#k6 .ww-paper-section{margin:13px 0 17px;padding:0}
+#k6 .ww-paper-section h4{font-family:var(--f-display);font-size:17px;line-height:1.4;color:#4d738b;margin:0 0 4px}
+#k6 .ww-paper-num{font:600 10px var(--f-sans);margin-right:8px;color:#7897a7}
+#k6 .ww-paper-line{min-height:31px;display:flex;gap:7px;align-items:center;font-size:12px;line-height:1.4;color:#304b60}
+#k6 .ww-paper-check{width:15px;height:15px;flex:none;border:1px solid #789aaf;border-radius:3px;display:grid;place-items:center;color:#55798f;font-size:12px}
+#k6 .ww-paper-word{flex:1;min-width:0;min-height:29px;display:flex;align-items:center;padding:4px 0;border-bottom:1px solid #b9c8cb;overflow-wrap:anywhere}
+#k6 .ww-paper-edit{background:none;border:0;padding:3px;color:#557a91;font-size:17px;line-height:1;flex:none}
+#k6 .ww-paper-edit:hover{background:#e1e9e9;border-radius:3px}
+#k6 .ww-paper-heart{display:flex;align-items:center;justify-content:center;gap:12px;font-size:24px;color:#668da4;margin:13px 0 5px}
+#k6 .ww-paper-heart:before,#k6 .ww-paper-heart:after{content:"";height:1px;background:#9cb0bc;flex:1;max-width:80px}
+@media(max-width:780px){#k6 .ww-sheet-work{grid-template-columns:1fr}#k6 .ww-gingham{max-width:560px;width:100%;margin:auto}#k6 .ww-sheet-bank{grid-template-columns:repeat(2,minmax(0,1fr))}#k6 .ww-sheet-bank>.eyebrow{grid-column:1/-1}}
+@media(max-width:480px){#k6 .ww-sheet-task{padding:10px}#k6 .ww-gingham{padding:12px}#k6 .ww-paper{padding:14px 12px}#k6 .ww-sheet-bank{grid-template-columns:1fr}#k6 .ww-paper-line{font-size:12px}}
+</style>
 </head>
 <body>
 <div class="topbar" aria-hidden="true"><div id="topbar"></div></div>
@@ -1970,7 +2009,7 @@ const PLANS=ACTIVITIES.map(x=>x[0]);
 const SLOTS=[["Saturday morning","❄️","−5°C","Light snow"],["Saturday afternoon","☀️","−2°C","Sunny; icy pavements"],["Sunday morning","🌬️","−15°C","Snowstorm"],["Sunday afternoon","☁️","−8°C","Snowdrifts"]];
 function planner(){const selects=[];const grid=h('div',{class:'ww-planner'});SLOTS.forEach(([slot,emoji,temp,desc])=>{const sel=h('select',{'aria-label':slot},h('option',{value:''},'Choose an activity'),...PLANS.map(v=>h('option',{value:v},v)));selects.push(sel);const preview=h('div',{class:'ww-plan-preview','data-ue':'skip'});const show=()=>{const key=WW_MAP[sel.value];preview.replaceChildren();if(key)preview.append(wwImage(key,sel.value));};sel.addEventListener('change',show);grid.append(h('div',{class:'ww-slot'},h('span',{class:'ww-slot-day'},slot),h('div',{class:'ww-temp'},emoji,' ',temp),h('p',null,aText(desc)),sel,preview));});const fallback=h('select',{'aria-label':'Alternative activity'},h('option',{value:''},'Choose an alternative'),...PLANS.map(v=>h('option',{value:v},v)));REPORT.push(()=>['== WINTER WEEKEND PLAN ==',...SLOTS.map((s,i)=>s[0]+': '+(selects[i].value||'—')),'Alternative: '+(fallback.value||'—')]);return h('div',{class:'card ww-plan-card'},h('p',{class:'eyebrow'},'FICTIONAL FORECAST · учебная ситуация'),grid,h('label',{class:'ww-fallback'},'If the weather gets worse… ',fallback));}
 const CAN_DO=[['I can describe winter weather.','Я могу описать зимнюю погоду.'],['I can name winter activities and suggest plans.','Я могу назвать занятия и предложить планы.'],['I can explain my choices and suggest an alternative.','Я могу объяснить выбор и предложить другой вариант.']];
-const FINAL_SP=SP('Use your bucket list to agree on a weekend plan. Describe the weather, give two reasons and one alternative.','Обсуди список, опиши погоду, договорись о выходных, объясни два выбора и предложи запасной план.',["I'd like to try ...","I'll definitely ...","I'll skip ... this winter.","On Saturday, I'm going to ...","It's ... / There are ...","Let's ... instead."],["What’s the weather like?","Why would you like to try it?","What will you do if there's a snowstorm?"],['snowdrifts','icy pavements','ice rink','movie marathon','cookies']);
+const FINAL_SP=SP('Present your winter bucket list. Explain one choice from each section, describe the weather and suggest an alternative if your plans change.','Представь свой список: объясни по одному выбору из каждой секции, опиши погоду и предложи запасной вариант.',["I'd like to try ... because ...","I'll definitely ... because ...","I'm going to skip ... this winter because ...","I'd rather ... than ...","It's ... / There are ...","If the weather is bad, let's ... instead."],["Why would you like to try it?","Who would you like to go with?","Why are you going to skip it?","What will you do if there's a snowstorm?"],['fun','relaxing','too cold','icy pavements','time','friends']);
 const FORECAST="Here's your weekend forecast. Saturday morning will be cloudy with light snow and temperatures around minus five. By the afternoon, the snow will stop, and it will be sunny, around minus two. It's a good day to go for a walk in the snow, but be careful on icy pavements. Sunday morning will be absolutely freezing: minus fifteen with strong winds. A snowstorm is expected, and it's going to snow heavily. By the afternoon, the storm will pass, but there will be deep snowdrifts and temperatures will still be below zero, around minus eight. Sunday is a good day to stay in, have a movie marathon or bake some cookies.";
 
 /*@css lessons/winter_weather.css*/
@@ -2002,11 +2041,67 @@ function roleWorkspace(){
  sel.addEventListener('change',draw);draw();return h('div',{class:'card ww-role'},h('label',null,'Choose one situation',sel),h('div',{class:'ww-split'},left,right));
 }
 function bucketList(){
- const groups=['Try this winter','Definitely do this winter','Skip this winter'];const selections=[];
- const lists=groups.map(x=>h('div',{class:'ww-bucket-list'}));const board=h('div',{class:'ww-bucket-board'},...groups.map((x,i)=>h('div',{class:'ww-bucket-col'},h('h4',null,x),lists[i])));const count=h('p',{class:'small muted','aria-live':'polite'});
- function draw(){lists.forEach(x=>x.replaceChildren());let n=0;selections.forEach((sel,i)=>{if(sel.value==='')return;n++;const word=PLANS[i],key=WW_MAP[word];lists[+sel.value].append(h('div',{class:'ww-bucket-entry'},wwImage(key,word),h('span',null,word)));});lists.forEach(x=>{if(!x.children.length)x.append(h('p',{class:'small muted'},'Choose activities below.'));});count.textContent=n+' / '+PLANS.length+' activities sorted';}
- const rows=h('div',{class:'ww-bucket-choices'},...PLANS.map((word,i)=>{const sel=h('select',{'aria-label':'Category for '+word},h('option',{value:''},'Choose a category'),...groups.map((x,j)=>h('option',{value:String(j)},x)));selections.push(sel);sel.addEventListener('change',draw);return h('div',{class:'ww-bucket-choice'},wwImage(WW_MAP[word],word),h('div',null,aText(word),sel));}));
- draw();REPORT.push(()=>['== WINTER BUCKET LIST ==',...groups.map((g,j)=>g+': '+PLANS.filter((_,i)=>selections[i].value===String(j)).join(', '))]);return h('div',{class:'card ww-bucket'},h('h3',null,'My winter bucket list'),h('p',null,aText('Sort each activity. Then explain your choices.')),board,count,rows);
+ const groups=['Try this winter','Definitely do this winter','Skip this winter'];
+ const labels=['Try','Definitely do','Skip'];
+ const selections=[], sourceRows=[], categoryBtns=[];
+ const status=h('p',{class:'ww-sheet-status','aria-live':'polite'});
+ const lists=groups.map(()=>h('div',{class:'ww-sheet-lines'}));
+ const paper=h('div',{class:'ww-paper',role:'region','aria-label':'My winter bucket list'},
+  h('div',{class:'ww-paper-bow','aria-hidden':'true',html:'<svg viewBox="0 0 80 52" width="58" height="38" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M40 19C27 1 10 2 10 12s17 15 30 7C53 1 70 2 70 12s-17 15-30 7M40 19L22 47l13-5 5-23 5 23 13 5z"/></svg>'}),
+  h('h3',null,'My Winter Bucket List'),
+  h('div',{class:'ww-paper-date'},'THIS WINTER  ',h('span',null,'/  my holidays')),
+  ...groups.map((name,j)=>h('section',{class:'ww-paper-section'},
+   h('h4',null,h('span',{class:'ww-paper-num'},'0'+(j+1)),name),lists[j])),
+  h('div',{class:'ww-paper-heart','aria-hidden':'true'},'♡'));
+ let selected=-1;
+ const bank=h('div',{class:'ww-sheet-bank','data-ue':'skip'},h('p',{class:'eyebrow'},'01 · Choose an activity'));
+ const panel=h('div',{class:'ww-sheet-category','data-ue':'skip'},h('p',{class:'eyebrow'},'02 · Add it to your list'));
+ const selectedLabel=h('p',{class:'ww-sheet-selected','aria-live':'polite'},'Choose an activity first.');
+ function choose(i,focus=false){
+  selected=i;
+  sourceRows.forEach((r,j)=>{r.button.classList.toggle('active',i===j);r.button.setAttribute('aria-pressed',String(i===j));});
+  selectedLabel.textContent=i<0?'Choose an activity first.':PLANS[i];
+  categoryBtns.forEach(b=>b.disabled=i<0);
+  if(focus&&i>=0)categoryBtns[0]?.focus();
+ }
+ function assign(i,value){
+  if(i<0)return;
+  const sel=selections[i];sel.value=value;
+  sel.dispatchEvent(new Event('change',{bubbles:true}));
+  choose(-1);
+  sourceRows[i].button.focus();
+ }
+ PLANS.forEach((word,i)=>{
+  // Keep the same 11 select fields, in the same order, for the existing save/report engine.
+  const sel=h('select',{hidden:true,'aria-label':'Category for '+word,tabindex:'-1'},h('option',{value:''},'Unsorted'),...groups.map((g,j)=>h('option',{value:String(j)},g)));
+  selections.push(sel);sel.addEventListener('change',draw);
+  const badge=h('span',{class:'ww-sheet-badge','aria-hidden':'true'},'＋');
+  const button=h('button',{type:'button',class:'ww-sheet-activity','aria-pressed':'false',onclick:()=>choose(i,true)},h('span',null,word),badge);
+  sourceRows.push({button,badge});bank.append(h('div',{class:'ww-sheet-source'},button,listenBtn(word),sel));
+ });
+ panel.append(selectedLabel,h('div',{class:'ww-sheet-actions'},...labels.map((label,j)=>{
+  const btn=h('button',{type:'button',class:'ww-sheet-add',disabled:true,onclick:()=>assign(selected,String(j))},label);categoryBtns.push(btn);return btn;
+ })));
+ function draw(){
+  lists.forEach(x=>x.replaceChildren());let n=0;
+  selections.forEach((sel,i)=>{
+   const assigned=sel.value!=='', row=sourceRows[i];row.badge.textContent=assigned?labels[+sel.value]:'＋';
+   row.button.classList.toggle('assigned',assigned);
+   if(!assigned)return;
+   n++;
+   const word=PLANS[i],j=+sel.value;
+   const move=h('button',{type:'button',class:'ww-paper-edit','aria-label':'Move '+word,title:'Move to another section',onclick:()=>choose(i,true)},'↗');
+   const remove=h('button',{type:'button',class:'ww-paper-edit','aria-label':'Remove '+word,title:'Remove from list',onclick:()=>assign(i,'')},'×');
+   lists[j].append(h('div',{class:'ww-paper-line'},h('span',{class:'ww-paper-check','aria-hidden':'true'},'✓'),h('span',{class:'ww-paper-word'},word),move,remove));
+  });
+  lists.forEach(x=>{for(let k=x.children.length;k<3;k++)x.append(h('div',{class:'ww-paper-line ww-paper-blank','aria-hidden':'true'},h('span',{class:'ww-paper-check'},''),h('span',{class:'ww-paper-word'},'')));});
+  status.textContent=n+' / '+PLANS.length+' activities added';
+ }
+ draw();
+ REPORT.push(()=>['== WINTER BUCKET LIST ==',...groups.map((g,j)=>g+': '+PLANS.filter((_,i)=>selections[i].value===String(j)).join(', '))]);
+ const clear=h('button',{type:'button',class:'btn ghost small','data-ue':'skip',onclick:()=>{selections.forEach(sel=>{if(sel.value!==''){sel.value='';sel.dispatchEvent(new Event('change',{bubbles:true}));}});choose(-1);}},'Clear list');
+ const work=h('div',{class:'ww-sheet-work'},h('div',{class:'ww-sheet-controls'},bank,panel,h('div',{class:'ww-sheet-footer'},status,clear)),h('div',{class:'ww-gingham','data-ue':'skip'},paper));
+ return h('div',{class:'card ww-sheet-task'},h('p',{class:'instr'},aText('Choose an activity and click Try, Definitely do or Skip. Then explain your choices.')),work);
 }
 function build(){
  headerStd([[60,'Minutes'],[17,'Target groups'],[1,'Weekend plan']],['❄️','🧣','⛸️','☕']);$('#lesson').append(missionCard(MISSION));banks();
@@ -2021,8 +2116,8 @@ function build(){
  s.append(h('div',{class:'ww-split'},dialog,support),quiz('k5',CHANGE_Q,41,'Suggestions and preferences'));
  instr(s,'B','Change the weather','Choose a plan, give a reason, then change the weather.','Выбери план, объясни причину и поменяй погоду.');s.append(challenge());
  instr(s,'C','Real-life role play','Choose one situation. Use the phrases on the right.','Выбери одну ситуацию и используй опоры справа.');s.append(roleWorkspace(),speaking('k5',[SP('Act out your chosen situation. Agree on a plan or an alternative.','Разыграйте выбранную ситуацию. Договоритесь о плане.',["Fancy going ...?","I'm up for it!","Let's ... instead."],["What time shall we meet?","Why?"],['weather','time','indoor activities'])],'Role play'));}
- {const s=section(KEYS[5],5);instr(s,'A','My winter bucket list','Sort the activities into three groups. Explain one choice from each group.','Распредели занятия по трём категориям. Объясни по одному выбору из каждой.');s.append(bucketList());
- instr(s,'B','Plan your weekend','Choose activities for your weekend. Agree on a back-up plan with your teacher.','Выбери занятия на выходные и договорись о запасном плане.');s.append(h('details',{class:'card bookdet ww-compact-plan'},h('summary',null,'Weekend planner · choose times & a back-up'),planner()),h('div',{class:'card ww-check'},h('h3',null,'Success checklist'),...['6–8 sentences','At least 6 target expressions','Describe the weather','Explain two choices','Suggest one alternative'].map(t=>h('label',null,h('input',{type:'checkbox'}),t))),speaking('k6',[FINAL_SP],'Weekend presentation',true));}
+ {const s=section(KEYS[5],5);instr(s,'A','My winter bucket list','Click an activity and choose a section. Explain one choice from each section.','Нажми на активность и выбери секцию. Объясни по одному выбору из каждой.');s.append(bucketList());
+ instr(s,'B','Plan your weekend','Choose activities for your weekend. Agree on a back-up plan with your teacher.','Выбери занятия на выходные и договорись о запасном плане.');s.append(h('details',{class:'card bookdet ww-compact-plan'},h('summary',null,'Weekend planner · choose times & a back-up'),planner()),h('div',{class:'card ww-check'},h('h3',null,'Success checklist'),...['6–8 sentences','At least 6 target expressions','Describe the weather','Give one reason for each section','Suggest one alternative'].map(t=>h('label',null,h('input',{type:'checkbox'}),t))),speaking('k6',[FINAL_SP],'Present your bucket list',true));}
  glossAll($('#lesson'));checkYourself(CAN_DO);
 }
 
