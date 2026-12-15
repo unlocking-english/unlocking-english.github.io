@@ -1,0 +1,36 @@
+name: Reassemble verified winter HTML transfer
+on:
+  push:
+    branches: [ue-staging-winter-embedded-20261215]
+permissions:
+  contents: write
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reassemble and verify exact files
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "bc37adc092a7a7555e3f9cd80bfb11506a05e1ee"
+          cat .ue-transfer-winter/lesson.01 .ue-transfer-winter/lesson.02 > "$RUNNER_TEMP/lesson.html"
+          cp .ue-transfer-winter/homework.01 "$RUNNER_TEMP/homework.html"
+          test "$(wc -c < "$RUNNER_TEMP/lesson.html")" = "1725590"
+          test "$(wc -c < "$RUNNER_TEMP/homework.html")" = "882237"
+          test "$(git hash-object "$RUNNER_TEMP/lesson.html")" = "f987e30ba2a042cab207ea565ee0b24724b7e0fe"
+          test "$(git hash-object "$RUNNER_TEMP/homework.html")" = "0a00552b88a94f98c03b399a29532a02a92d780f"
+          test "$(sha256sum "$RUNNER_TEMP/lesson.html" | cut -d' ' -f1)" = "031be9ad9e274d1054975ce003bbf98eff15900aa79236b4e69daed929c195b6"
+          test "$(sha256sum "$RUNNER_TEMP/homework.html" | cut -d' ' -f1)" = "8615dcfafe0d84ccabd7aa7371b664df7da02e59f2077aa3972e0443e956d349"
+          git checkout --detach "bc37adc092a7a7555e3f9cd80bfb11506a05e1ee"
+          cp "$RUNNER_TEMP/lesson.html" "Topics-Adults_Theme_winter-weather-activities_unlocking-english.html"
+          cp "$RUNNER_TEMP/homework.html" "Topics-Adults_Theme_winter-weather-activities-homework_unlocking-english.html"
+          git add -- "Topics-Adults_Theme_winter-weather-activities_unlocking-english.html" "Topics-Adults_Theme_winter-weather-activities-homework_unlocking-english.html"
+          test "$(git diff --cached --name-only | wc -l)" = "2"
+          test "$(git rev-parse :Topics-Adults_Theme_winter-weather-activities_unlocking-english.html)" = "f987e30ba2a042cab207ea565ee0b24724b7e0fe"
+          test "$(git rev-parse :Topics-Adults_Theme_winter-weather-activities-homework_unlocking-english.html)" = "0a00552b88a94f98c03b399a29532a02a92d780f"
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Embed verified winter vocabulary WebP photos"
+          git push origin HEAD:refs/heads/ue-result-winter-embedded-20261215
