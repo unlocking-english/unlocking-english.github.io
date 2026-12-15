@@ -921,6 +921,28 @@
       },
       "type": "homework",
       "title": "My Winter Room · Homework"
+    },
+    "Topics-Adults_Theme_winter-weather-activities_unlocking-english.html": {
+      "dir": "Topics",
+      "level": "A2–A2+",
+      "topic": "Winter Weather & Activities",
+      "unit": {
+        "k": 501,
+        "label": "Winter Weather & Activities"
+      },
+      "type": "lessons",
+      "title": "Winter Weather & Activities"
+    },
+    "Topics-Adults_Theme_winter-weather-activities-homework_unlocking-english.html": {
+      "dir": "Topics",
+      "level": "A2–A2+",
+      "topic": "Winter Weather & Activities",
+      "unit": {
+        "k": 501,
+        "label": "Winter Weather & Activities"
+      },
+      "type": "homework",
+      "title": "Winter Weekend Diary · Homework"
     }
   },
   "hide": [
