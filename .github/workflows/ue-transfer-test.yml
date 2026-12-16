@@ -1,0 +1,32 @@
+name: Transfer editorial pilot
+on:
+  push:
+    branches: [ue-transfer-20261216-editorial-2a]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify and assemble exact HTML
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat .ue-transfer/part-000 .ue-transfer/part-001 > "$RUNNER_TEMP/pilot.html"
+          test "$(wc -c < "$RUNNER_TEMP/pilot.html")" -eq 1703332
+          echo "786313cc464b1f5e2ea52c3f6d7abe8adb55ac52f78105425c71e93b2a1a6474  $RUNNER_TEMP/pilot.html" | sha256sum -c -
+          test "$(git hash-object "$RUNNER_TEMP/pilot.html")" = "55e1d722153981e4dc570b7d0355664e9c469fab"
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "1fb855a4adc3ca99cc681eb8c52421e4aef2721d"
+          git checkout --detach "1fb855a4adc3ca99cc681eb8c52421e4aef2721d"
+          cp "$RUNNER_TEMP/pilot.html" "Speakout-A2_Unit2A_cant-live-without-it_full-lesson-GB-VB_unlocking-english.html"
+          git add -- "Speakout-A2_Unit2A_cant-live-without-it_full-lesson-GB-VB_unlocking-english.html"
+          test "$(git diff --cached --name-only)" = "Speakout-A2_Unit2A_cant-live-without-it_full-lesson-GB-VB_unlocking-english.html"
+          test "$(git rev-parse :Speakout-A2_Unit2A_cant-live-without-it_full-lesson-GB-VB_unlocking-english.html)" = "55e1d722153981e4dc570b7d0355664e9c469fab"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refine Speakout A2 Unit 2A editorial layout"
+          git push origin HEAD:refs/heads/ue-result-20261216-editorial-2a
