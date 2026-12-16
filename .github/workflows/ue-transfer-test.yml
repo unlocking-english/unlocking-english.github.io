@@ -1,0 +1,33 @@
+name: UE transfer winter lesson
+on:
+  push:
+    branches: ['ue-transfer-winter-20261216-0930']
+permissions:
+  contents: write
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify and publish result branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/winter.html"
+          cat .ue-transfer-winter-20261216/part-1 .ue-transfer-winter-20261216/part-2 > "$target"
+          test "$(wc -c < "$target")" -eq 1713071
+          echo "82bd284c0ab21ee80f97c81b4cacb635cb0e967db9395bf1a3f5e959e7b2d279  $target" | sha256sum -c -
+          test "$(git hash-object "$target")" = 6479d26b8e2b1b4942ae68dfcc47c41f16aa40b0
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = a75a8c339c7d49056494c2a8d3f3d96c0bb664e6
+          git checkout --detach a75a8c339c7d49056494c2a8d3f3d96c0bb664e6
+          cp "$target" "Topics-Adults_Theme_winter-weather-activities_unlocking-english.html"
+          git add -- "Topics-Adults_Theme_winter-weather-activities_unlocking-english.html"
+          test "$(git diff --cached --name-only)" = "Topics-Adults_Theme_winter-weather-activities_unlocking-english.html"
+          test "$(git rev-parse :Topics-Adults_Theme_winter-weather-activities_unlocking-english.html)" = 6479d26b8e2b1b4942ae68dfcc47c41f16aa40b0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Migrate winter weather lesson to current Adults Kit'
+          git push origin HEAD:refs/heads/ue-result-winter-20261216-0930
