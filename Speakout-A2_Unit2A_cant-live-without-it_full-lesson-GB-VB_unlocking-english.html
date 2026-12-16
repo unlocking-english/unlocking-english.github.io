@@ -1049,7 +1049,7 @@ textarea.ue-answer-wide{resize:vertical;min-height:3.5em}input[type=text].ue-ans
 @media (max-width:820px){.vbgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.tillgrid{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.vbgrid{grid-template-columns:1fr 1fr}.tillgrid{grid-template-columns:1fr}}
 
-.food-vocab .uev-media{height:94px;max-height:94px;aspect-ratio:auto}.food-vocab .uev-img{object-fit:contain}.food-vocab .uev-tile{padding:10px}.food-vocab .uev-label{font-size:15px}.food-vocab .spread{max-width:100%;border-radius:12px}.food-vocab .uev-emoji{font-size:42px}.lbanner{margin:10px 0 14px;background:var(--sand);color:var(--ink);border:1px solid var(--line)}.lbanner .ln{color:var(--ink);background:var(--paper)}@media(max-width:620px){.food-vocab .uev-media{height:74px;max-height:74px}}
+.lbanner{margin:10px 0 14px;background:var(--sand);color:var(--ink);border:1px solid var(--line)}.lbanner .ln{color:var(--ink);background:var(--paper)}
 </style>
 <script>
 /* =========================================================
@@ -2369,10 +2369,8 @@ const GL = Object.assign({"amount": "количество", "bank": "банк (�
 
 /* ===== BUILD ===== */
 function vocabPics() {
-  const map={"grapes":"grapes","broccoli":"broccoli","tomatoes":"tomato","cheese":"cheese","rice":"rice"};
-  const emojis=["🍎","🥑","🍇","🍋","🫘","🥦","🍅","🐟","🍗","🧃","🥛","🧀","🥚","🍚","🥣"];
-  const cards=UEVisual.tiles(VOC.map(([w,g,ru],i)=>({title:h("span",null,w," ",listenBtn(w)),ru,emoji:emojis[i],src:map[w]?IMG[map[w]]:undefined,alt:w,tone:["peach","green","yellow","blue","lilac"][i%5]})),{columns:4,title:"Food & drink"});
-  return h("div",{class:"food-vocab"},cards,h("details",{class:"card bookdet"},h("summary",null,"Food photo · Look and point"),h("img",{src:IMG.spread,class:"spread",alt:"Food on a table"})),h("p",{class:"small muted"},"🔊 Tricky: salmon /ˈsæmən/ (no l!) · yoghurt /ˈjɒɡət/ · broccoli /ˈbrɒkəli/ · avocado ",listenBtn("salmon. yoghurt. broccoli. avocado.")));
+  return h("div", { class: "card vocpics" }, h("img", { src: IMG.spread, class: "spread", alt: "Food on a table" }), h("div", { class: "vwords" }, ...VOC.map(([w, , ru]) => h("span", { class: "vw" }, h("b", null, w), listenBtn(w), ruHide(ru)))),
+    h("p", { class: "small muted" }, "🔊 Tricky: salmon /ˈsæmən/ (no l!) · yoghurt /ˈjɒɡət/ · broccoli /ˈbrɒkəli/ · avocado ", listenBtn("salmon. yoghurt. broccoli. avocado.")));
 }
 function podcast() {
   const texts = POD.map(p => p[1]);
