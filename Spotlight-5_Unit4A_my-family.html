@@ -1505,9 +1505,9 @@ function BUILD() {
   const pairs=familyExtra(lex,"⭐ Match the clues · Сопоставь ситуации и слова");
   const trOrder=[3,8,1,6,4,0,7,2,5];
   matchCard(pairs,{left:TRAIT_PRACTICE.map(x=>x[3]),right:trOrder.map(i=>TRAIT_PRACTICE[i][0]),pairs:TRAIT_PRACTICE.map((_,i)=>[i,trOrder.indexOf(i)])},"traits-match",{});
-  const writing=familyExtra(lex,"✍️ Ex.3 · Write the words / parts of speech");
-  task(writing,"Write each English adjective. Then copy the words and meanings into your notebook.","Напиши английское слово, затем запиши в тетрадь слово, перевод и adj (прилагательное).");
-  familyWritten(writing,TRAIT_PRACTICE.map(([en,ru,art],i)=>[i+1,ru,en,art]),"traits-write");
+  const traitWriting=familyExtra(lex,"✍️ Ex.3 · Write the words / parts of speech");
+  task(traitWriting,"Write each English adjective. Then copy the words and meanings into your notebook.","Напиши английское слово, затем запиши в тетрадь слово, перевод и adj (прилагательное).");
+  familyWritten(traitWriting,TRAIT_PRACTICE.map(([en,ru,art],i)=>[i+1,ru,en,art]),"traits-write");
   task(lex,"What are Kate’s family members like?","Ex.3b. Найди в дневнике, кто cool, clever, funny, kind, friendly, naughty, caring, sweet, noisy. Расскажи полными фразами.",true);
   lex.append(UEVisual.support({language:["Her mum is …","Her dad is …","Her brother is … and …","Her grandma is … and …","Her grandpa is …","Her sister is … and …"],questions:["What’s Kate’s brother like?"]}));
 
