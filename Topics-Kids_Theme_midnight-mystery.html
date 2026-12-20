@@ -1083,7 +1083,7 @@ function BUILD(){
  {const B=PANEL.v.body;goal(B,"v");task(B,"Collect the detective words. Listen and say them.","Нажимай на карточки, слушай и повторяй.");
  B.append(KP.gallery(MM_WORDS.map(x=>({title:x.w,text:x.ru,say:x.w,src:IMG[x.pic]})),{title:"Detective glossary",id:"words"}));
  B.append(pronTipEl({w:"clue",ipa:"kluː",ru:"улика",tip:"/uː/ — длинный звук «у»."}));
- task(B,"Match words to their meanings.","Соедини слова и определения.",true);matchCard(B,{left:["clue","witness","suspect","evidence"],right:["someone who may be responsible","facts that show what happened","a piece of information","someone who saw something"],pairs:[[0,2],[1,3],[2,0],[3,1]]},"match");
+ task(B,"Match words to their meanings.","Соедини слова и определения.",true);matchCard(B,{left:["clue","witness","suspect","evidence"],right:["someone who may be responsible","facts that show what happened","a piece of information","someone who saw something"],pairs:[[0,2],[1,3],[2,0],[3,1]]},"match",{});
  B.append(KP.map([{title:"Lobby",text:"Main entrance",src:IMG.door},{title:"Reception",text:"Check-in desk",src:IMG.laptop},{title:"Kitchen",text:"Staff area",src:IMG.chef},{title:"Lounge",text:"Party area",src:IMG.party},{title:"Music room",text:"DJ equipment",src:IMG.headphone}],{title:"Snowpeak Hotel · floor plan",hiddenText:"Name the five places from memory."}));
  task(B,"Hide the map. Where can you wait, eat or listen to music?","Спрячь карту и назови места по памяти.");
  }
