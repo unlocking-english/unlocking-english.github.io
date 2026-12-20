@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Winter Survival Challenge · Kids Kit · Unlocking English with Val · Unlocking English with Val</title>
+<title>Winter Survival Challenge · Kids Kit · Unlocking English with Val</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Comfortaa:wght@700&family=Nunito:wght@600;700;800&family=Playfair+Display:wght@900&display=swap&subset=cyrillic" rel="stylesheet" media="print" onload="this.media='all'">
@@ -764,7 +764,6 @@ body{overflow-x:hidden}
 .p3d.noimg{display:inline-flex;align-items:center;justify-content:center;font-size:28px}
 [hidden]{display:none!important}
 .sendnote{margin:6px 0 0;font-size:13px}
-
 .ws-scene svg{width:100%;display:block;border-radius:18px;margin-bottom:12px}.ws-art{width:66px;height:66px;display:inline-block}.ws-art svg{width:100%;height:100%}.ws-emoji{font-size:38px;line-height:1.2}.ws-row{display:grid;grid-template-columns:58px 1fr 40px;gap:8px;align-items:center;padding:8px 2px;border-bottom:1px dashed var(--cloud)}.ws-row .ws-art,.ws-row .p3d{width:48px;height:48px}.ws-row small,.ws-frame small,.ws-items small{display:block;color:var(--muted);font-size:13px}.ws-guide{position:fixed;right:10px;top:95px;width:255px;z-index:25;background:var(--paper);border:2px solid var(--lilac);border-radius:18px;box-shadow:var(--lift);padding:10px;font-size:14px}.ws-guide summary,.ws-help summary{cursor:pointer;font-weight:800}.ws-guide-body{max-height:70vh;overflow:auto}.ws-guide .ws-row{grid-template-columns:35px 1fr 30px}.ws-guide .ws-art,.ws-guide .p3d{width:32px;height:32px}.ws-guide .ws-emoji{font-size:26px}.ws-guide .say{width:30px;height:30px;min-height:30px;font-size:14px}.ws-guide .ws-row b{font-size:13px}.ws-frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;margin:12px 0}.ws-frame{background:var(--mist,#eaf6ff);border:1px solid #b9d9e9;border-radius:12px;padding:8px}.ws-help{padding:7px 10px;background:#eef6fd;border-radius:12px;margin-top:8px;font-size:14px}.ws-forecast{display:grid;gap:4px;padding:18px;border-radius:24px;background:linear-gradient(130deg,#c6e7f7,#e5def9);color:#294359;box-shadow:var(--lift);margin:12px 0}.ws-forecast strong{font:900 44px/1.2 var(--f-poster)}.ws-status{display:flex;flex-wrap:wrap;gap:8px}.ws-status div{background:white;padding:8px 12px;border-radius:12px;font-size:14px}.ws-slots{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:10px 0}.ws-slot{background:#e7f2fb;border:2px dashed #91bad8;min-height:56px;border-radius:14px;display:grid;place-items:center}.ws-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:8px}.ws-items .opt{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:15px;padding:8px;min-height:108px}.ws-items .p3d,.ws-slot .p3d{width:52px;height:52px}.ws-day{display:grid;gap:6px;margin:12px 0}.ws-day select{font:inherit;border:2px solid var(--cloud);border-radius:12px;padding:10px;max-width:100%}.ws-banks{margin:12px 0}@media(max-width:1250px){.ws-guide{top:auto;bottom:12px;width:min(300px,calc(100vw - 24px));}.ws-guide-body{max-height:45vh}}@media(min-width:1251px) and (max-width:1410px){.wrap{margin-left:max(14px,calc((100vw - 1110px)/2))}}
 
 </style>
@@ -878,6 +877,44 @@ header>.ue-header-float .ue-float-6{right:8%;top:114px;font-size:24px}
 @media(max-width:520px){.uekp{padding:10px}.uekp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.uekp-banner{padding:14px}.uekp-art .p3d{width:46px;height:46px}.uekp-tile strong{font-size:16px}.uekp-flip{padding:9px 5px}.uekp .btn{padding:6px 8px}.uekp h3{font-size:24px}}
 @media(prefers-reduced-motion:reduce){.uekp *{animation:none!important;transition:none!important}}
 </style>
+<style id="ue-winter-gift-css">/* Winter-only overrides: the same slot, chest, and reward nodes as Classic. */
+html[data-ue-theme="winter"] #slots .slot{width:26px;height:26px;border-radius:8px;background:#f5f0ef;border-color:#d2c9cb}
+html[data-ue-theme="winter"] #slots .slot .ue-gift-icon{width:100%;height:100%;opacity:0;display:block}
+html[data-ue-theme="winter"] #slots .slot.on:not(.burnt){background:#fff5e6;border-color:#e7c78c}
+html[data-ue-theme="winter"] #slots .slot.on .ue-gift-icon{opacity:1}
+html[data-ue-theme="winter"] #slots .slot.bonus{border-color:#cb85b1}
+html[data-ue-theme="winter"] #slots .slot.burnt .ue-gift-icon{filter:grayscale(1);opacity:.55}
+.ue-sack-parcel{opacity:0;transition:opacity .3s ease;}
+.chest[data-gifts="1"] .ue-sack-p1,.chest[data-gifts="2"] :is(.ue-sack-p1,.ue-sack-p2),.chest[data-gifts="3"] :is(.ue-sack-p1,.ue-sack-p2,.ue-sack-p3),.chest[data-gifts="4"] :is(.ue-sack-p1,.ue-sack-p2,.ue-sack-p3,.ue-sack-p4),.chest[data-gifts="5"] .ue-sack-parcel{opacity:1}
+.chest .ue-sack-parcels{transition:transform .5s cubic-bezier(.25,.9,.4,1.3);transform-origin:60px 38px}
+.chest[data-gifts="0"] .ue-sack-parcels{opacity:0}
+.chest.open .ue-sack-parcels{transform:translateY(-7px) scale(1.08)}
+.chest.open .ue-sack-tie{transform:translateY(5px) rotate(5deg);transform-origin:60px 40px;transition:transform .45s}
+.flycoin .ue-gift-icon,.burst .ue-gift-icon{width:1em;height:1em;display:block;overflow:visible}
+.flycoin .ue-gift-icon{width:34px;height:34px}
+html[data-ue-theme="winter"] .chest-box .big-chest{width:155px;height:auto}
+.ue-reset-wrap.restore{margin:0;padding:0;background:none;border:0;box-shadow:none;display:flex;flex:none;gap:0;align-items:center}
+.ue-reset-sticky{white-space:normal;font-size:11px!important;line-height:1.15!important;padding:5px 8px!important;max-width:135px}
+@media(max-width:650px){.ue-reset-sticky{max-width:85px;font-size:10px!important;padding:4px!important}.bar-in{flex-wrap:wrap;gap:4px}.bar-coins{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.ue-sack-parcel,.chest .ue-sack-parcels,.chest .ue-sack-tie{transition:none!important}.chest.wobble{animation:none!important}}
+
+/* Magic Ribbon v1.0 — untie rather than unlock; static open state survives redraw. */
+html[data-ue-theme="winter"] .ue-ribbon-btn:not(:disabled){background:#f7cd70;color:#572c2b;border:2px solid #e1a34d}
+.chest.open .ue-sack-tie{opacity:0;transform:none;transition:none}
+.chest.ue-ribbon-opening.open .ue-sack-tie{opacity:1;animation:ueRibbonFade .8s ease-out forwards}
+.chest.ue-ribbon-opening.open .ue-ribbon-left{animation:ueRibbonLeft .72s ease-out forwards;transform-origin:60px 43px}
+.chest.ue-ribbon-opening.open .ue-ribbon-right{animation:ueRibbonRight .72s ease-out forwards;transform-origin:60px 43px}
+.chest.ue-ribbon-opening.open .ue-ribbon-band,.chest.ue-ribbon-opening.open .ue-ribbon-knot{animation:ueRibbonFade .45s ease-out forwards}
+.chest.ue-ribbon-opening.open .ue-sack-parcels{transition-delay:.25s}
+@keyframes ueRibbonLeft{to{transform:translate(-21px,12px) rotate(-45deg);opacity:0}}
+@keyframes ueRibbonRight{to{transform:translate(21px,12px) rotate(45deg);opacity:0}}
+@keyframes ueRibbonFade{0%,35%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.chest.open .ue-sack-tie{opacity:0!important;animation:none!important}.chest.ue-ribbon-opening.open .ue-sack-parcels{transition:none!important}}
+</style>
+<style id="ue-sentence-audio-css">/* Sentence Audio v1.1: quiet, separate and keyboard-accessible controls */
+.ue-sa{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;flex:none;width:32px;height:32px;padding:4px;margin:0 3px;border:1px solid currentColor;border-radius:50%;background:var(--paper,#fff);color:var(--teal-deep,var(--accent,#6c6256));cursor:pointer;box-shadow:none;line-height:1;opacity:.8}.ue-sa:hover{opacity:1}.ue-sa:focus-visible{outline:3px solid var(--lilac,#9a8ab0);outline-offset:3px}.ue-sa:disabled{opacity:.35;cursor:default}.ue-sa-option{display:flex;align-items:center;gap:4px;min-width:0}.ue-sa-option>.opt{flex:1;min-width:0}.ue-sa-option>.ue-sa{margin:0}.ue-sa[hidden],.ue-sa-gated[hidden]{display:none!important}
+</style>
+<script>window.UE_KIDS_APPEARANCE={"defaultTheme": "winter", "storageKey": "ue-appearance:v1:kids:Topics-Teens_A1_winter-survival-challenge-kids-kit"};try{var ueInitTheme=localStorage.getItem(window.UE_KIDS_APPEARANCE.storageKey)||window.UE_KIDS_APPEARANCE.defaultTheme;}catch(e){var ueInitTheme=window.UE_KIDS_APPEARANCE.defaultTheme;}document.documentElement.dataset.ueTheme=["classic","spring","summer","autumn","winter"].includes(ueInitTheme)?ueInitTheme:window.UE_KIDS_APPEARANCE.defaultTheme;</script>
 </head>
 <body>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -914,7 +951,7 @@ header>.ue-header-float .ue-float-6{right:8%;top:114px;font-size:24px}
     <p class="task" style="font-size:16px;margin:12px 0 4px">📊 Results · Результаты</p>
     <div id="tstats"></div>
     <p class="task" style="font-size:16px;margin:12px 0 4px">🔓 Unlock · Разблокировка</p>
-    <p class="ru" style="margin:0 0 6px">Засчитать миссию целиком (все монетки), если её пропускаете или нет времени. Ученику покажется «Next mission».</p>
+    <p class="ru" id="ueRewardTeacherHelp" style="margin:0 0 6px">Засчитать миссию целиком (все монетки), если её пропускаете или нет времени. Ученику покажется «Next mission».</p>
     <div class="unl" id="tUnlock"></div>
     <p class="ru" style="margin-top:8px">12–13 лет, A1. Сначала устный ответ, затем клик. 8 приоритетных выражений; одежда — повторение. Условные игровые прогнозы. Используйте подсказки. Генератор в уроке — бонус.</p>
     <button class="btn small" id="tClose" type="button">✕ Close</button>
@@ -922,10 +959,10 @@ header>.ue-header-float .ue-float-6{right:8%;top:114px;font-size:24px}
 
   <div class="chest-box">
     <svg class="big-chest chest" id="bigChest" viewBox="0 0 120 100" role="img" aria-label="Treasure chest"></svg>
-    <div class="counter"><span class="emo">🪙</span> <span id="count">0</span> / <span id="total">0</span> coins</div>
+    <div class="counter"><span class="emo" id="ueRewardEmoji">🪙</span> <span id="count">0</span> / <span id="total">0</span> <span id="ueRewardNoun">coins</span></div>
     <div class="slots" id="slots" aria-hidden="true"></div>
-    <p class="task" style="font-size:15px;margin-top:4px">🎁 Collect coins, get the golden key and open the chest!</p>
-    <p class="ru" style="margin:0">Собирай монетки, получи золотой ключ и открой сундук! 🧠 = разминка, тоже даёт монетку. 🇷🇺 — скрытый перевод.</p>
+    <p class="task" id="ueRewardIntro" style="font-size:15px;margin-top:4px">🎁 Collect coins, get the golden key and open the chest!</p>
+    <p class="ru" id="ueRewardIntroRu" style="margin:0">Собирай монетки, получи золотой ключ и открой сундук! 🧠 = разминка, тоже даёт монетку. 🇷🇺 — скрытый перевод.</p>
     <div class="shelf" id="shelf"><span class="ph">Stickers · Здесь будут наклейки</span></div>
     <div class="voicebar"><label for="voiceSel">🗣️ Voice:</label><select id="voiceSel" aria-label="Choose a voice"><option>…</option></select></div>
   </div>
@@ -1079,6 +1116,90 @@ function BUILD(){
 
 /* ===== LESSON END ===== */
 const LESSON_FILE = "Topics-Teens_A1_winter-survival-challenge-kids-kit";
+/* Winter Gift System v1.0 — seasonal presentation of existing Kids rewards.
+   No independent award state, storage, report score, or completion rules. */
+function ueIsWinterGift(){return document.documentElement.dataset.ueTheme==="winter";}
+function ueRewardEmoji(){return ueIsWinterGift()?"🎁":"🪙";}
+function ueRewardBurnt(id){return typeof UE_FOCUS!=="undefined"&&UE_FOCUS&&UE_FOCUS.on&&UE_FOCUS.burnt.has(id);}
+function ueRewardCount(){return (typeof UE_FOCUS!=="undefined"&&UE_FOCUS&&UE_FOCUS.on)?ueEarned():done.size;}
+const UE_GIFT_COLORS=[["#56bfa6","#258d82","#fff2b8"],["#f3c55f","#d79533","#fff9dc"],["#a89ce9","#7565be","#fff3cf"],["#f18cab","#bf5277","#fff1ca"],["#81c7ef","#428dbb","#fff2b8"],["#ed826e","#b84a49","#ffe38e"]];
+function ueGiftIcon(i){
+  const [a,b,r]=UE_GIFT_COLORS[((i%6)+6)%6];
+  return `<svg class="ue-gift-icon" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 11C5 11 6 0 13 4Q18 7 18 11C18 3 30 0 29 7Q28 12 18 11Z" fill="none" stroke="${r}" stroke-width="2.8" stroke-linecap="round"/><rect x="5" y="12" width="26" height="20" rx="4" fill="${a}" stroke="${b}" stroke-width="1.3"/><path d="M26 13h5v15q0 4-4 4h-4Z" fill="${b}" opacity=".45"/><rect x="3" y="10" width="30" height="7" rx="2" fill="${a}" stroke="${b}" stroke-width="1.3"/><path d="M16 10h5v22h-5zM5 20h26v4H5z" fill="${r}"/><path d="M6 12h8" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".75"/></svg>`;
+}
+function ueGiftSackSVG(svg){
+  const uid='ue-sack-'+svg.id;
+  svg.setAttribute('data-gifts','0');if(svg.id!=="miniChest")svg.setAttribute('aria-label','Gift sack');
+  const parcels=[[27,24,31,0,-10],[49,12,34,1,7],[75,27,28,2,14],[38,40,29,3,-9],[67,43,29,4,8]].map(([x,y,s,c,rot],i)=>`<g class="ue-sack-parcel ue-sack-p${i+1}" transform="translate(${x} ${y}) rotate(${rot} ${s/2} ${s/2})"><svg width="${s}" height="${s}" viewBox="0 0 36 36">${ueGiftIcon(c).replace(/^<svg[^>]*>|<\/svg>$/g,'')}</svg></g>`).join('');
+  svg.innerHTML=`<defs><radialGradient id="${uid}-red" cx="35%" cy="27%" r="78%"><stop stop-color="#ff9a9d"/><stop offset=".32" stop-color="#e95e70"/><stop offset=".75" stop-color="#bd304c"/><stop offset="1" stop-color="#8b2441"/></radialGradient><linearGradient id="${uid}-gold" x2=".7" y2="1"><stop stop-color="#fff4bf"/><stop offset=".48" stop-color="#f7cd70"/><stop offset="1" stop-color="#bd792c"/></linearGradient><radialGradient id="${uid}-shine"><stop stop-color="#fff2a0" stop-opacity=".85"/><stop offset="1" stop-color="#ffeaa0" stop-opacity="0"/></radialGradient></defs>
+  <ellipse cx="60" cy="94" rx="46" ry="5" fill="#87566a" opacity=".22"/>
+  <ellipse class="glow" cx="60" cy="33" rx="57" ry="36" fill="url(#${uid}-shine)"/>
+  <path d="M31 37Q14 23 25 17Q42 8 60 16Q79 8 96 17Q108 24 89 38Z" fill="#942940" stroke="#8b2944" stroke-width="2.5"/>
+  <g class="ue-sack-parcels">${parcels}</g>
+  <g class="ue-sack-body"><path d="M33 36C28 47 12 56 10 75Q7 93 39 96Q60 100 81 96Q113 93 110 75C108 56 92 47 87 36Q60 47 33 36Z" fill="url(#${uid}-red)" stroke="#962942" stroke-width="2.8"/>
+  <path d="M33 47Q17 66 25 81M88 47Q106 65 96 83M49 45Q37 67 40 86" fill="none" stroke="#8e2542" stroke-opacity=".38" stroke-width="3" stroke-linecap="round"/>
+  <path d="M29 56Q19 68 23 76" stroke="#ffc0b9" stroke-width="4" stroke-linecap="round" fill="none" opacity=".6"/>
+  <path d="M60 60l5 10 12 2-9 8 2 11-10-5-10 5 2-11-9-8 12-2z" fill="url(#${uid}-gold)" stroke="#fce2a0" stroke-width="1.3"/>
+  </g><g class="ue-sack-tie"><path class="ue-ribbon-band" d="M31 35Q60 45 89 35M33 40Q60 49 87 40" stroke="url(#${uid}-gold)" stroke-width="5" stroke-linecap="round" fill="none"/><path class="ue-ribbon-left" d="M60 43Q43 24 35 38Q29 48 60 43L49 59" fill="none" stroke="#ffe29a" stroke-width="3.8" stroke-linecap="round"/><path class="ue-ribbon-right" d="M60 43Q81 24 87 38Q92 48 60 43L72 59" fill="none" stroke="#ffe29a" stroke-width="3.8" stroke-linecap="round"/><circle class="ue-ribbon-knot" cx="60" cy="43" r="4" fill="#f5c262" stroke="#b9792c" stroke-width="1"/></g>`;
+}
+function ueRewardFill(n){
+  if(!ueIsWinterGift())return;
+  const level=n<=0?0:Math.min(5,Math.max(1,Math.ceil(n/Math.max(1,ALL.length)*5)));
+  document.querySelectorAll('#bigChest,#miniChest,#finalChest').forEach(s=>s.setAttribute('data-gifts',String(level)));
+}
+function ueRewardFocusRules(){return `<ul><li>📖 Читай задание <b>до конца</b>.</li><li>🤔 Подумай и только потом нажимай.</li><li>${ueRewardEmoji()} ${ueIsWinterGift()?'Подарок получаешь':'Монетку получаешь'}, только если ответил(а) <b>правильно с первой попытки</b>. Ошибся — ${ueIsWinterGift()?'подарок':'монетка'} <b>сгорает</b> 🔥</li><li>🛑 Нажимаешь наугад — ответы заблокируются на 3 секунды.</li></ul>`;}
+function ueRewardFocusNote(){return ueIsWinterGift()?"🧠 Читай и думай: подарок — только за правильный ответ с первой попытки, за ошибку он сгорает 🔥":"🧠 Читай и думай: монетка — только за правильный ответ с первой попытки, за ошибку она сгорает 🔥";}
+function ueRewardThemeChanged(){
+  const w=ueIsWinterGift();
+  document.querySelectorAll('.flycoin,.final .burst').forEach(x=>x.remove());
+  document.querySelectorAll('#bigChest,#miniChest,#finalChest').forEach(s=>{const open=s.classList.contains('open');s.classList.remove('ue-ribbon-opening');chestSVG(s);if(open)setOpen(s);});
+  const labels={ueRewardEmoji:ueRewardEmoji(),ueRewardNoun:w?'Gifts collected':'coins',ueRewardIntro:w?'🎁 Collect gifts, untie the magic ribbon and open your gift sack!':'🎁 Collect coins, get the golden key and open the chest!',ueRewardIntroRu:w?'Собирай подарки, развяжи волшебную ленточку и открой мешок! 🧠 = разминка, тоже даёт подарок. 🇷🇺 — скрытый перевод.':'Собирай монетки, получи золотой ключ и открой сундук! 🧠 = разминка, тоже даёт монетку. 🇷🇺 — скрытый перевод.',ueRewardTeacherHelp:w?'Засчитать миссию целиком (все подарки), если её пропускаете или нет времени. Ученику покажется «Next mission».':'Засчитать миссию целиком (все монетки), если её пропускаете или нет времени. Ученику покажется «Next mission».'};
+  Object.entries(labels).forEach(([id,v])=>{const n=document.getElementById(id);if(n)n.textContent=v;});
+  document.querySelectorAll('#slots .slot').forEach((s,i)=>{s.innerHTML=w?ueGiftIcon(i):'';});
+  document.querySelectorAll('.uef-note').forEach(s=>s.textContent=ueRewardFocusNote());
+  document.querySelectorAll('.uef-wrap .uef ul').forEach(s=>{s.outerHTML=ueRewardFocusRules();});
+  const m=MISSIONS.find(x=>x.k==='key');
+  if(m&&TAB.key&&PANEL.key){
+    const icon=TAB.key.querySelector('.ic');if(icon)icon.innerHTML=w?'🎀':m.icon;
+    TAB.key.title=w?'Winter magic':m.title;TAB.key.setAttribute('aria-label',TAB.key.title);
+    const h=PANEL.key.sec.querySelector('.mhead h2'),b=PANEL.key.sec.querySelector('.brief');if(h)h.innerHTML=w?'Winter magic':m.title;if(b)b.innerHTML=w?'Review · report · magic ribbon':m.brief;
+    if(current==='key')document.getElementById('barTitle').textContent=w?'🎀 Winter magic':`${m.icon} ${m.title}`;
+  }
+  updateCounter();if(typeof uePrizeTheme==='function')uePrizeTheme();
+  // Only update existing labels; do not recreate controls or shift replay UIDs.
+  document.querySelectorAll('[data-ue-reward-teacher]').forEach(s=>s.textContent=w?'Gifts collected':'Coins');
+  document.querySelectorAll('#tUnlock .all').forEach(s=>s.textContent='🗝️ Unlock everything + '+(w?'gift sack':'chest'));
+  if(typeof ueConclusion==='function')document.querySelectorAll('#ueReport .ue-concl > p:first-child,.urep .ue-concl > p:first-child').forEach(s=>s.textContent=ueConclusion().lines[0]||'');
+  document.querySelectorAll('[data-ue-reward-score]').forEach(s=>s.textContent=ueRewardEmoji()+' '+ueRewardCount()+' / '+ALL.length);
+
+}
+
+/* Sentence Audio v1.1 — shared, presentation only. No answers, scores or autosave state. */
+const UESentenceAudio = (()=>{
+  const skip='[data-ue-no-audio], [data-ue-audio="off"], [lang="ru"], .ru, .ruh, .ruhid, .tip, .gpop, .ue-sc, .ue-selfcheck, .answer, .build-line, .tiles, .bank, .igroup, .slot-btn, .toks, .script, .recw, .uet, .review, .fb, .fbm, #teacher, .teacher, .practice-gen';
+  const selectors='.task,.qtext,.rq,.story-t,.rule p,.dlg p,.ue-speaking-line:not(.ue-speaking-keywords),.uev-text,.uev-tilebody p,.uev-detailbody p,.uev-quote blockquote,.sl2 .en,.sline .tx,.dl .tx,.page .lines,.sent,[data-ue-sentence]';
+  const excluded='button:not(.gw), input, textarea, select, svg, img, .ru, .ruhid, .ruh, .tip, .gpop, [lang="ru"], [hidden], .uev-emoji, .hint-v, .newg, .qnum, .ue-sa-label, .ue-speaking-keywords';
+  const clean=s=>String(s??'').replace(/[\u200b\u00ad]/g,'').replace(/\s+/g,' ').trim();
+  const safe=s=>{s=clean(s);return /[A-Za-z]{2}/.test(s)&&!/[А-Яа-яЁё]/.test(s)&&!/(?:_{2,}|\.{2,}|…|\{[^}]*\}|\[\s*\]|\|)/.test(s)&&s.length<=2000;};
+  const sentence=s=>safe(s)&&(/[.!?]$/.test(s)||s.split(/\s+/).length>=3);
+  function textOf(el){const c=el.cloneNode(true);c.querySelectorAll(excluded).forEach(x=>x.remove());return clean(c.textContent);}
+  function disabledScope(el){return el.closest(skip)||el.closest('details:not([open]),[hidden]')||el.closest('.uev-details');}
+  function speakNow(t){if(window.UE_REPLAYING||window.UE_RESETTING)return;if(typeof AUTOSAVE!== 'undefined'&&AUTOSAVE.replaying)return;if(typeof speak==='function')speak(t);}
+  function button(text,label){const t=clean(text);if(!safe(t))return null;const b=document.createElement('button');b.type='button';b.className='ue-sa';b.dataset.ue='skip';b.setAttribute('aria-label',label||'Listen to sentence');b.title=label||'Listen to sentence';b.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>';b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();speakNow(t);});if(!('speechSynthesis' in window)){b.disabled=true;b.title='Speech is unavailable on this device';}return b;}
+  function attach(el,text,label){if(!el||el.dataset.ueSaDone||el.closest('button,a,[data-ue-no-audio]'))return null;const t=clean(text??textOf(el));if(!safe(t))return null;const b=button(t,label);if(!b)return null;el.dataset.ueSaDone='1';el.append(' ',b);return b;}
+  function hasAudio(el){return !!el.querySelector('.abtn,.say,.bigplay,.ue-sa,audio,[data-ue-audio-control]')||!!el.closest('.sl2')?.querySelector('.say')||!!el.closest('.uev-bubble')?.querySelector('.abtn,.say')||!!el.closest('.uev-article')?.querySelector('.abtn,.say');}
+  function isAssessment(el){const scope=el.closest('.mission,.key');const header=scope?.querySelector('.mhead,.key-head');return /\b(listening|listen\s+(?:and|to)|dictation|pronunciation test|placement)\b/i.test(header?.textContent||'');}
+  function options(container){if(!container||disabledScope(container)||isAssessment(container))return;const card=container.closest('.card,.q');if(card?.querySelector('.bigplay,audio,[data-ue-no-audio]')||/\blisten\s+(and|to)\b/i.test(card?.querySelector('.task,.qtext,.q')?.textContent||''))return;
+    [...container.children].forEach(opt=>{if(!opt.matches('button.opt')||opt.dataset.ueSaOption||opt.querySelector('img,svg')||!sentence(textOf(opt)))return;const t=textOf(opt);const b=button(t,'Listen to this option');if(!b)return;opt.dataset.ueSaOption='1';const row=document.createElement('span');row.className='ue-sa-option';opt.before(row);row.append(opt,b);});
+  }
+  function scan(root){if(!root?.querySelectorAll)return;const isPlacement=typeof LESSON!=='undefined'&&/placement|trial-test/i.test(LESSON.fileName||'')||typeof LESSON_FILE!=='undefined'&&/mock-test|placement/i.test(LESSON_FILE);if(isPlacement)return;
+    root.querySelectorAll(selectors).forEach(el=>{if(el.dataset.ueSaDone||disabledScope(el)||isAssessment(el)||hasAudio(el)||el.querySelector('input,textarea,select,.igroup,.slot-btn,.toks,.answer,.bank,.tiles,.opts,.ue-answer-inline,.gap2')||el.querySelector(selectors))return;const t=el.dataset.ueSentence||textOf(el);if(el.dataset.ueSentence?safe(t):sentence(t))attach(el,t);});
+    root.querySelectorAll('.opts[data-ue-sa-options]:not([data-ue-no-audio])').forEach(options);
+  }
+  function install(){const root=document.getElementById('lesson')||document.getElementById('missions');if(!root)return;scan(root);let queued=false;const ob=new MutationObserver(records=>{if(!records.some(r=>r.type==='childList'&&[...r.addedNodes].some(n=>n.nodeType===1&&!n.matches('.ue-sa,.ue-sa-option')&&!n.closest('.ue-sa,.ue-sa-option'))))return;if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;scan(root);});}});ob.observe(root,{childList:true,subtree:true});root.addEventListener('toggle',()=>scan(root),true);}
+  return Object.freeze({version:'1.1',button,attach,scan,install});
+})();
+
 /* ---- engine defaults (lessons must NOT redeclare these) ---- */
 const FT = {n:0, ok:0}, FTM = {};
 let NAME = "";
@@ -1133,7 +1254,10 @@ function speak(text){
 const sayBtn = (text,label) => { const b=el("button","say","🔊"); b.type="button"; b.setAttribute("aria-label",label||("Listen: "+text)); b.onclick=()=>speak(text); return b; };
 
 /* ---- chest ---- */
-function chestSVG(svg){ if(typeof CHEST_SVG==="function") return CHEST_SVG(svg);
+function chestSVG(svg){
+  if(ueIsWinterGift()) return ueGiftSackSVG(svg);
+  svg.removeAttribute("data-gifts"); if(svg.id!=="miniChest") svg.setAttribute("aria-label","Treasure chest");
+  if(typeof CHEST_SVG==="function") return CHEST_SVG(svg);
   svg.innerHTML=`
   <ellipse class="glow" cx="60" cy="44" rx="46" ry="22" fill="#F5DE3D"/>
   <rect x="12" y="46" width="96" height="46" rx="7" fill="#6F4E37" stroke="#4E3626" stroke-width="3"/>
@@ -1161,7 +1285,7 @@ const ALL=MAIN.concat(BONUS), done=new Set(), mDone=new Set();
 
 const slots=$("#slots");
 ALL.forEach(id=>{ const s=el("span","slot"+(BONUS.includes(id)?" bonus":"")); s.dataset.id=id; slots.appendChild(s); });
-function updateCounter(){ $("#count").textContent=done.size; $("#total").textContent=ALL.length; $("#barCount").textContent="🪙 "+done.size+"/"+ALL.length; }
+function updateCounter(){ const n=ueRewardCount(); $("#count").textContent=n; $("#total").textContent=ALL.length; $("#barCount").textContent=ueRewardEmoji()+" "+n+"/"+ALL.length; ueRewardFill(n); }
 updateCounter();
 
 let toastT=null;
@@ -1190,21 +1314,23 @@ function powerUp(n=1){
 paintPower();
 
 function award(id, fromEl){
-  if(done.has(id)) return;
+  if(done.has(id)||window.UE_RESETTING) return;
+  const earned=!ueRewardBurnt(id);
   done.add(id); updateCounter();
   const s=slots.querySelector(`[data-id="${id}"]`); if(s) s.classList.add("on");
-  toast("🪙 +1 coin · "+done.size+" / "+ALL.length);
+  if(earned) toast(ueRewardEmoji()+" +1 "+(ueIsWinterGift()?"gift":"coin")+" · "+ueRewardCount()+" / "+ALL.length);
   powerUp(1);
   for(const m in TASKS){ if(TASKS[m].includes(id) && TASKS[m].every(x=>done.has(x))) missionDone(m); }
   updateMProg();
   checkKey();
+  if(!earned||window.UE_REPLAYING||window.UE_RESETTING) return;
   const mini=$("#miniChest");
-  if(reduce || !fromEl || !Element.prototype.animate){ wobble(mini); wobble($("#bigChest")); return; }
-  const a=fromEl.getBoundingClientRect(), b=mini.getBoundingClientRect(), c=el("span","flycoin","🪙"); document.body.appendChild(c);
+  if(reduce || !fromEl || !Element.prototype.animate){ if(!reduce&&fromEl){wobble(mini); wobble($("#bigChest"));} return; }
+  const a=fromEl.getBoundingClientRect(), b=mini.getBoundingClientRect(), c=el("span","flycoin",ueIsWinterGift()?ueGiftIcon(ALL.indexOf(id)):"🪙"); c.setAttribute("aria-hidden","true"); document.body.appendChild(c);
   const x0=a.left+a.width/2-15, y0=a.top+a.height/2-15, x1=b.left+b.width/2-15, y1=b.top+b.height/2-15;
   c.style.left=x0+"px"; c.style.top=y0+"px";
   const an=c.animate([{transform:"translate(0,0) scale(1)"},{transform:`translate(${(x1-x0)/2}px,${(y1-y0)/2-60}px) scale(1.3)`,offset:.45},{transform:`translate(${x1-x0}px,${y1-y0}px) scale(.5)`}],{duration:600,easing:"ease-in-out"});
-  an.onfinish=()=>{ c.remove(); wobble(mini); wobble($("#bigChest")); };
+  an.onfinish=()=>{ c.remove(); if(!window.UE_RESETTING){wobble(mini); wobble($("#bigChest"));} }; an.oncancel=()=>c.remove();
 }
 
 /* ---- feedback ---- */
@@ -1234,7 +1360,7 @@ function updateMProg(){ document.querySelectorAll(".mprog").forEach(s=>{ const i
 function show(k, scroll){
   current=k; stopAllMics();
   MISSIONS.forEach(m=>{ PANEL[m.k].sec.hidden = m.k!==k; if(m.k===k) TAB[m.k].setAttribute("aria-current","step"); else TAB[m.k].removeAttribute("aria-current"); });
-  const m=MISSIONS.find(x=>x.k===k); $("#barTitle").textContent=`${m.icon} ${m.title}`;
+  const m=MISSIONS.find(x=>x.k===k); $("#barTitle").textContent=k==="key"&&ueIsWinterGift()?"🎀 Winter magic":`${m.icon} ${m.title}`;
   if("speechSynthesis" in window) speechSynthesis.cancel();
   if(scroll) PANEL[k].sec.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
 }
@@ -1252,7 +1378,7 @@ function choiceCard(parent,t,id,o={}){
   if(o.pre) card.appendChild(o.pre);
   if(t.q!=null){ const q=el("p","q"); q.appendChild(el("span","",t.q)); if(o.audio!==false) q.appendChild(sayBtn(o.sayText||t.q)); card.appendChild(q); }
   if(t.ru) card.appendChild(el("p","ru",t.ru));
-  const opts=el("div","opts"), fb=fbEl(); card.append(opts,fb);
+  const opts=el("div","opts"), fb=fbEl(); if(o.audio===false||o.sentenceAudio===false||o.sayText) card.dataset.ueNoAudio="1"; else if(!o.optHTML)opts.dataset.ueSaOptions="1"; card.append(opts,fb);
   t.options.forEach((txt,i)=>{
     const b=el("button","opt",o.optHTML?o.optHTML(txt,i):txt); b.type="button";
     if(o.optLabel) b.setAttribute("aria-label",o.optLabel(txt,i));
@@ -1470,27 +1596,45 @@ function typeCard(parent,id,o){ const card=el("div","card"); if(o.pre) card.appe
   return card; }
 
 /* =================== PRIZE (final chest) — the lesson calls buildPrize({...}) at the end of BUILD() =================== */
-let keyBtn=null, fin=null;
+let keyBtn=null, fin=null, uePrizeOptions=null;
+/* Magic Ribbon v1.0: only seasonal presentation, same final button and state. */
+function uePrizeTheme(){
+  if(!fin||!keyBtn)return; const o=uePrizeOptions||{}, w=ueIsWinterGift();
+  const open=fin.classList.contains("done"), ready=!keyBtn.disabled&&!open;
+  const n=MISSIONS.filter(m=>TASKS[m.k]&&m.k!=="bonus").length;
+  $("#keyMsg").textContent=w?(open?"Winter magic unlocked!":ready?"Your gifts are ready! Untie the magic ribbon.":`Finish all ${n} steps to untie the magic ribbon.`):open?(o.openMsg||"The chest is open!"):ready?"You've got the golden key! Open the chest.":(o.msg||`Finish all ${n} steps to get the golden key.`);
+  $("#keyRu").textContent=w?(open?"Мешок открыт!":ready?"Подарки готовы! Развяжи волшебную ленточку.":`Пройди все шаги, чтобы развязать волшебную ленточку.${BONUS.length?" Бонус ⭐ — по желанию.":""}`):open?(o.openRu||"Сундук открыт!"):ready?"У тебя золотой ключ! Открой сундук.":(o.msgRu||`Пройди все шаги — получишь золотой ключ.${BONUS.length?" Бонус ⭐ — по желанию.":""}`);
+  keyBtn.innerHTML=w?(open?'<span class="emo">🎁</span> Open!':ready?'<span class="emo">🎀</span> Untie the magic ribbon!':'<span class="emo">🎀</span> Ribbon tied'):open?'<span class="emo">🔓</span> Open!':ready?'<span class="emo">🗝️</span> Tap the key!':'<span class="emo">🔒</span> Locked';
+  keyBtn.classList.toggle("ue-ribbon-btn",w);
+  const yay=fin.querySelector(".yay"); if(yay)yay.textContent=w?"You did it!":o.yay||"You unlocked it!";
+}
+function ueRibbonChime(){
+  if(muted||window.UE_REPLAYING||window.UE_RESETTING)return;
+  try{const a=ctx();[659.25,783.99,987.77,1318.51].forEach((f,i)=>{
+    const t=a.currentTime+i*.095;[1,2.01,3.02].forEach((h,j)=>{const o=a.createOscillator(),g=a.createGain();o.type="sine";o.frequency.value=f*h;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.065/(j+1),t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+.65/(j+1));o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+.7);});
+  });}catch(e){}
+}
 function buildPrize(o){
+  uePrizeOptions=o;
   const nKeys=MISSIONS.filter(m=>TASKS[m.k]&&m.k!=="bonus").length;
   fin=el("div","final"); fin.style.marginTop="0";
   fin.innerHTML=`<p class="task" id="keyMsg">${o.msg||`Finish all ${nKeys} steps to get the golden key.`}</p><p class="ru" id="keyRu">${o.msgRu||`Пройди все шаги — получишь золотой ключ.${BONUS.length?" Бонус ⭐ — по желанию.":""}`}</p>
     <svg class="big-chest chest" id="finalChest" viewBox="0 0 120 100" role="img" aria-label="Treasure chest"></svg>
     <div><button class="key-btn" id="keyBtn" type="button" disabled><span class="emo">🔒</span> Locked</button></div>
     <div class="unlocked"><p class="yay">${o.yay||"You unlocked it!"}</p><div id="present"></div></div>`;
-  PANEL.key.body.appendChild(fin); chestSVG($("#finalChest"));
-  keyBtn=$("#keyBtn");
-  keyBtn.onclick=()=>{ keyBtn.disabled=true; keyBtn.innerHTML='<span class="emo">🔓</span> Open!'; ["#finalChest","#bigChest","#miniChest"].forEach(s=>setOpen($(s)));
-    fin.classList.add("done"); $("#keyMsg").textContent=o.openMsg||"The chest is open!"; $("#keyRu").textContent=o.openRu||"Сундук открыт!"; TAB.key.classList.add("done");
+  PANEL.key.body.appendChild(fin); chestSVG($("#finalChest")); ueRewardFill(ueRewardCount());
+  keyBtn=$("#keyBtn"); uePrizeTheme();
+  keyBtn.onclick=()=>{ if(keyBtn.disabled||window.UE_RESETTING)return; keyBtn.disabled=true; keyBtn.innerHTML='<span class="emo">🔓</span> Open!'; if(ueIsWinterGift()&&!reduce&&!window.UE_REPLAYING) $("#finalChest").classList.add("ue-ribbon-opening"); ["#finalChest","#bigChest","#miniChest"].forEach(s=>setOpen($(s)));
+    fin.classList.add("done"); uePrizeTheme(); TAB.key.classList.add("done");
     const nm=NAME||"friend";
     $("#present").innerHTML=`<div class="medal-card"><span class="emo">${P3(o.medal||"trophy")}</span><b>${o.title||"Well done!"}</b><span class="ru" style="color:var(--ink)">${o.titleRu||""}</span></div>
       <div class="letter"><span class="medal" aria-hidden="true">${P3(o.letterPic||o.medal||"trophy")}</span>${typeof o.letter==="function"?o.letter(nm):(o.letter||"")}</div>`;
     const fc=$("#finalChest"), top=fc.offsetTop+fc.offsetHeight/2;
-    (o.burst||["⭐","🪙","🎉","🗝️","⭐","🪙","🎉","🗝️","⭐","🪙","🎉","🗝️"]).forEach((e,i,arr)=>{ const a=(i/arr.length)*Math.PI*2-Math.PI/2, r=110+(i%3)*24, b=el("span","burst",e); b.style.top=top+"px"; b.style.setProperty("--dx",Math.round(Math.cos(a)*r*1.4)+"px"); b.style.setProperty("--dy",Math.round(Math.sin(a)*r*.75)+"px"); fin.appendChild(b); b.addEventListener("animationend",()=>b.remove()); });
-    chime("badge"); speak(`You unlocked it! Well done, ${nm}!`); };
+    if(!reduce&&!window.UE_REPLAYING) (ueIsWinterGift()?Array.from({length:18},(_,i)=>i%3===0&&i/3<ueRewardCount()?ueGiftIcon(i):i%3===1?"✨":i%2===0?"❄️":"🎉"):(o.burst||["⭐","🪙","🎉","🗝️","⭐","🪙","🎉","🗝️","⭐","🪙","🎉","🗝️"])).forEach((e,i,arr)=>{ const a=(i/arr.length)*Math.PI*2-Math.PI/2, r=110+(i%3)*24, b=el("span","burst",e); b.style.top=top+"px"; b.style.setProperty("--dx",Math.round(Math.cos(a)*r*1.4)+"px"); b.style.setProperty("--dy",Math.round(Math.sin(a)*r*.75)+"px"); fin.appendChild(b); b.addEventListener("animationend",()=>b.remove()); });
+    if(ueIsWinterGift()){ueRibbonChime(); if(!window.UE_REPLAYING)speak(`You did it! Well done, ${nm}!`);}else{chime("badge"); speak(`You unlocked it! Well done, ${nm}!`);} };
 }
 function checkKey(){ if(typeof renderTeacher==="function") renderTeacher(); if(typeof paintReport==="function") paintReport(); if(!keyBtn||!keyBtn.disabled||fin.classList.contains("done")) return;
-  if(MAIN.every(id=>done.has(id))){ keyBtn.disabled=false; keyBtn.classList.add("ready"); keyBtn.innerHTML='<span class="emo">🗝️</span> Tap the key!'; $("#keyMsg").textContent="You've got the golden key! Open the chest."; $("#keyRu").textContent="У тебя золотой ключ! Открой сундук."; } }
+  if(MAIN.every(id=>done.has(id))){ keyBtn.disabled=false; keyBtn.classList.add("ready"); uePrizeTheme(); } }
 
 /* =================== tap-a-word glossary (optional: lesson defines GLOSS = {word:"перевод"} and HARD = new Set([...])) =================== */
 const gkey=t=>t.toLowerCase().replace(/[’]/g,"'").replace(/[^a-z'-]/g,"").replace(/^'+|'+$/g,"").replace(/'s$/,"").replace(/n't$/,"n");
@@ -1530,12 +1674,12 @@ function taskHid(B,en,ru,top){ const p=el("p","task",en); if(top) p.style.margin
 function unlockMission(k){ (TASKS[k]||[]).forEach(id=>{ if(!done.has(id)){ if(id.startsWith("bb-")) BB_DONE++; award(id,null); } }); missionDone(k); paintUnlock(); }
 function paintUnlock(){ const box=$("#tUnlock"); if(!box) return; box.innerHTML="";
   MISSIONS.filter(m=>TASKS[m.k]).forEach(m=>{ const all=TASKS[m.k].every(id=>done.has(id)); const b=el("button",all?"done":"",`${all?"✓":"🔓"} ${m.n} ${m.title}`); b.type="button"; b.disabled=all; b.onclick=()=>{ unlockMission(m.k); toast("🔓 "+m.title+" — unlocked"); }; box.appendChild(b); });
-  const a=el("button","all","🗝️ Unlock everything + chest"); a.type="button"; a.onclick=()=>{ MISSIONS.filter(m=>TASKS[m.k]&&m.k!=="hard").forEach(m=>unlockMission(m.k)); show("key",true); }; box.appendChild(a); }
+  const a=el("button","all","🗝️ Unlock everything + "+(ueIsWinterGift()?"gift sack":"chest")); a.type="button"; a.onclick=()=>{ MISSIONS.filter(m=>TASKS[m.k]&&m.k!=="hard").forEach(m=>unlockMission(m.k)); show("key",true); }; box.appendChild(a); }
 function renderTeacher(){ paintUnlock();
   const box=$("#tstats"); if(!box) return;
   const rows=MISSIONS.filter(m=>FTM["mission-"+m.k]).map(m=>{ const s=FTM["mission-"+m.k]; return `<tr><td>${m.n}. ${m.title}</td><td>${s.ok} / ${s.n} first try</td></tr>`; }).join("");
   const pct=FT.n?Math.round(FT.ok/FT.n*100):0;
-  box.innerHTML=`<table>${rows||'<tr><td>No answers yet · Ответов пока нет</td><td></td></tr>'}<tr><td><b>Total first try</b></td><td><b>${FT.ok} / ${FT.n} (${pct}%)</b></td></tr><tr><td>Brain breaks</td><td>${BB_DONE} / ${ALL.filter(x=>x.startsWith("bb-")).length}</td></tr><tr><td>Coins</td><td>${done.size} / ${ALL.length}</td></tr></table>`;
+  box.innerHTML=`<table>${rows||'<tr><td>No answers yet · Ответов пока нет</td><td></td></tr>'}<tr><td><b>Total first try</b></td><td><b>${FT.ok} / ${FT.n} (${pct}%)</b></td></tr><tr><td>Brain breaks</td><td>${BB_DONE} / ${ALL.filter(x=>x.startsWith("bb-")).length}</td></tr><tr><td data-ue-reward-teacher>${ueIsWinterGift()?"Gifts collected":"Coins"}</td><td>${ueRewardCount()} / ${ALL.length}</td></tr></table>`;
 }
 
 /* =========================================================
@@ -1572,7 +1716,7 @@ function mistakesList(){ return Object.keys(WRONG).map(id=>({id,k:ueKeyOf(id),..
 function mistakesHTML(){ const L=mistakesList(); const esc=s=>String(s||"").replace(/[<>&]/g,""); return `<p class="sum-h">❌ Mistakes · Ошибки (${L.length})</p>${L.length?`<ol class="sum-err">${L.map(m=>`<li><b>${m.k}</b> ${esc(m.label)}<br><span class="w">✗ ${m.wrong.map(esc).join(" · ")}</span>${m.correct?` <span class="c">✓ ${esc(m.correct)}</span>`:""}</li>`).join("")}</ol>`:`<p>No mistakes! 🎉</p>`}`; }
 function ueReportRows(){ return KEYS_FOR_REVIEW().map((m,i)=>{ const s=FTM["mission-"+m.k], all=TASKS[m.k].every(id=>done.has(id)); return {m,i,s,all}; }); }
 function ueReportText(){ const rows=ueReportRows(), work=rows.filter(r=>r.s&&r.s.ok<r.s.n);
-  return [`${document.title}`,`Name: ${(typeof NAME!=="undefined"&&NAME)||"-"} · ${new Date().toLocaleString("ru-RU")}`,`Coins: ${done.size} / ${ALL.length}`,""].concat(rows.map(r=>`Key ${String(r.i+1).padStart(2,"0")} ${r.m.title}: ${r.all?"done":"not done"}, ${r.s?r.s.ok+"/"+r.s.n+" first try":"-"}`),["","Mistakes:"].concat(mistakesList().map(m=>`- ${m.k} ${m.label}: ${m.wrong.join(" · ")}${m.correct?" → "+m.correct:""}`)),(typeof REPORT_EXTRA==="function"?[""].concat(REPORT_EXTRA().lines):[]),(typeof ueWrittenLines==="function"?ueWrittenLines():[]),["","Work on this: "+(work.map(r=>r.m.title).join(", ")||"-"),"","== MY REVIEW =="],reviewLines()).join("\n"); }
+  return [`${document.title}`,`Name: ${(typeof NAME!=="undefined"&&NAME)||"-"} · ${new Date().toLocaleString("ru-RU")}`,`${ueIsWinterGift()?"Gifts collected":"Coins"}: ${ueRewardCount()} / ${ALL.length}`,""].concat(rows.map(r=>`Key ${String(r.i+1).padStart(2,"0")} ${r.m.title}: ${r.all?"done":"not done"}, ${r.s?r.s.ok+"/"+r.s.n+" first try":"-"}`),["","Mistakes:"].concat(mistakesList().map(m=>`- ${m.k} ${m.label}: ${m.wrong.join(" · ")}${m.correct?" → "+m.correct:""}`)),(typeof REPORT_EXTRA==="function"?[""].concat(REPORT_EXTRA().lines):[]),(typeof ueWrittenLines==="function"?ueWrittenLines():[]),["","Work on this: "+(work.map(r=>r.m.title).join(", ")||"-"),"","== MY REVIEW =="],reviewLines()).join("\n"); }
 function paintReport(){ const rep=document.getElementById("ueReport"); if(!rep) return;
   const ms=KEYS_FOR_REVIEW(); const rows=ms.map((m,i)=>{ const s=FTM["mission-"+m.k], all=TASKS[m.k].every(id=>done.has(id)); return {m,i,s,all}; });
   const work=rows.filter(r=>r.s&&r.s.ok<r.s.n);
@@ -1589,18 +1733,31 @@ function paintReport(){ const rep=document.getElementById("ueReport"); if(!rep) 
 }
 
 /* ---------------- autosave ---------------- */
+function ueResetProgress(file, practiceFile) {
+  window.UE_RESETTING = true;
+  try {
+    const exact = ["ue-save:", "ue-sid:", "ue-sent:", "ue-burnt:", "ue-focus-ok:", "ue-sheet-"].map(p=>p+file);
+    if(typeof UE_RESET_KEYS!=="undefined"&&Array.isArray(UE_RESET_KEYS)) UE_RESET_KEYS.forEach(k=>{if(typeof k==="string"&&k.includes(file)&&!/^ue-(?:notes|appearance|hwtext):/.test(k))exact.push(k);});
+    const prefixes = [...new Set([file,practiceFile,location.pathname])].filter(Boolean).map(f=>"ue-pg-"+f+"-");
+    for(let i=localStorage.length-1;i>=0;i--){const k=localStorage.key(i);if(k&&(exact.includes(k)||prefixes.some(p=>k.startsWith(p))))localStorage.removeItem(k);}
+  } catch(e) { window.UE_RESETTING=false; return false; }
+  try { stopAllMics(); if("speechSynthesis" in window)speechSynthesis.cancel(); } catch(e) {}
+  try { history.replaceState(null,"",location.pathname+location.search); } catch(e) {}
+  location.reload(); return true;
+}
+
 function useAutosave(){
   const KEY="ue-save:"+LESSON_FILE;
   const SKIP=b=> b.dataset.ue==="skip" || b.closest("#teacher,.uet,.restore,.recw,.bar,.voicebar,nav.map") || b.classList.contains("say") || b.classList.contains("trbtn") || b.classList.contains("gw") || b.classList.contains("mtab")
     || (b.closest(".bb") && !b.classList.contains("ghost")) || /^(▶ Listen|🔊|▶ Play|▶ Sing|⏹|🐢)/.test(b.textContent.trim()) || b.id==="logo";
-  let UID=0; const tagAll=()=>{ document.querySelectorAll("button,input,textarea,select").forEach(x=>{ if(!x.dataset.uid&&!x.closest(".uet")) x.dataset.uid=String(++UID); }); };
+  let UID=0; const tagAll=()=>{ document.querySelectorAll("button,input,textarea,select").forEach(x=>{ if(!x.dataset.uid&&!x.closest(".uet,.ue-sa")) x.dataset.uid=String(++UID); }); };
   const find=u=>document.querySelector(`[data-uid="${u}"]`);
   const okInput=t=>t.matches&&t.matches("input[type=text],input:not([type]),input[type=number],input[type=search],input[type=email],input[type=tel],textarea,select")&&!t.closest("#teacher,.uet");
   tagAll();
   const SIG=MAIN.length+"|"+ALL.length+"|"+UID;
   let LOG={sig:SIG, acts:[], done:[], review:null}, replaying=false;
   /* 2026-11-15: write() verifies the save and reports it to the 💾 button (uetools.js); also flushes on tab hide / close */
-  const write=()=>{ if(replaying) return false; LOG.done=[...done]; LOG.review=REVIEW; LOG.at=Date.now(); let ok=false; try{ const j=JSON.stringify(LOG); localStorage.setItem(KEY,j); ok=localStorage.getItem(KEY)===j; }catch(e){} try{ if(typeof window.ueOnSaved==="function") window.ueOnSaved(ok); }catch(e){} return ok; };
+  const write=()=>{ if(replaying||window.UE_RESETTING) return false; LOG.done=[...done]; LOG.review=REVIEW; LOG.at=Date.now(); let ok=false; try{ const j=JSON.stringify(LOG); localStorage.setItem(KEY,j); ok=localStorage.getItem(KEY)===j; }catch(e){} try{ if(typeof window.ueOnSaved==="function") window.ueOnSaved(ok); }catch(e){} return ok; };
   window.ueSaveNow=()=>write();
   document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="hidden") write(); });
   window.addEventListener("pagehide",write); window.addEventListener("beforeunload",write); document.addEventListener("freeze",write);
@@ -1621,10 +1778,12 @@ function useAutosave(){
     finally{ Object.assign(window,{speak:keep.speak,chime:keep.chime,toast:keep.toast,scrollTo:keep.sto,setTimeout:keep.st}); Element.prototype.scrollIntoView=keep.siv; replaying=false; window.UE_REPLAYING=false; }
     LOG={sig:SIG, acts:saved.acts, done:[...done], review:REVIEW}; write();
     if(typeof show==="function") show(MISSIONS[0].k,false); try{ window.scrollTo(0,0); }catch(e){}
-    const bn=el("div","restore",`<b>💾 Welcome back! · С возвращением!</b><span>Ответы восстановлены.</span>`); const r=el("button","btn small","↺ Start again · Начать заново"); r.type="button"; let armed=false;
-    r.onclick=()=>{ if(!armed){ armed=true; r.textContent="⚠️ Ещё раз — и всё сотрётся"; window.setTimeout(()=>{ armed=false; r.textContent="↺ Start again · Начать заново"; },4000); return; } try{ localStorage.removeItem(KEY); localStorage.removeItem("ue-sid:"+LESSON_FILE); localStorage.removeItem("ue-sent:"+LESSON_FILE); }catch(e){} location.reload(); };
-    bn.appendChild(r); const h=document.querySelector("header"); h.insertBefore(bn,h.querySelector(".label")||h.firstChild);
+    const bn=el("div","restore",`<b>💾 Welcome back! · С возвращением!</b><span>Ответы восстановлены.</span>`);const h=document.querySelector("header");h.insertBefore(bn,h.querySelector(".label")||h.firstChild);
+
   }
+  const resetWrap=el("div","restore"), r=el("button","btn small","↺ Start again · Начать заново");r.type="button";r.dataset.ue="skip";r.dataset.uid="ue-reset";r.classList.add("ue-reset-sticky");r.title="Start again · Начать заново";r.setAttribute("aria-label",r.title);let armed=false,timer;
+  r.onclick=()=>{if(!armed){armed=true;r.textContent="⚠️ Ещё раз — и всё сотрётся";timer=setTimeout(()=>{armed=false;r.textContent="↺ Start again · Начать заново";},4000);return;}clearTimeout(timer);if(!ueResetProgress(LESSON_FILE,((typeof LESSON!=="undefined"&&LESSON.fileName)||location.pathname))){armed=false;r.textContent="Ошибка сброса";}};
+  resetWrap.append(r);resetWrap.classList.add("ue-reset-wrap");const bar=document.querySelector(".bar-in");if(bar)bar.append(resetWrap);else document.querySelector("header").prepend(resetWrap);
   /* award outside clicks (e.g. recordings, timers) also persists */
   const _aw=window.award; window.award=function(id,fr){ _aw(id,fr); write(); };
 }
@@ -1650,7 +1809,7 @@ function ueConclusion(){
   const q=acc!==null?acc:clean; const level=(q===null||Math.max(FT.n,done.size)<6)?"—":q>=85?"good":q>=65?"ok":"weak";
   const out=[];
   const earned=(typeof ueEarned==="function")?ueEarned():done.size;
-  out.push(`Выполнено ${pct}%`+(q!==null?`, без ошибок ${q}%`:"")+(earned!==done.size?`, монет ${earned} из ${ALL.length} (${done.size-earned} сгорело)`:`, монет ${done.size} из ${ALL.length}`)+".");
+  out.push(`Выполнено ${pct}%`+(q!==null?`, без ошибок ${q}%`:"")+(earned!==done.size?`, ${ueIsWinterGift()?"подарков":"монет"} ${earned} из ${ALL.length} (${done.size-earned} сгорело)`:`, ${ueIsWinterGift()?"подарков":"монет"} ${done.size} из ${ALL.length}`)+".");
   out.push(level==="good"?"🟢 Тема усвоена хорошо.":level==="ok"?"🟡 В целом понял(а), но есть ошибки — стоит повторить слабое место.":level==="weak"?"🔴 Тема пока не усвоена — нужно повторить на уроке.":"Ответов пока мало для вывода.");
   const byKey={}; L.forEach(m=>{ const k=m.k||"—"; (byKey[k]=byKey[k]||{n:0,items:[]}); byKey[k].n+=m.wrong.length; byKey[k].items.push(m); });
   const weak=Object.entries(byKey).sort((a,b)=>b[1].n-a[1].n).slice(0,2);
@@ -1720,7 +1879,7 @@ function useAutosend(){
     let sid=""; try{ sid=localStorage.getItem(SID_KEY)||""; }catch(e){}
     const getSid=()=>{ if(!sid){ sid=Date.now().toString(36)+"-"+Math.floor(performance.now()*1000).toString(36)+"-"+(window.crypto&&crypto.getRandomValues?crypto.getRandomValues(new Uint32Array(1))[0].toString(36):"x"); try{ localStorage.setItem(SID_KEY,sid); }catch(e){} } return sid; };
     let sent={}; try{ sent=JSON.parse(localStorage.getItem(SENT_KEY)||"{}")||{}; }catch(e){}
-    const keepSent=()=>{ try{ localStorage.setItem(SENT_KEY,JSON.stringify(sent)); }catch(e){} };
+    const keepSent=()=>{ if(window.UE_RESETTING)return; try{ localStorage.setItem(SENT_KEY,JSON.stringify(sent)); }catch(e){} };
 
     const title=()=>document.title.replace(/\s*·\s*Unlocking English.*$/,"").trim();
     const mainDone=()=>MAIN.filter(id=>done.has(id)).length;
@@ -1734,7 +1893,7 @@ function useAutosend(){
 
     function send(ev,beacon){
       try{
-        if(window.UE_REPLAYING) return false;
+        if(window.UE_REPLAYING||window.UE_RESETTING) return false;
         const p=payload(ev), sg=sigOf(p);
         if(sent[ev]===sg) return false;
         const body=JSON.stringify(p); let ok=false;
@@ -1780,7 +1939,7 @@ function useFocus(){
     const EX=(typeof FOCUS_EXEMPT!=="undefined"&&FOCUS_EXEMPT)||[];
     const exempt=id=>/^gen/.test(id)||/rec/i.test(id)||EX.includes(id);
     try{ (JSON.parse(localStorage.getItem(BK)||"[]")||[]).forEach(x=>UE_FOCUS.burnt.add(x)); }catch(e){}
-    const keep=()=>{ try{ localStorage.setItem(BK,JSON.stringify([...UE_FOCUS.burnt])); }catch(e){} };
+    const keep=()=>{ if(window.UE_RESETTING)return; try{ localStorage.setItem(BK,JSON.stringify([...UE_FOCUS.burnt])); }catch(e){} };
     const css=document.createElement("style"); css.textContent=`
 .uef-wrap{position:fixed;inset:0;z-index:300;background:rgba(30,20,40,.72);display:flex;align-items:center;justify-content:center;padding:16px}
 .uef{max-width:440px;background:#fff;border-radius:22px;padding:18px 16px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.35);font:700 16px/23px var(--f-sans,sans-serif);color:#2B2440}
@@ -1795,16 +1954,15 @@ function useFocus(){
 
     /* 1 · banner */
     let seen=false; try{ seen=localStorage.getItem(AK)==="1"; }catch(e){}
-    const RULES=`<ul><li>📖 Читай задание <b>до конца</b>.</li><li>🤔 Подумай и только потом нажимай.</li><li>🪙 Монетку получаешь, только если ответил(а) <b>правильно с первой попытки</b>. Ошибся — монетка <b>сгорает</b> 🔥</li><li>🛑 Нажимаешь наугад — ответы заблокируются на 3 секунды.</li></ul>`;
+    const RULES=ueRewardFocusRules();
     if(!seen){ const ov=el("div","uef-wrap"); ov.setAttribute("role","dialog"); ov.innerHTML=`<div class="uef"><div class="big">🧠✋</div><h2>Стоп! Сначала читаем и думаем!</h2>${RULES}<button type="button">✓ Я понял(а) · I understand</button></div>`;
       const ob=ov.querySelector("button"); ob.dataset.uid="uef"; ob.dataset.ue="skip"; ob.onclick=()=>{ ov.remove(); try{ localStorage.setItem(AK,"1"); }catch(e){} }; document.body.appendChild(ov); }
-    const p0=PANEL[MISSIONS[0].k]; if(p0&&p0.body){ const n=el("div","uef-note","🧠 Читай и думай: монетка — только за правильный ответ с первой попытки, за ошибку она сгорает 🔥"); p0.body.insertBefore(n,p0.body.firstChild); }
+    const p0=PANEL[MISSIONS[0].k]; if(p0&&p0.body){ const n=el("div","uef-note",ueRewardFocusNote()); p0.body.insertBefore(n,p0.body.firstChild); }
 
     /* 2 · burn */
     const paintBurnt=()=>{ UE_FOCUS.burnt.forEach(id=>{ const s=slots.querySelector(`[data-id="${id}"]`); if(s) s.classList.add("burnt"); }); };
-    const _uc=window.updateCounter; window.updateCounter=function(){ _uc(); try{ const e=ueEarned(); $("#count").textContent=e; $("#barCount").textContent="🪙 "+e+"/"+ALL.length; }catch(x){} };
-    const _aw=window.award; window.award=function(id,fr){ const was=done.has(id); const bad=!was&&!exempt(id)&&WRONG[id]&&WRONG[id].wrong.length>0;
-      if(bad){ UE_FOCUS.burnt.add(id); keep(); } _aw(id,fr); if(bad&&!window.UE_REPLAYING){ try{ toast("🔥 Монетка сгорела — была ошибка. Дальше думай!"); }catch(x){} } paintBurnt(); updateCounter(); };
+    const _aw=window.award; window.award=function(id,fr){ if(window.UE_RESETTING)return; const was=done.has(id); const bad=!was&&!exempt(id)&&WRONG[id]&&WRONG[id].wrong.length>0;
+      if(bad){ UE_FOCUS.burnt.add(id); keep(); } _aw(id,fr); if(bad&&!window.UE_REPLAYING){ try{ toast(ueIsWinterGift()?"🔥 Подарок сгорел — была ошибка. Дальше думай!":"🔥 Монетка сгорела — была ошибка. Дальше думай!"); }catch(x){} } paintBurnt(); updateCounter(); };
     paintBurnt(); updateCounter();
 
     /* 3 · stop tapping */
@@ -1901,7 +2059,7 @@ function practiceGen(parent,o){
     setTimeout(()=>{ fb.textContent=""; show(); },650); }
   function finish(){ best=Math.max(best,score); paintTop(); box.innerHTML=`<div class="pg-end">Round ${round} finished!<br><b>${score} / ${o.size}</b><br>${score===o.size?"🌟 Perfect!":score>=o.size-2?"👍 Great!":"💪 Try another round!"}</div>`;
     const act=el("div","pg-act"), nb=el("button","pg-btn","🎲 New round"); nb.type="button"; nb.dataset.ue="skip"; nb.onclick=start; act.appendChild(nb); box.appendChild(act);
-    chime("badge"); rounds++; try{ localStorage.setItem(SK,rounds); }catch(e){} if(KIDS&&o.id&&!done.has(o.id)) award(o.id,nb); else if(!KIDS){ try{ refresh(); }catch(e){} } }
+    chime("badge"); rounds++; try{ if(!window.UE_RESETTING)localStorage.setItem(SK,rounds); }catch(e){} if(KIDS&&o.id&&!done.has(o.id)) award(o.id,nb); else if(!KIDS){ try{ refresh(); }catch(e){} } }
   function input(ans,onOk,label,w){ const row=el("div","pg-in"), inp=el("input"), ck=el("button","pg-btn","Check ✓"); inp.type="text"; inp.autocomplete="off"; inp.spellcheck=false; inp.setAttribute("autocapitalize","off"); inp.placeholder="write here"; ck.type="button"; ck.dataset.ue="skip"; row.append(inp,ck); box.appendChild(row);
     let tries=0; const go=()=>{ if(inp.disabled) return; if(norm(inp.value)===norm(ans)){ inp.disabled=true; ck.disabled=true; good(ans,tries===0); } else { tries++; ueWrong("pg-"+label,inp.value,ans,label); shake(inp); chime("bad");
       if(tries>=2){ inp.disabled=true; ck.disabled=true; fb.className="pg-fb no"; fb.textContent="✗ "+ans+" — запомни!"; speakW(ans); setTimeout(()=>next(false),900); } else { fb.className="pg-fb no"; fb.textContent="✗ Try again!"+(w&&w.ru&&label!=="ru"?" 💡 "+w.ru:" 💡 "+ans[0]+"…"); } } };
@@ -2275,7 +2433,7 @@ BUILD();
 show(MISSIONS[0].k,false); updateMProg();
 if(typeof TAIL==="function") TAIL();
 useTools();
-useReview(); useFocus(); useAutosave(); useAutosend();
+useReview(); useFocus(); useAutosave(); useAutosend(); UESentenceAudio.install();
 
 /* UE-REPORT-BTN · «📸 Report» button in the top bar → report card for a screenshot (kids kit, 2026-11-13) */
 (function(){ if(window.__ueRepBtn) return; window.__ueRepBtn=1;
@@ -2308,7 +2466,7 @@ useReview(); useFocus(); useAutosave(); useAutosend();
     const ov=document.createElement("div"); ov.className="urep-wrap"; ov.setAttribute("role","dialog");
     ov.innerHTML=`<div class="urep-help">📸 Take a screenshot of your report and send it to Val. · Сделай скриншот отчёта и отправь Вэл.</div>
     <div class="urep"><div class="urep-top"><div class="urep-t">${ttl}</div><div class="urep-who"><b>${esc(nm)}</b><span>${new Date().toLocaleString("ru-RU",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"})}</span></div></div>
-    <div class="urep-score"><div class="urep-big"><b>${pct}%</b><span>done · выполнено (🪙 ${typeof ueEarned==="function"?ueEarned():done.size} / ${ALL.length})</span></div>${acc!==null?`<div class="urep-big"><b>${acc}%</b><span>right first time · с 1-й попытки</span></div>`:""}<div class="urep-big"><b style="font-size:18px;line-height:34px">${mood}</b><span>&nbsp;</span></div></div>
+    <div class="urep-score"><div class="urep-big"><b>${pct}%</b><span>done · выполнено (<span data-ue-reward-score>${ueRewardEmoji()} ${typeof ueEarned==="function"?ueEarned():done.size} / ${ALL.length}</span>)</span></div>${acc!==null?`<div class="urep-big"><b>${acc}%</b><span>right first time · с 1-й попытки</span></div>`:""}<div class="urep-big"><b style="font-size:18px;line-height:34px">${mood}</b><span>&nbsp;</span></div></div>
     ${(()=>{ const C=ueConclusion(); return `<div class="ue-concl">${C.lines.map(x=>`<p>${esc(x)}</p>`).join("")}</div>`; })()}
     <p class="ue-kline">${rows.map(r=>{ const ids=TASKS[r.m.k]||[], d=ids.filter(id=>done.has(id)).length; return `<span class="${d===ids.length?"ok":""}">${r.i+1} ${d===ids.length?"✓":d+"/"+ids.length}</span>`; }).join("")}</p>
     ${(()=>{ const L=mistakesList(); return L.length?`<details class="ue-det"><summary>❌ Ошибки (${L.length}) — подробно</summary>${mistakesHTML().replace(/^<p class="sum-h">[^<]*<\/p>/,"")}</details>`:""; })()}
@@ -2329,7 +2487,7 @@ useReview(); useFocus(); useAutosave(); useAutosend();
 <script id="ue-seasonal-pilot-script">
 (function(){
   "use strict";
-  const group="kids", storageKey="ue-appearance:v1:"+group;
+  const group="kids", config=window.UE_KIDS_APPEARANCE||{}, storageKey=config.storageKey||"ue-appearance:v1:"+group;
   const choices=[["classic","✨","Classic"],["spring","🌷","Spring"],["summer","☀️","Summer"],["autumn","🍂","Autumn"],["winter","❄️","Winter"]];
   const host=document.querySelector(group==="kids"?".bar-in":"nav.ribbon");
   if(!host||document.getElementById("ue-theme-picker"))return;
@@ -2375,6 +2533,7 @@ useReview(); useFocus(); useAutosave(); useAutosend();
     summary.title="Design: "+selected[2]+" · Изменить оформление";
     options.forEach(([b,m,key])=>{const active=key===selected[0];b.setAttribute("aria-pressed",String(active));m.textContent=active?"✓":"";});
     if(persist)try{localStorage.setItem(storageKey,selected[0]);}catch(e){}
+    if(typeof ueRewardThemeChanged==="function") ueRewardThemeChanged();
   }
   choices.forEach(([id,emoji,label])=>{
     const b=document.createElement("button");b.type="button";b.className="ue-theme-option";b.dataset.ue="skip";
@@ -2387,8 +2546,8 @@ useReview(); useFocus(); useAutosave(); useAutosend();
   host.append(picker);
   document.addEventListener("click",e=>{if(picker.open&&!picker.contains(e.target))picker.open=false;});
   picker.addEventListener("keydown",e=>{if(e.key==="Escape"&&picker.open){e.preventDefault();picker.open=false;summary.focus();}});
-  let saved="winter";try{saved=localStorage.getItem(storageKey)||"winter";}catch(e){}
-  apply(saved,false);
+  let saved=config.defaultTheme||"classic";try{saved=localStorage.getItem(storageKey)||saved;}catch(e){}
+  apply(choices.some(x=>x[0]===saved)?saved:config.defaultTheme||"classic",false);
 })();
 </script>
 </body>
