@@ -1,5 +1,6 @@
 {
   "fix": {
+    "Topics-Kids_Theme_midnight-mystery.html": {"dir":"Topics Kids","level":"A2","type":"lessons","title":"The Midnight Mystery","topic":"Christmas & New Year"},
     "Spotlight-5_Unit4B_whos-who.html": {"dir":"Spotlight","level":"Spotlight 5","type":"lessons","title":"4b · Who's who?","routeLesson":"4|4b"},
     "Spotlight-4_Unit3_now-i-know-food-shopping.html": {"dir":"Spotlight","level":"Spotlight 4","type":"lessons","title":"Module 3 · Now I Know! · Food & Shopping","routeLesson":"3|Now I know"},
     "Kids-Box-2_Unit7_so-do-i.html": {"dir":"Kid's Box","level":"Kid's Box 2","type":"lessons","title":"Unit 7 · So do I!","unit":{"k":7,"label":"Unit 7"}},
