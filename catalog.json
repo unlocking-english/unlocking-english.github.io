@@ -1,17 +1,109 @@
 {
   "fix": {
-    "Kids-Box-2_Unit7_sounds-story.html": {"dir":"Kid's Box","level":"Kid's Box 2","type":"lessons","title":"Unit 7 · Sounds & Story · A Sleepless Night","unit":{"k":7,"label":"Unit 7"}},
-    "Kids-Box-2_Unit7_sounds-story-homework.html": {"dir":"Kid's Box","level":"Kid's Box 2","type":"homework","title":"Unit 7 · Sounds & Story · A Sleepless Night · Homework","unit":{"k":7,"label":"Unit 7"}},
-    "Topics-Teens_Theme_project-zero_unlocking-english.html": {"dir":"Topics Teens","level":"A2","type":"lessons","title":"Project Zero · Past Simple","topic":"Winter sci-fi mystery"},
-    "Topics-Kids_Theme_midnight-mystery.html": {"dir":"Topics Kids","level":"A2","type":"lessons","title":"The Midnight Mystery","topic":"Christmas & New Year"},
-    "Spotlight-5_Unit4B_whos-who.html": {"dir":"Spotlight","level":"Spotlight 5","type":"lessons","title":"4b · Who's who?","routeLesson":"4|4b"},
-    "Spotlight-4_Unit3_now-i-know-food-shopping.html": {"dir":"Spotlight","level":"Spotlight 4","type":"lessons","title":"Module 3 · Now I Know! · Food & Shopping","routeLesson":"3|Now I know"},
-    "Kids-Box-2_Unit7_so-do-i.html": {"dir":"Kid's Box","level":"Kid's Box 2","type":"lessons","title":"Unit 7 · So do I!","unit":{"k":7,"label":"Unit 7"}},
-    "Kids-Box-2_Unit7_so-do-i-homework.html": {"dir":"Kid's Box","level":"Kid's Box 2","type":"homework","title":"Unit 7 · So do I! · Homework","unit":{"k":7,"label":"Unit 7"}},
-  "Metro-2_A2_Unit3-3_personality-jobs-listening_unlocking-english.html": {"dir":"Metro","level":"Metro 2","type":"lessons","title":"3.3 · What makes you a good fit? / Personality adjectives & Listening","routeLesson":"3|3.3"},
-    "Spotlight-5_Unit5A_amazing-creatures.html": {"dir":"Spotlight","level":"Spotlight 5","type":"lessons","title":"5a · Amazing creatures","routeLesson":"5|5a"},
-    "Topics-Teens_B1_winter-weather-activities_unlocking-english.html": {"dir":"Topics Teens","level":"B1","topic":"Winter Weather & Activities","unit":{"k":501,"label":"Winter Weather & Activities"},"type":"lessons","title":"Winter Weather & Activities · Teens B1"},
-    "Topics-Teens_B1_winter-weather-activities-homework_unlocking-english.html": {"dir":"Topics Teens","level":"B1","topic":"Winter Weather & Activities","unit":{"k":501,"label":"Winter Weather & Activities"},"type":"homework","title":"My Winter Weekend · Homework"},
+    "Kids-Box-2_Unit7_sounds-story.html": {
+      "dir": "Kid's Box",
+      "level": "Kid's Box 2",
+      "type": "lessons",
+      "title": "Unit 7 · Sounds & Story · A Sleepless Night",
+      "unit": {
+        "k": 7,
+        "label": "Unit 7"
+      }
+    },
+    "Kids-Box-2_Unit7_sounds-story-homework.html": {
+      "dir": "Kid's Box",
+      "level": "Kid's Box 2",
+      "type": "homework",
+      "title": "Unit 7 · Sounds & Story · A Sleepless Night · Homework",
+      "unit": {
+        "k": 7,
+        "label": "Unit 7"
+      }
+    },
+    "Topics-Teens_Theme_project-zero_unlocking-english.html": {
+      "dir": "Topics Teens",
+      "level": "A2",
+      "type": "lessons",
+      "title": "Project Zero · Past Simple",
+      "topic": "Winter sci-fi mystery"
+    },
+    "Topics-Kids_Theme_midnight-mystery.html": {
+      "dir": "Topics Kids",
+      "level": "A2",
+      "type": "lessons",
+      "title": "The Midnight Mystery",
+      "topic": "Christmas & New Year"
+    },
+    "Spotlight-5_Unit4B_whos-who.html": {
+      "dir": "Spotlight",
+      "level": "Spotlight 5",
+      "type": "lessons",
+      "title": "4b · Who's who?",
+      "routeLesson": "4|4b"
+    },
+    "Spotlight-4_Unit3_now-i-know-food-shopping.html": {
+      "dir": "Spotlight",
+      "level": "Spotlight 4",
+      "type": "lessons",
+      "title": "Module 3 · Now I Know! · Food & Shopping",
+      "routeLesson": "3|Now I know"
+    },
+    "Kids-Box-2_Unit7_so-do-i.html": {
+      "dir": "Kid's Box",
+      "level": "Kid's Box 2",
+      "type": "lessons",
+      "title": "Unit 7 · So do I!",
+      "unit": {
+        "k": 7,
+        "label": "Unit 7"
+      }
+    },
+    "Kids-Box-2_Unit7_so-do-i-homework.html": {
+      "dir": "Kid's Box",
+      "level": "Kid's Box 2",
+      "type": "homework",
+      "title": "Unit 7 · So do I! · Homework",
+      "unit": {
+        "k": 7,
+        "label": "Unit 7"
+      }
+    },
+    "Metro-2_A2_Unit3-3_personality-jobs-listening_unlocking-english.html": {
+      "dir": "Metro",
+      "level": "Metro 2",
+      "type": "lessons",
+      "title": "3.3 · What makes you a good fit? / Personality adjectives & Listening",
+      "routeLesson": "3|3.3"
+    },
+    "Spotlight-5_Unit5A_amazing-creatures.html": {
+      "dir": "Spotlight",
+      "level": "Spotlight 5",
+      "type": "lessons",
+      "title": "5a · Amazing creatures",
+      "routeLesson": "5|5a"
+    },
+    "Topics-Teens_B1_winter-weather-activities_unlocking-english.html": {
+      "dir": "Topics Teens",
+      "level": "B1",
+      "topic": "Winter Weather & Activities",
+      "unit": {
+        "k": 501,
+        "label": "Winter Weather & Activities"
+      },
+      "type": "lessons",
+      "title": "Winter Weather & Activities · Teens B1"
+    },
+    "Topics-Teens_B1_winter-weather-activities-homework_unlocking-english.html": {
+      "dir": "Topics Teens",
+      "level": "B1",
+      "topic": "Winter Weather & Activities",
+      "unit": {
+        "k": 501,
+        "label": "Winter Weather & Activities"
+      },
+      "type": "homework",
+      "title": "My Winter Weekend · Homework"
+    },
     "Topics-Teens_Theme_winter-room-makeover_unlocking-english.html": {
       "dir": "Topics Teens",
       "level": "B1–B1+",
@@ -955,6 +1047,20 @@
       },
       "type": "homework",
       "title": "Winter Weekend Diary · Homework"
+    },
+    "Topics-Kids_Theme_winter-activities.html": {
+      "dir": "Topics Kids",
+      "level": "A1",
+      "type": "lessons",
+      "title": "Winter Adventure Park",
+      "topic": "Winter activities & weather"
+    },
+    "Topics-Kids_Theme_winter-activities-homework.html": {
+      "dir": "Topics Kids",
+      "level": "A1",
+      "type": "homework",
+      "title": "Winter Adventure Park · Homework",
+      "topic": "Winter activities & weather"
     }
   },
   "hide": [
