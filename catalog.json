@@ -1,5 +1,7 @@
 {
   "fix": {
+    "Kids-Box-2_Unit7_sounds-story.html": {"dir":"Kid's Box","level":"Kid's Box 2","type":"lessons","title":"Unit 7 · Sounds & Story · A Sleepless Night","unit":{"k":7,"label":"Unit 7"}},
+    "Kids-Box-2_Unit7_sounds-story-homework.html": {"dir":"Kid's Box","level":"Kid's Box 2","type":"homework","title":"Unit 7 · Sounds & Story · A Sleepless Night · Homework","unit":{"k":7,"label":"Unit 7"}},
     "Topics-Teens_Theme_project-zero_unlocking-english.html": {"dir":"Topics Teens","level":"A2","type":"lessons","title":"Project Zero · Past Simple","topic":"Winter sci-fi mystery"},
     "Topics-Kids_Theme_midnight-mystery.html": {"dir":"Topics Kids","level":"A2","type":"lessons","title":"The Midnight Mystery","topic":"Christmas & New Year"},
     "Spotlight-5_Unit4B_whos-who.html": {"dir":"Spotlight","level":"Spotlight 5","type":"lessons","title":"4b · Who's who?","routeLesson":"4|4b"},
