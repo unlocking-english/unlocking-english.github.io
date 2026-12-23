@@ -1111,6 +1111,28 @@
       "type": "homework",
       "title": "Christmas & New Year Around the World · Homework",
       "topic": "Christmas & New Year"
+    },
+    "Topics-Adults_Theme_christmas-new-year-traditions_unlocking-english.html": {
+      "dir": "Topics",
+      "level": "A2–B1",
+      "topic": "Christmas & New Year",
+      "unit": {
+        "k": 502,
+        "label": "Same Season, Different Traditions"
+      },
+      "type": "lessons",
+      "title": "Same Season, Different Traditions"
+    },
+    "Topics-Adults_Theme_christmas-new-year-traditions-homework_unlocking-english.html": {
+      "dir": "Topics",
+      "level": "A2–B1",
+      "topic": "Christmas & New Year",
+      "unit": {
+        "k": 502,
+        "label": "Same Season, Different Traditions"
+      },
+      "type": "homework",
+      "title": "My Festive Traditions · Homework"
     }
   },
   "hide": [
