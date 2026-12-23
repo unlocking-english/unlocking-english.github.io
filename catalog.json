@@ -1,5 +1,16 @@
 {
   "fix": {
+    "Topics-Adults_Theme_my-new-year-2027-homework_unlocking-english.html": {
+      "dir": "Topics",
+      "level": "A2",
+      "type": "homework",
+      "title": "My New Year 2027 · Future Simple · Homework",
+      "topic": "Christmas & New Year",
+      "unit": {
+        "k": 504,
+        "label": "My New Year 2027"
+      }
+    },
     "Topics-Adults_Theme_your-2027-edit-homework_unlocking-english.html": {
       "dir": "Topics",
       "level": "A2–B1",
