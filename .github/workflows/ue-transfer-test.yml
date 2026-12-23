@@ -1,0 +1,34 @@
+name: UE transfer 2027 edit
+on:
+  push:
+    branches: [ue-transfer-2027-edit-20261223]
+permissions:
+  contents: write
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Assemble and verify exact homework
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat .ue-transfer-2027/part-0 .ue-transfer-2027/part-1 > "$RUNNER_TEMP/homework.html"
+          test "$(wc -c < "$RUNNER_TEMP/homework.html")" -eq 1959537
+          echo "da531c08763b240d0c852a31120bed577fd7f7ccb841f3b907b2447729d57b4f  $RUNNER_TEMP/homework.html" | sha256sum -c -
+          test "$(git hash-object "$RUNNER_TEMP/homework.html")" = 11078c11096ae68924fd6e401caa74e9bac8ed1a
+          cp .ue-transfer-2027/catalog.json "$RUNNER_TEMP/catalog.json"
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = 18646ef962141b068d87be812714dc100c9cc762
+          git checkout --detach 18646ef962141b068d87be812714dc100c9cc762
+          cp "$RUNNER_TEMP/homework.html" "Topics-Adults_Theme_your-2027-edit-homework_unlocking-english.html"
+          cp "$RUNNER_TEMP/catalog.json" catalog.json
+          git add -- "Topics-Adults_Theme_your-2027-edit-homework_unlocking-english.html" catalog.json
+          test "$(git rev-parse :Topics-Adults_Theme_your-2027-edit-homework_unlocking-english.html)" = 11078c11096ae68924fd6e401caa74e9bac8ed1a
+          test "$(git diff --cached --name-only | wc -l)" -eq 2
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add Your 2027 Edit homework"
+          git push origin HEAD:refs/heads/ue-result-2027-edit-20261223
