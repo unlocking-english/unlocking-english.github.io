@@ -1,5 +1,16 @@
 {
   "fix": {
+    "Topics-Adults_Theme_your-2027-edit-homework_unlocking-english.html": {
+      "dir": "Topics",
+      "level": "A2–B1",
+      "type": "homework",
+      "title": "Your 2027 Edit — My Year, My Rules · Homework",
+      "topic": "Christmas & New Year",
+      "unit": {
+        "k": 503,
+        "label": "Your 2027 Edit"
+      }
+    },
     "Topics-Adults_Theme_winter-bucket-list-homework_unlocking-english.html": {
       "dir": "Topics",
       "level": "A2–A2+",
